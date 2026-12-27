@@ -35,13 +35,43 @@ Es un tomo de 259 hojas con cartas que recibió Gondomar, embajador en Londres, 
 
 Detalle en `resultados/comprobacion_glosa_v1.txt`.
 
-- **Comprobado: la vista 222 es el descifrado de la carta cifrada del Rey a Bedmar (vistas 220-221).** Los trozos en claro de la cifrada están palabra por palabra en la copia. Lo que en la cifrada son números, en la copia es texto: «446.os.g» = Venecianos, «y.10.97.16.g.gen» = la muerte, «83.g.gan.g…22.gan.g» = de estas Flotas. El grupo 446 sale tres veces en la cifrada, y «Venecianos» otras tres en la copia. La BNE anota a lápiz en la 222 «Traducción de la carta n.º 106», el número que lleva la 220.
+- **Comprobado: la vista 222 es el descifrado de la carta cifrada del Rey a Bedmar (vistas 220-221).** Los trozos en claro de la cifrada están palabra por palabra en la copia. Lo que en la cifrada son números, en la copia es texto: «446.os.g» = Venecianos, «y.10.97.16.g.gen» = la muerte, «83.g.gan.g…22.gan.g» = de estas Flotas. El grupo 446 sale cuatro veces en la cifrada, y «Venecianos» otras cuatro en la copia; «z y 22 gan q» sale tres veces y «Flotas» tres (corregido al transcribir la carta entera: antes decía tres y tres). Una mano posterior anota a lápiz en la 222 «Traducción de la carta n.º 106», el número que lleva la 220.
 - **Muy probable (inferido con anclas): la glosa al margen es el descifrado.**
   - En la vista 65, cinco grupos corresponden a «James Magdonel», uno por sílaba. Las comas de la cifra caen donde las de la glosa, y donde la glosa dice «mil y quinientos escudos» la cifra lleva «500».
   - En la vista 73, la glosa sigue la cifra renglón a renglón y continúa la frase en claro.
   - Falta ver que un mismo grupo valga siempre lo mismo.
 - **Quizá un solo sistema (inferido).** La cifra con puntos (73, 220) y la cifra sin puntos (65) usan las mismas sílabas (zen, fen, gan, san, car) y el mismo signo «4t».
 - Consecuencia: hay muchos pares de cifra y claro de la época. La tabla se puede sacar de una parte de ellos y probar en otra parte apartada y sellada antes.
+
+## Prueba 1 · la tabla de las glosas ¿lee cartas que no se usaron? (preparada 2026-12-27, sin comprobar)
+
+- Scripts: `analisis/particion_prueba1.py`, `analisis/alinear_pares.py`, `analisis/prueba_tabla_glosas.py`
+- Semilla: 20310001
+- Orden: `python3 -I analisis/prueba_tabla_glosas.py . calibrar`, después `... comprobar`
+- Resultados: `resultados/particion_prueba1.tsv`, `resultados/pares_v1.txt`, `resultados/prueba1_tabla_glosas_calibracion.txt`
+- Predicción sellada: commit local c025912, antes de transcribir las vistas apartadas
+
+**Idea.** Los secretarios de la época escribieron al margen el texto en claro. De esos pares cifra-claro se saca la tabla por
+alineado (EM), y se mira si la misma tabla lee cartas que no se usaron para sacarla.
+
+**Antes de mirar.**
+- Apartadas por sorteo, antes de transcribir nada (commit 682c3eb): vistas 114, 171, 213, 240 y 248.
+- Entrenamiento, en el orden del sorteo: 73, 220-221 (con la copia 222), 231, 234 y 219. La 168 no se usa: su glosa está desvaída y
+  cortada por el cosido.
+- Decisión tomada solo con el entrenamiento: «>» se lee como 7 (en la vista 73 sube lo recuperado del 38 % al 44 %).
+- Calibración (comprobado):
+  - dejando fuera cada tramo y leyéndolo con la tabla de los demás, se recupera el 49 % de las letras de la glosa;
+  - con tablas barajadas, el percentil 99 es el 19 %;
+  - control positivo (Quijote cifrado con una tabla del mismo tipo): 90 %.
+- Predicción:
+  - P1: en las apartadas, lo recuperado supera el percentil 99 de 200 tablas barajadas;
+  - P2: llega al 39 %.
+  - Lo refuta quedar en el percentil 95 de las barajadas o por debajo.
+
+**Resultado.** Pendiente. Falta transcribir las cinco vistas apartadas: primero la cifra, después la glosa.
+
+**Límite.** La medida cuenta letras de la glosa que salen en orden; no es todavía una lectura. Las cartas de Bedmar se leen peor que la del
+Rey (vista 231b: 23 %), y puede haber más de una tabla en el tomo (inferido).
 
 ## Estado en Cyphersolver
 

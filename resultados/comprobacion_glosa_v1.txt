@@ -37,3 +37,9 @@ Observación sobre los dos «sistemas» del inventario v1
    - La cifra con puntos (73, 220) y la cifra sin puntos (65) usan las mismas sílabas (zen/zin, fen/fin, gan, san, sen, car)
      y el mismo signo «4t». Puede ser un solo sistema, o una familia, escrito con o sin puntos (inferido).
      En la 73 sale «>» delante de cifras («>2», «>4»): quizá sea el 7, como en la carta de Londres de 1687 (NO VERIFICADO).
+
+Corrección (2026-12-27, al transcribir entera la carta del Rey para la prueba 1, resultados/pares_v1.txt):
+   - «Venecianos» sale CUATRO veces en la copia 222 (también «los dichos Venecianos», que no se había leído) y el grupo 446
+     sale CUATRO veces en la cifrada (220 líneas 2, 3-4 y 14, y 221). El cotejo sigue cuadrando, cuatro con cuatro.
+   - La secuencia «z y 22 gan q» sale tres veces en la cifrada y «Flotas» tres veces en la copia («dos Flotas», «de las Flotas»,
+     «de estas Flotas»).
