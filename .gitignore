@@ -8,3 +8,5 @@
 !resultados/*.tsv
 !datos/
 !datos/PROCEDENCIA.md
+!resultados/*.json
+!resultados/*.py.txt
