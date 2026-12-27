@@ -1,0 +1,39 @@
+Comprobación a tamaño completo: ¿la glosa al margen es el descifrado? (2026-12-27)
+Imágenes: vistas 65, 73, 220, 221 y 222 del PDF original (datos/derivados/vistas/, fuera de git).
+Transcripción a ojo, una sola lectura; los signos dudosos van con «?».
+
+1) Carta del Rey a Bedmar (vistas 220-221) y su copia en claro (vista 222)
+   - La 220 lleva «Copia», «El Rey» y el número 106 a lápiz. La 222 lleva a lápiz «Traducción de la carta n.º 106»
+     (anotación de archivo, posterior: inferido por la letra).
+   - Los trozos en claro de la cifrada están, palabra por palabra, en la copia:
+       cifrada 221: «y tambien procurareis meterle en España, y fio de V.ra prudencia y buena maña que lo dispondreys
+                     con el secreto y cuydado con que 446.os.g. andan de haverle a las manos, y traçarle y.10.97.16.g.gen. -
+                     assimismo procurareys penetrar el fundam.to y estado que tienen la prevencion 83.g.gan.g.?.y.22.gan.g.
+                     haziendo de V.ra parte las diligencias necesarias para impedirlas, y avisareysme de lo que en todo se
+                     offreciere. De Madrid a 9 de Julio … Yo el Rey»
+       copia 222:    «… con que Venecianos andan de haverle a las manos, y traçarle la muerte; asi mismo procurareis penetrar
+                     el fundamento y estado que tienen la prevencion de estas Flotas, haziendo de V.ra parte las diligencias…»
+   - Por tanto, en esta carta: 446.os.g = Venecianos; y.10.97.16.g.gen = la muerte; 83.g.gan.g.?.y.22.gan.g = de estas Flotas.
+   - Coherencia: el grupo 446 sale tres veces en la cifrada (220 línea 2, 220 final de línea 3 y 221) y «Venecianos»
+     sale tres veces en la copia («embaxador de Venecianos», «estan Venecianos», «con que Venecianos»).
+   Resultado: COMPROBADO que la 222 es el descifrado de la 220-221.
+
+2) Vista 65 (cifra sin puntos, glosa al margen izquierdo)
+   - Texto en claro: «… lo que se ofrecia en el particular de 78 99 12 60 94»; la glosa empieza «de James Magdonel,».
+     Cinco grupos para cinco sílabas: Ja-mes-Mag-do-nel.
+   - Glosa siguiente, renglón a renglón con la cifra: «y lo que ahora quedo decir es, que la persona que embio en su busca
+     el Arcobispo … se allo, y por lo que ha respondido, parece que dandole mil y quinientos escudos a buena cuenta de lo
+     que se le deue en Roma para pagar algunas deudas …». Las comas de la cifra caen donde las de la glosa, y en el
+     renglón de «mil y quinientos escudos» la cifra lleva «500» con una marca encima.
+   Resultado: muy probable (inferido con anclas); falta ver que un mismo grupo valga siempre lo mismo.
+
+3) Vista 73 (cifra con puntos, glosa al margen izquierdo)
+   - Glosa renglón a renglón: «… los coroneles, capitanes y officiales de la gente que se aura de levantar, y deseñalarles
+     los quarteles, y todo sera condicionalmente hasta que venga la respuesta de España, aunque sin decir que se espera,
+     y el motivo que ha avido para ello ha sido considerar que para hazer la eleccion de personas …».
+   Resultado: muy probable (inferido: el mismo renglón, el mismo número de líneas y el hilo de la frase).
+
+Observación sobre los dos «sistemas» del inventario v1
+   - La cifra con puntos (73, 220) y la cifra sin puntos (65) usan las mismas sílabas (zen/zin, fen/fin, gan, san, sen, car)
+     y el mismo signo «4t». Puede ser un solo sistema, o una familia, escrito con o sin puntos (inferido).
+     En la 73 sale «>» delante de cifras («>2», «>4»): quizá sea el 7, como en la carta de Londres de 1687 (NO VERIFICADO).

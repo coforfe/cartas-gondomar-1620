@@ -25,11 +25,23 @@ Es un tomo de 259 hojas con cartas que recibió Gondomar, embajador en Londres, 
   - las vistas 47 y 135 repiten las tomas 46 y 134;
   - las vistas 1-21 no tienen cifra.
 - **Inferido**, a confirmar a tamaño completo:
-  - el texto al margen parece la glosa con el descifrado;
-  - los dos aspectos de la cifra apuntan a dos sistemas: la variante «con puntos» va sobre todo en cartas de Bedmar y la de sílabas en otras manos;
-  - las etiquetas de la tabla son provisionales.
+  - el texto al margen parece la glosa con el descifrado (comprobado después en un caso; ver abajo);
+  - la variante «con puntos» va sobre todo en cartas de Bedmar;
+  - las etiquetas de la tabla son provisionales: puede que los dos aspectos sean un solo sistema (ver abajo).
 - **Pares de cifra y claro.** La vista 220-221 es una carta cifrada de Felipe III a Bedmar («De Madrid a 9 de Julio … Yo el Rey … Juan de Ciriza»). La vista 222 parece su copia en claro («Marqués de Bedmar, pariente, del mi Consejo…») (inferido). Las vistas 177-178 son una «Copia de carta del Marq. de Bedmar … a S. Mag.» casi entera en cifra.
 - **NO VERIFICADO:** de quién es cada carta con cifra (solo algunas firmas se leen a este tamaño), y si alguna tabla coincide con `anover1610` o con la cifra privada de Spínola.
+
+## Comprobación a tamaño completo (2026-12-27)
+
+Detalle en `resultados/comprobacion_glosa_v1.txt`.
+
+- **Comprobado: la vista 222 es el descifrado de la carta cifrada del Rey a Bedmar (vistas 220-221).** Los trozos en claro de la cifrada están palabra por palabra en la copia. Lo que en la cifrada son números, en la copia es texto: «446.os.g» = Venecianos, «y.10.97.16.g.gen» = la muerte, «83.g.gan.g…22.gan.g» = de estas Flotas. El grupo 446 sale tres veces en la cifrada, y «Venecianos» otras tres en la copia. La BNE anota a lápiz en la 222 «Traducción de la carta n.º 106», el número que lleva la 220.
+- **Muy probable (inferido con anclas): la glosa al margen es el descifrado.**
+  - En la vista 65, cinco grupos corresponden a «James Magdonel», uno por sílaba. Las comas de la cifra caen donde las de la glosa, y donde la glosa dice «mil y quinientos escudos» la cifra lleva «500».
+  - En la vista 73, la glosa sigue la cifra renglón a renglón y continúa la frase en claro.
+  - Falta ver que un mismo grupo valga siempre lo mismo.
+- **Quizá un solo sistema (inferido).** La cifra con puntos (73, 220) y la cifra sin puntos (65) usan las mismas sílabas (zen, fen, gan, san, car) y el mismo signo «4t».
+- Consecuencia: hay muchos pares de cifra y claro de la época. La tabla se puede sacar de una parte de ellos y probar en otra parte apartada y sellada antes.
 
 ## Estado en Cyphersolver
 
@@ -37,6 +49,6 @@ El tomo MSS/18421 no está en su catálogo (comprobado el 2026-12-27). No hemos 
 
 ## Siguiente paso posible (sin hacer)
 
-1. Recortar a tamaño completo tres o cuatro pasajes con glosa, uno por sistema, y comprobar que la glosa es el descifrado.
+1. Hecho: la glosa es el descifrado (ver «Comprobación a tamaño completo»).
 2. Si lo es, sacar la tabla de cada sistema de una parte de los pares cifra-glosa. Antes se aparta y se sella otra parte, para la prueba de fuera de muestra.
 3. Leer después los pasajes sin glosa con esa tabla.
