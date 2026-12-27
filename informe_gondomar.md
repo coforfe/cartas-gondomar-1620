@@ -43,12 +43,13 @@ Detalle en `resultados/comprobacion_glosa_v1.txt`.
 - **Quizá un solo sistema (inferido).** La cifra con puntos (73, 220) y la cifra sin puntos (65) usan las mismas sílabas (zen, fen, gan, san, car) y el mismo signo «4t».
 - Consecuencia: hay muchos pares de cifra y claro de la época. La tabla se puede sacar de una parte de ellos y probar en otra parte apartada y sellada antes.
 
-## Prueba 1 · la tabla de las glosas ¿lee cartas que no se usaron? (preparada 2026-12-27, sin comprobar)
+## Prueba 1 · la tabla de las glosas ¿lee cartas que no se usaron? (preparada 2026-12-27, hecha 2026-12-28)
 
 - Scripts: `analisis/particion_prueba1.py`, `analisis/alinear_pares.py`, `analisis/prueba_tabla_glosas.py`
 - Semilla: 20310001
 - Orden: `python3 -I analisis/prueba_tabla_glosas.py . calibrar`, después `... comprobar`
-- Resultados: `resultados/particion_prueba1.tsv`, `resultados/pares_v1.txt`, `resultados/prueba1_tabla_glosas_calibracion.txt`
+- Resultados: `resultados/particion_prueba1.tsv`, `resultados/pares_v1.txt`, `resultados/apartadas_v1.txt`,
+  `resultados/prueba1_tabla_glosas_calibracion.txt`, `resultados/prueba1_tabla_glosas_resultado.txt`
 - Predicción sellada: commit local c025912, antes de transcribir las vistas apartadas
 
 **Idea.** Los secretarios de la época escribieron al margen el texto en claro. De esos pares cifra-claro se saca la tabla por
@@ -68,9 +69,31 @@ alineado (EM), y se mira si la misma tabla lee cartas que no se usaron para saca
   - P2: llega al 39 %.
   - Lo refuta quedar en el percentil 95 de las barajadas o por debajo.
 
-**Resultado.** Pendiente. Falta transcribir las cinco vistas apartadas: primero la cifra, después la glosa.
+**Resultado (comprobado).** Se cumplen las dos predicciones.
+- Transcripción de las apartadas: primero la cifra (commit 8415ea6), después la glosa (commit 0e39777). Para localizar los bloques se
+  miró la vista reducida, y en la 114 un recorte dejó ver parte de la glosa antes de copiar el último renglón de cifra (anotado en el archivo).
+- Recuperado agregado en las cinco vistas: **51 %**. Con 200 tablas barajadas, p95 19 % y p99 20 %; p = 0,005, el mínimo posible con
+  200 barajados. P1 se cumple; P2 (39 %) también; no se refuta.
 
-**Límite.** La medida cuenta letras de la glosa que salen en orden; no es todavía una lectura. Las cartas de Bedmar se leen peor que la del
+| Tramo | Grupos | Recuperado | Grupos conocidos |
+|:---:|:---:|:---:|:---:|
+| 114a | 80 | 58 % | 95 % |
+| 171a | 353 | 51 % | 90 % |
+| 171b | 234 | 46 % | 90 % |
+| 213a | 80 | 56 % | 93 % |
+| 213b | 132 | 47 % | 89 % |
+| 240a | 54 | 73 % | 98 % |
+| 240b | 72 | 51 % | 85 % |
+| 248a | 52 | 42 % | 88 % |
+
+- La tabla da trozos legibles de texto que no se usó para sacarla, por ejemplo en la 171a «que hasta entonces no auia … tomado …
+  sobre lo que se auria de», y en la 240a «… el misterio de quererlo …».
+- En la 213b la tabla sigue dando texto después de donde acaba la glosa («… del palatino que estan notoria»): la glosa de la época
+  parece quedarse corta ahí (inferido; NO VERIFICADO).
+
+**Límite.** La medida cuenta letras de la glosa que salen en orden; la tabla sola no da todavía una lectura limpia (la mitad de las
+letras, con huecos y valores equivocados). Lo que muestra es que la tabla sacada de unas cartas
+sirve para otras del mismo tomo, y refuerza que las glosas son el descifrado (inferido); para leer las cifras sin glosa hará falta una tabla más completa, con más pares de entrenamiento. Las cartas de Bedmar se leen peor que la del
 Rey (vista 231b: 23 %), y puede haber más de una tabla en el tomo (inferido).
 
 ## Estado en Cyphersolver

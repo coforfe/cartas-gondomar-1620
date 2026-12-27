@@ -1,0 +1,29 @@
+prueba 1 · comprobar · semilla 20310001 · tramos apartados 8
+  114a: recuperado 0.584; grupos conocidos 0.95
+    lectura: ·iaunquedel·deedeapailparacuidadoqueauconadeuenconsconesemei·esperatandecuidadodecotomanaiaspereuencioesdeacaporqueiporta·sauesoquees
+    glosa:   irespuestadelacartadelcondeargaillparausqueauiadeuenirconesteitambienesperamosauisodeusdecomotomanailaspreuencionesdeacaporqueimportamuchosaberlopues
+  171a: recuperado 0.508; grupos conocidos 0.90
+    lectura: ·ceodoss·instanciascons·ateteasbaxeren·sesoresemaisse·econbutraepalainatoniendoenias·s·esqueareperesen·ceoeate·a·de·unioaqueseesesndio·lsigutrandoesqueastaenton·esnoauiae··tomado·soreloqueseauriadeateeco··queseauntadoaotraiquequeestenian·paritra·tra·spartesbaxessenasiconestoseandoseszadidoi··u·itadomearen··i·esndire·tiededomea·de·sinquequediessenapartamedeconmuchasrepeicasquemeiteconerenisoobaxeforteo·dienbue·sernin·siescandaasernasastionesdepalatinoenreuessesinca·acontrae·que
+    glosa:   sualtezafueronparaquesesobreseiesequalquieraexecucioncontraelpalatinadoponiendoenellaslasmismasrazonesqueaquirepresentoelagenteinglesadeiunioaqueselesrespondiogeneralmenteasegurandolesqueastaentoncesnoauiaelseñorarchiduquealbertotomadoresolucionsobreloqueseauriadeaerconelnueuoexercitoqueseaiuntadoagoraiquepuestenianordenparairanegociaraotraspartesqueenellasiconestoseandespedidoiauiendolosioinuitadomeablaronenlamismaconformidadiiorespondiremitiendomealarespuestadesuasinquepudiesenapartarmedelloconmuchasreplicasquemeizieronisolofueforzosoañadirenbuenaformaquaniniustasiescandalosas
+  171b: recuperado 0.464; grupos conocidos 0.90
+    lectura: essu·na·trausupandoeire·uiendoes··ni·sipidiendo·a··e·palatinoconuotoe·pesessoacepetadoamaldadescesareapor·i·elegidolopor·iquee·inglaterrazirersusueparerepereuauaassasdemainocotanma·stodoloqualomairen··isincontradeteimeinoteque·notrauanapalatinolmauanebumainodereiqueesun·medioquedeuenaoeintaentadoparnopereudicaeni·a·niarei··quesusasde
+    glosa:   eranlasacionesdelpalatinoenreuelarsesincausacontraelemperadorqueessuseñornaturalusurpandoleireboluiendolesusreinosiestadosipidiendoasistenciaalturcoauiendoelmismopalatinoconbotoexpresoaceptadoasumagestadcesareaporreidebohemiailuegoeligidoloporemperadoriqueelmismoreideinglaterraaunqueerasusuegroreprobabalascosasdeliernocomotanmalechastodoloqualoieronmuibienisincontradezirmeinotequequandonombrabanalpalatinolellamabaneliernodelreiqueesunterminomedioquedeuenauerimbentadoparanopreiudicarleniofenderalemperadornialreiiasucasa
+  213a: recuperado 0.563; grupos conocidos 0.93
+    lectura: as·sdeessedoruenecianosnosores·asdeluanaenqueseueequenolataiereca·asdeparecetrasuiquesonma·sesu·ta·lassqueamaiurepa
+    glosa:   lasdiligenciasdeeseembaxadoruenecianosobrelascosasdelaualtolinaenqueseueequenoquieredexardepareceralossuiosquesonlosmaioresuellacostacañosqueaieneuropa
+  213b: recuperado 0.469; grupos conocidos 0.89
+    lectura: e·queateecuidadodel·de·es·con·asumuchaprudenciai·pereiacoparaciondedores·esagesiburemenquese·ndantrasl·scoseueeao·iportan·squecuidadoua·conueserei·conotecain·delca·adelpalatinoqueestannotoria
+    glosa:   eldiscursoqueazeusdelapazdefranciaesmuiconformeasumuchaprudenciaimuiproprialacomparaciondelosembaxadoresfranceses
+  240a: recuperado 0.727; grupos conocidos 0.98
+    lectura: anemoniodonaemoinoqueedoacanteareisteriodequereloaoano·oqueridoanbues
+    glosa:   antoniodonatoinopuedoalcanzarelmisteriodequererloagoranoauiendoloqueridoantes
+  240b: recuperado 0.508; grupos conocidos 0.85
+    lectura: em·desienbu·oquesedosriatomatranotocantealdos·burigescionnl·li·cientos·mencodequemaldades··la·ssi·nescoci·
+    glosa:   laformadeasientoquesepodriatomarenlotocantealadestribuciondelosmiliducientosducadosconquesumagestadsocorrealamisiondeescocia
+  248a: recuperado 0.420; grupos conocidos 0.88
+    lectura: conuendostrape··enooteadoconbutraesal·inoi·teadeabue·que·necada
+    glosa:   conuendrapasaradelanteenlocomencadocontraelpalatinoigozardelabuenaocasionquediosnosembia
+agregado 0.509; barajadas p95 0.191, p99 0.202; p = 0.0050
+P1 (supera el p99 de las barajadas): se cumple
+P2 (llega a 0.39): se cumple
+refuta (≤ p95 de las barajadas): no
