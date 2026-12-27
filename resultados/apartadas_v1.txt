@@ -1,0 +1,84 @@
+# Prueba 1: vistas apartadas (114, 171, 213, 240, 248), transcritas el 2026-12-28, DESPUÉS de sellar la predicción (commit c025912).
+# Mismo formato y notación que resultados/pares_v1.txt. Una sola lectura, a ojo, a tamaño completo.
+# Orden: primero la cifra de cada vista (recortes del bloque cifrado), después la glosa. Aviso: para localizar el bloque se miró la
+# vista reducida, y en la 114 un recorte de comienzos de renglón dejó ver parte de la glosa antes de terminar la cifra; la cifra ya
+# estaba copiada salvo el último renglón (77 q_ 24 fur 72).
+# No se corrige nunca: las correcciones van en una versión nueva del archivo.
+
+# vista 114, página derecha. Glosa al margen izquierdo e intercalada.
+C 114a 102^ 60 188 83 y 12 ze?
+C 114a 83 14 4t 12 83 13 q x 50 4t y car 13 435 zin 13 28 19 13 83
+C 114a 28 14 v 19 q_ 91 v 72 f 88^ 14
+C 114a 50 431 72 cer 13 4_ 74 co 83 435 83 ti gon 93 as 50 4t 71 TRIUP
+C 114a sen 28 14 v 89 24 72 83 13 87 cor zin 18 4_ cor gan 124^ fan
+C 114a 77 q_ 24 fur 72
+
+# vista 171, dos páginas con cifra. Glosa entre renglones y al margen izquierdo de cada página.
+# El «de» de 171a renglón 10 está en la columna de la glosa y no se copia como grupo.
+C 171a 3^ 88 23 p_ q_ 75 18 v q_ gan v 89 71 91 v q_ 75 13 4t gen 70 71
+C 171a sur 14 son v 149^ fen fon m sen fen len q_ fen 174^ 17
+C 171a 91 v 4 san 14 4t far y 10 3 18 as gon for is 14 v 85 16
+C 171a v 50 4t 71 127+^ q_ 194^ 72 zin 13 sen TRIUP sen fen v 3^ 88
+C 171a 23 14 4t 13 54_ 80_ 13 24^ 83 99 28 v 18 24 13 zin
+C 171a fen 4t 16 q_ R 72 for v 84 24 53_ 123^ da EQ xur san
+C 171a v 85 4t 72 zin A 71 gan 14 v gon v H 72 os 13 28
+C 171a 18 13 14 4t 413 be gon 93 85 189^ fon m sen y 24
+C 171a zin fen 13 28 sin 13 83 A 13 70 14 q 91 es 4t 137^ 18_
+C 171a zin fen 13 A 90 28 v gan 85 13 A 24 san 50 zin
+C 171a fur 72 gen is 13 v 143^ car 12 50 san 136+^ san 142+ q_
+C 171a car gen q_ sur 72 fen as v+ q_ 50 91 v 72 gon fen?
+C 171a A 13 v p_ 72 fer 84 85 50 ca 4t 74 lon 28 73 18 gan
+C 171a 85 94 A 13 m 4t 12 son es v 4t 12 127+ quir+? 50 lon
+C 171a R 72 for v 84 sen 95 gin 14 v^ 85 94 13 4t 12 188^ 83
+C 171a 402 fin v zin fur 84 72 fen as car gan q 94 83 v+
+C 171a 91 v 124+^ q_ sen TRIUP 4t 18 87 q_ zin 94 A 18 70 19 14
+C 171a son v 50 fon 4t 24 sur 14 sor q 70 74 24 fi+ 84 q 14
+C 171a v me+ 36_ zin+ v 18 v 101_+ q_ 50 72 87 v 82 4t 74 71 AST
+C 171a v 4t 71 13 q_ gin 24 v 72 83 4t far y 13 gin os 14 v sen
+C 171a 77 4t 12 q_ fen fin v 87 75 13 91 v 3 san 14 4t gos zin
+C 171b 72 fun 413 as gun san 4t 28 fun q far v 85 4t 14 50
+C 171b sen 79 4t 28 18 14 v 85 4t 14 q_ 75 133^ v 74 50 16_ q_ 50 fir
+C 171b 84 14 v 85 de 13 4t 422 ca 14 4t 127^ far y 13 gin os 91
+C 171b v 28 24 gon 14 40 TRIUP q_ 72 fon 13 88 TRIUP gan 85 13 401
+C 171b 88 fan sen 13 cor 181^ 50 110^ 14 y 16 xir 85 y 24 cor
+C 171b gos 50 zin 14 4t 127^ 183^ ce AST fun q_ 28 14 x son
+C 171b sen TRIUP son 76 28 13 4t 71 q_ 74 71 83 4t len q os ti
+C 171b gan v 93 4t 67_+ q_ gon 85 y 24 175^ 24 len son v 125
+C 171b ga? 50 fin v 91 v 3 san 83 70 18 q 94 50 os gen zin 172^
+C 171b os 4_ m san 28 13 as 4t far y 13 gin os y v+ 93 28 13
+C 171b v 14 4 len q os 83 4t 177^ zin 72 28 v 430 94 84 24
+C 171b zin 83 28 14 as 23 16 q 18 v 27 14 v gan 85 car 12
+C 171b os TRIUP sen 90 28 84 87 q 4t 14 v 18 145^ 13 4t gos v 18
+C 171b 13 4t 177^ 130^ 413 lan q_ 28 q_ 71 13_
+
+# vista 213, página derecha. Dos bloques; glosa al margen izquierdo. («del» antes de 213a y el texto que sigue a cada bloque están en claro.)
+C 213a 71 cus q_ 83 72 fen sul 446 os
+C 213a fon m sen 4t 12 q_ H 74 71 83 y 12 28 13 4t 3 v+ EQ as 14 v zin
+C 213a fen 28 14 16 zin os 8 27 18 14 sen 87 40 13 q_ 83 car 14 88 san
+C 213a 4t 74 fun 50 74 zin fon v 4t 74 93 lon q_ 72 28 v+ H 74 gan
+C 213a H fi q_ zin 13 len es 28 son far
+C 213b 14 4t tis zin A 13 70 14 435 83 y 12 170^ 83 23_ 72 125^ 91 v 36_ EQ
+C 213b 13 fun 124+^ 153^ 50 125^ TRIUP son f R 18 13 4t 12 91 4_ car 13 89 24
+C 213b v 83 4t 74 sul 72 24_ 72 13 4t 74 81 18 4 sen TRI zen fen
+C 213b 11 v 82 t 3 san q_ y 74 18_ q_ ti fen 28 14 16 13 A 24 R 12
+C 213b 124^ 18 4_ cor gan v 4t 74 140^ q_ zin 435 28 13 66_ EQ 91 v 77 fen
+C 213b 177^ 149^ 91 os 70 87 4t 12 18 v 87_ 83 y 12 87 75 13 83 y far y 10
+C 213b gin os zin 72 gan v os gon sin 13
+
+# vista 240, página derecha. Dos bloques; glosa al margen izquierdo. El «de» al comienzo de 240a y «acerca del» antes de 240b están
+# en claro. En 240b renglón 3 hay un trozo tachado de verdad, con raya seguida («p_ 77 4 sin»): no se copia.
+C 240a 13 v 3 88^ 24 v 18 24 85 as 3 88^ 24 50 os fur 14 85 13
+C 240a 4t 87 v 70 13 sen 4t 4_ 50 q_ gen sin 24 83 zin sen R
+C 240a y 24 13 A 24 R 13 os ca 4t 24 zin sin 85 13 v 4 72
+C 240b 88^ 12 36_ 83 da
+C 240b 14 v 4 99 24 zin fen for p_ sin 13 gon 93 san v 4t 24
+C 240b gon 87 v gen 13 y 12 p_ 73 4 sin 81 89 24 v v?
+C 240b y 74 95 y 4t 50 86 89 16 v gon q_ tos TRI 91 v^ zin 401 40^
+C 240b 410 EQ 12 y 13 95 q_ fin 25 v v+ 72 91 89 11
+
+# vista 248, página derecha. Glosa al margen izquierdo. En el renglón 2 hay un grupo con una letra o número añadido encima y debajo
+# («22?» con «≡»): se copia lo que se ve, con duda. «O_?» es un signo redondo con rabo, de lectura dudosa.
+C 248a 91 v 28 14 v p_ san TRIUP da+ R
+C 248a gu 14 v 4t 24 22? EQ 70 13 85 91 v 4 san 14 4t fan y 12 3 88+
+C 248a 18 t 22? 50 xor 70 13 R 83 4t 13 me+ 146^ zin O_? v 74 14 4_
+C 248a 78 13
