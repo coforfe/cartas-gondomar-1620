@@ -1,0 +1,119 @@
+# Pares de cifra y descifrado de la época, para sacar la tabla (prueba 1). Una sola lectura, a ojo, a tamaño completo.
+# Formato: «C <tramo> grupos…» (un renglón de cifra, grupos separados por espacios, sin los puntos)
+#          «G <tramo> texto» (el descifrado de la época: glosa al margen o copia en claro), uno o varios renglones.
+# Notación: ^ = rasgo o tilde encima; _ = subrayado; + = cruz o rasgo que lo atraviesa; ">" se copia como se ve (quizá es el 7);
+#           TRI = triángulo hacia abajo; TRIUP = triángulo hacia arriba; AST = aspa o asterisco; ? = lectura dudosa.
+# No se corrige nunca: las correcciones van en una versión nueva del archivo.
+
+# vista 73, página derecha (firma del marqués de Bedmar en la vista 74). Glosa al margen izquierdo.
+C 73a 50 cor zin os fen fir 14 q 82 28 as A 24 san 83
+C 73a 426 fen 28 13 424+ v^ 85 83 os 4_ m san q 4t
+C 73a >4 91 son es 4t >2 co? >2 50 140+^ 4t >2 83 y
+C 73a 12 54_ zin fen 13 28 san 83 y 14 28 12 v^
+C 73a gan q 50 83 fen v as y 12 q 4t >2 y >4 zin+
+C 73a q gen 4t >2 50 gon 85 TRI AST ru 13 4t 123^ A
+C 73a >1 gan zin 28 16 v^ car 4t 13 188 83 13_ ce
+C 73a fin v^ 83 >0 18 K zin fen >2 cer 13 50 14 y
+C 73a 96 gin 28 24 zin A 13 12 18 19 85 car 13
+C 73a v^ D 13 fin 85 91 v fin v^ san K zin car 12
+C 73a A 13 >0 14 q y 13 ges 83 169^ q 50 zin+ q
+C 73a gen 4t >2 fen sin 13 v 94 v >2 gen q 20 84
+C 73a >1 50 fin fen 28 2>? 19 >2 fen 83 >2 TRIUP AST q
+C 73a y 12 188 83 13_ 12 28 sin 13 fo q 20 84 >1 4_
+G 73a y porque no se pierda una hora del tiempo se va tratando de nombrar los coroneles, capitanes, y officiales de la
+G 73a gente que se aura de levantar, y deseñalarles los quarteles, y todo sera condicionalmente hasta que venga la respuesta
+G 73a de España, aunque sin dezir que se espera; y el motivo que ha auido para ello, ha sido considerar que para hazer la
+G 73a eleccion de personas y quarteles serian menester veinte dias, y si se huuiere de esperar la respuesta de España auria
+G 73a aquellos veinte dias mas de dilacion que seria muy dañosa
+
+# vistas 220-221: «Copia» de carta del Rey al marqués de Bedmar, Madrid, 9 de julio [1620]. El descifrado es la copia en claro
+# de la vista 222 («Traducción de la carta n.º 106»). No se copian las palabras sueltas del margen derecho de la 222, que
+# asoman de la otra cara. «q_» = q con un rasgo como un 7 debajo.
+C 220a D 16 15 v gent 84 85 zan 83 q_ fur 72 zin 16 y 85 as gon zan sur 14 sul 83
+C 220a 446 os q_ 16 v 99_ fan y 18 22 83 10 zen y 178^ EQ 93 y 418? 83 fun
+C 220a 147^ 148^ 186^ 50 fen q_ 16 91 xir 22 10 22 y 12 v 82 72 gan v 446
+C 220a os v 91 t q_ 16 88 y 22 83 zan D 10 83 far fan q 10 13 50 83 q_ 92 m
+C 220a sin q 10 y xur as q_ 93 zan= as q_ zen gin 16 es t 3 san 87 82 q_ zan cor 22
+C 220a gon 76 v f sen 26 18 is 16 v 85 zin os 77 v xar 60 3 san 87 v 85 16 y 93 gan
+C 220a q y 16 for zan os fur 16 82 q_ os gin 89 10 83 y 71 93 gen sin 71 zin D 10
+C 220a v far fan 85 cor fun 93 os f sin 89 fa y 94 v gen 83 y 22 gon 87 v
+C 220a gen 10 y 13 xur 16 q_ 10 91 v 419? 16 83 y 3 san gan 85 zan D 18 91
+C 220a 14 v^ 112? fon m sen 16 y 71 18 14 v gon 83 y 10 ta 91 v 22 y 10 v 83 q_ 72
+C 220a car 10 sor q 93 q 85 q_ z y 22 gan q_ zan fir 16 v fan t 16 v 78 10 q 87 82
+C 220a fi 10 y 10 q_ 89_ 22 89 83 t gan y 72 83 76 90 22 83 y os V m sen 83 22 y 10
+C 220a v 83 fen q_ 91 v 87 26 82 y zin gin 16 es v 97 fro sen 88 y 22 y 23 q 84
+C 220a fro q_ 446 os q_ zan os fen 16 v gin 16 v 82 10 87 72 gen 90 v gen gon
+C 220a 10 v gen q_ 83 y 10 17_ cor zan fin 10 fin sur 16 fen_ sin 10 es 88 far sin
+C 220a 22 10 y 87 q y 10 93 os 83 y 91 fan zan fen gin sin 10 v 97 fro
+G 220a he entendido que despues que el Donato que fue embaxador de Venecianos en Inglaterra salio de aquel Reyno mal
+G 220a satisfecho de su republica, y se recogio a Olanda, estan Venecianos con recelo de que ha de pasar a España, y descubrir
+G 220a algunas maquinas que tienen traçadas, que por esto van previniendo que no venga, y traçando el matarle, porque no
+G 220a pueda dar noticia de las materias que han pasado por su mano, principalmente de lo tocante a la guerra con Saboya y
+G 220a del tratado que hizo en Londres sobre el asiento de la compañia con Olandeses para formar dos Flotas, que piensan
+G 220a embiar cada año a las Indias Occidentales debaxo del nombre de Olandeses con caudal; que tienen mucho recelo los
+G 220a dichos Venecianos que no se entienda aca este intento antes de la execucion, porque si assi fuere, seria necesario
+G 220a alçar la mano de la cosa, que sentirian mucho;
+C 220b xar as q 10 72 gen 85 as
+C 220b gon cor y 10 os gin 89 10 89 16 q_ gan zan fen fan 87 sin 10 83 y da 83
+C 220b gon 85 y 22 85 fro ti 83 y 71 91 fan q_ zan far fan son v+ 16 v 17 y
+C 220b 167^ 60 91 q_ 72 for t 83 v 89 71 zan D 26_ 22 91 v 84 ser sen v gen
+C 220b q_ 166^? q_ 60 y 22 zan far fon 16 v 29_ fon m sen 16 y 3 san gan
+C 220b 85 84 fro 83 y 71 z y 22 gan q_
+G 220b ganar a este Donato por la noticia cierta que se sacaria del, assi de todo lo dicho como de las cosas que pasaron en
+G 220b el Piamonte, y correspondencias que huuo con diferentes Principes, y lo que paso en Inglaterra sobre el tratado dicho
+G 220b de las Flotas,
+C 221c 446 os q_
+G 221c Venecianos
+C 221d y 10 97 16 q_ gen
+G 221d la muerte;
+C 221e 83 q_ gan q_ z y 22 gan q_
+G 221e de estas Flotas,
+
+# vista 231, página izquierda: carta del marqués de Bedmar, Bruselas, 10 de noviembre de 1620 (firma en la página derecha).
+# Glosa al margen izquierdo. La glosa empieza por encima del primer renglón cifrado («por sus tierras…»): puede venir de la
+# vista anterior. «4t» = 4 atravesado por una raya; «4_» = 4 con raya debajo; «R» = signo como una R con lazo; «K» = K.
+C 231a sen v gen es q_ 13 78 14 q_ 3 71 13 4t 74 71_ q_ 4t 71 152^+ q_ 83 75_ car
+C 231a 12 24 TRIUP fon es q fen 13 4t 148^ lan 4t 74 zin gen 94 v zin
+C 231a 13 v 83 91 q_ sen xir R 50 no+ R y 71 93 4t 82 f+? 72 14 v zin
+C 231a 13 v 82 t 14 4_ 81 14 4t 3 74 91 v 442 q_ 50 71_ q_ 60 91 v gon
+C 231a p? 74 4t 74 83 4_ 71 sal q_ 83 4t 12 18 x 4t 72 18 13?
+C 231a 50 24 A 16 14 v gen t 84 85 4t 24 127_ zin 435^ 83 zen 401 D
+C 231a 12 128^ 88^ 85 f son for es q 12 y tri zen fen 424+ 16 v+ 93 v sin
+C 231a p_ y 12 91 v for fin 89 22 v A 4t 96 v ser q san gon 91 es y tre
+G 231a por sus tierras, y assi viene a ser sola la causa de Venecianos que por maldita razon de estado quieren tener
+G 231a abiertas a los hereges las puertas de Italia para oponerse al Papa, y a los que temen que han de corregir, y castigar
+G 231a las maldades, en que andan embueltos con Turcos y hereges, y con todos los demas enemigos de la Iglesia.
+C 231b 50 K R 14 24 zin fen A 13 ti+ 70 13 85 y 12 165^ 14 v zin K
+C 231b sen 24 zin os sar y 3 88^ 13 san es 4_ 76 san 70 74 50 fer fan 8?
+C 231b 4_ m R 72 fen x 28 v 4t 12 87 4t 18 82 p_ TRI^ 4t 136^ 50 83 74
+C 231b 91 v 3 san len v 3 72
+G 231b Yo he entendido lo mismo que V.S., de que su Mag.d ha mandado proponer al Duque de Mantua, que se trate en Madrid la
+G 231b composicion del Monferrato con el Duque de Saboya, y creo que se ha començado la platica, en que creo que no faltaran
+G 231b embaraços y pesadumbres segun la calidad del negocio y de los contrayentes;
+
+# vista 234, página derecha: carta a Gondomar (Bruselas, noviembre de 1620?). Glosa al margen izquierdo.
+# En 234b la glosa repite primero el texto en claro («y todavia espero… acerca de»); se copia solo lo que sigue.
+C 234a 60 171^ 123^ 4t 24 zin TRIUP da EQ 13 72 fen 177^ 91 v 14 y 76 R 24
+C 234a v 83 85 as sul 83 4t far y 13 gin os 91 v 4t 24 175^ 50 4t 12 124+^
+C 234a 153^ 50 que 83 435 v 28 14 4_ 74 72 cer 13 R zin fen 94 90 24
+C 234a san R 12 v 124 72 fan q_ q_ 74 71
+G 234a y particularmente lo que paso a esse Rey con el Baron de Dona Embaxador del Palatino, con lo qual, y la mucha
+G 234a prudencia y cuidado de V.S. devemos esperar que se mejoraran mucho estas cosas,
+C 234b 88^ 13 84 q_ 4 sin
+C 234b 81 89 24 v 83 tus car 13 4t 74 far 88 q_ 85 4 72 zu q_ zin 13
+C 234b v 82 es v 72 91 89 13
+G 234b la distribucion de dinero para los sacerdotes catolicos que andan en Escocia
+
+# vista 168 (siguiente del sorteo): no se transcribe. La glosa está desvaída y cortada por el cosido del margen izquierdo,
+# y no se puede leer entera (decidido a la vista de la glosa, antes de mirar ninguna vista apartada).
+
+# vista 219, página derecha: carta a Gondomar, 1620. Glosa al margen izquierdo.
+C 219a 50 24 fon 50 83 141^ zin fin 4t 12 83 q_ 4t 12 san 89 14? v 83 4t
+C 219a 183^ 14 v 46_ 83 4t far y 12 gin os v 23 fen 72 gen v 84 16 son
+C 219a 13 4_ 71 zin 13 y 24 zen fun 14 as A 71 gan 13 D 24 san q_ AST
+C 219a 4_ 13 len R 14 y sun 50 85 zin 14 y sil cor zin A 71 gan 13 12
+C 219a zin= A 13 67_ y 24 161^ cor 14 4t len R os cer 24 vs v
+C 219a 87 fen 83 28 14 72 TRIUP AST R 91 fan me+ 83 4t 74 71_ q 60
+G 219a yo soy de opinion que si la declaracion del Rey de Inglaterra en favor del Palatino, no se estendiere mas que a lo
+G 219a que suena hasta aora, sera mayor el ruido que el effecto, porque hasta aqui ha hecho lo posible por el hierno, pero
+G 219a nunca se deve esperar cosa buena de los hereges &.

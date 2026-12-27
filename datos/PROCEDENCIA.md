@@ -9,3 +9,11 @@ Descarga autorizada por la persona usuaria el 2026-12-27 («Descarga el tomo ent
 | `raw/bne_mss18421_tomo.pdf` | 265 | 750.224.195 | una JPEG por vista, unos 4.000 × 3.000 px (las de una sola hoja, unos 2.140 × 3.050) | 23:10 | `6b8733b38d33fee8218ae60757b8c8a1ee8648a96f661ffbdab7a57c91a06cbf` |
 
 Nota: un segundo clic en «Descargar» bajó otra copia (23:12). Era idéntica salvo el campo `/ID` del final del PDF, que el servidor genera en cada petición (60 bytes distintos, comprobado con `cmp -l`); se llevó a la papelera.
+
+## Texto de referencia
+
+| Archivo | Origen | Derechos | SHA-256 |
+|:---|:---|:---|:---|
+| `referencia/pg2000_es_quijote.txt` | https://www.gutenberg.org/cache/epub/2000/pg2000.txt; copiado del proyecto de la carta de Londres de 1687 el 2026-12-27, sin descarga nueva | Cervantes, *Don Quijote* (1605-1615). Dominio público; el archivo lleva los términos de Project Gutenberg | `8a3738c61aa507f2319fad526a886c2de74c17c7ba1d64726c53d3591fa62321` |
+
+Se usa en la prueba 1 como control positivo: pasajes de la primera parte cifrados con una tabla del mismo tipo. No va a git.
