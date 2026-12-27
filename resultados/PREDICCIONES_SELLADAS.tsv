@@ -1,0 +1,4 @@
+prueba	archivo	sha256	fecha	sellado
+1	resultados/prueba1_tabla_glosas_prediccion.json	86a86cf8a741c1f8e95b3e5bc02b35e57fa86f5c53b6c90c32c4b0ba074e437b	2026-12-28T00:04:07+01:00	commit local propio, antes de comprobar
+1	resultados/prueba1_tabla_glosas_al_registrar.py.txt	043fffb2f0ba6f8dfed7905791821c8c9b14cb90a5038c52c6fb23b4f5df9d3a	2026-12-28T00:04:07+01:00	commit local propio, antes de comprobar
+1	resultados/prueba1_tabla_glosas_calibracion.txt	2d9e96661f01df07e58b1ce7d619256657107dcab77d5339240667a104781a18	2026-12-28T00:04:07+01:00	commit local propio, antes de comprobar

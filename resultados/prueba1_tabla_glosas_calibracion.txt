@@ -1,0 +1,14 @@
+prueba 1 · calibrar · semilla 20310001 · tramos de entrenamiento 11 · grupos 1146
+  fuera 219a : recuperado 0.516; barajadas p95 0.242, máx 0.274
+  fuera 220a : recuperado 0.518; barajadas p95 0.223, máx 0.255
+  fuera 220b : recuperado 0.707; barajadas p95 0.263, máx 0.333
+  fuera 221c : recuperado 1.000; barajadas p95 0.400, máx 1.000
+  fuera 221d : recuperado 0.875; barajadas p95 0.500, máx 0.625
+  fuera 221e : recuperado 0.846; barajadas p95 0.462, máx 0.615
+  fuera 231a : recuperado 0.431; barajadas p95 0.250, máx 0.308
+  fuera 231b : recuperado 0.231; barajadas p95 0.174, máx 0.244
+  fuera 234a : recuperado 0.430; barajadas p95 0.242, máx 0.282
+  fuera 234b : recuperado 0.600; barajadas p95 0.292, máx 0.354
+  fuera 73a  : recuperado 0.487; barajadas p95 0.209, máx 0.240
+dejar uno fuera, agregado: 0.490; barajadas p95 0.183, p99 0.192
+control positivo (Quijote, tabla inventada como la real; nulos 0.123): recuperado 0.905; barajadas p95 0.205, p99 0.218
