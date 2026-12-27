@@ -82,3 +82,30 @@ C 248a 91 v 28 14 v p_ san TRIUP da+ R
 C 248a gu 14 v 4t 24 22? EQ 70 13 85 91 v 4 san 14 4t fan y 12 3 88+
 C 248a 18 t 22? 50 xor 70 13 R 83 4t 13 me+ 146^ zin O_? v 74 14 4_
 C 248a 78 13
+
+# ---- Glosas, copiadas después de guardar la cifra (commit 8415ea6). ----
+# Se deja fuera lo que la glosa repite del texto en claro que precede al bloque («He visto lo que me dize V.S. de», «Acerca de», «de»).
+# En 114a la glosa va en dos trozos (renglones 1-3 y 4-6) y se copian seguidos. En 171 la glosa de la página izquierda acaba en
+# «escandalosas» y la de la derecha empieza en «eran»; en la derecha sigue bajando por el margen más allá del último renglón cifrado.
+G 114a y respuesta de la carta del Conde Argaill para V.S. que auia de venir con este,
+G 114a y tambien esperamos auiso de V.S. de como toman ai las prevenciones de aca porque importa mucho saberlo pues
+G 171a Su Alteza, fueron para que se sobreseyese qualquiera execucion contra el Palatinado, poniendo en ellas las mismas razones
+G 171a que aqui representó el Agente Ingles a 24 de Junio?, a que se les respondio generalmente, asegurandoles que hasta entonces
+G 171a no auia el Señor Archiduque Alberto tomado resolucion sobre lo que se auria de haer con el nuevo exercito que se ha juntado
+G 171a agora, y que pues tenian orden para yr a negociar a otras partes, que en ellas, y con esto se han despedido, y auiendolos
+G 171a yo inuitado?, me hablaron en la misma conformidad, y yo respondi remitiendome a la respuesta de su A. sin que pudiesen
+G 171a apartarme dello, con muchas replicas que me hizieron, y solo fue forçoso añadir en buena forma quan injustas y escandalosas
+G 171b eran las aciones del Palatino en revelarse sin causa contra el Emperador, que es su señor natural usurpandole y
+G 171b reboluiendole sus Reynos y Estados, y pidiendo asistencia al Turco, auiendo el mismo Palatino con boto expreso aceptado
+G 171b a su Magestad Cesarea por Rey de Bohemia, y luego eligidolo por Emperador, y que el mismo Rey de Inglaterra aunque era
+G 171b su suegro reprobaba las cosas del hierno como tan mal hechas; todo lo qual oieron muy bien, y sin contradezirme, y note,
+G 171b que quando nombraban al Palatino, le llamaban el yerno del Rey, que es un termino medio que deuen auer imbentado para no
+G 171b prejudicarle ni ofender al Emperador ni al Rey? y a su casa.
+G 213a las diligencias de ese Embaxador Veneciano sobre las cosas de la Valtolina, en que se vee que no quiere dexar de parecer
+G 213a a los suyos, que son los mayores vellacos tacaños que ay en Europa,
+G 213b El discurso que haze V.S. de la paz de Francia es muy conforme a su mucha prudencia, y muy propria la comparacion
+G 213b de los Embaxadores Franceses.
+G 240a Antonio Donato, y no puedo alcançar el misterio de quererlo agora, no auiendolo querido antes.
+G 240b la forma de asiento que se podria tomar en lo tocante a la destribucion de los mil y ducientos ducados con que su Magestad
+G 240b socorre a la mision de Escocia?
+G 248a conuendra pasar adelante en lo comencado contra el Palatino, y gozar de la buena ocasion que Dios nos embia.
