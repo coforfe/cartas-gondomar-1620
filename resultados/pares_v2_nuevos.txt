@@ -1,0 +1,109 @@
+# Prueba 2: pares nuevos para ampliar la tabla, en el orden del sorteo (resultados/particion_prueba2.tsv). Mismo formato y notación
+# que resultados/pares_v1.txt; v_ = signo v con un rasgo como un 7 debajo (como q_). Una sola lectura, a ojo, a tamaño completo.
+# Para cada vista se copia primero la cifra y después la glosa. No se corrige nunca: las correcciones van en una versión nueva.
+
+# vista 216, página izquierda (otra mano de la cifra; carta del 26 de octubre de 1620). Dos bloques; glosa al margen izquierdo.
+# El «de» del comienzo lleva punto como los grupos y se copia como grupo. Antes de cerrar el archivo, al ver «12» y «ri» juntos en la
+# vista 169, se corrigió en 216a renglón 2 «12» por «ri» (son grupos distintos).
+C 216a de 20+ A 12 77 K
+C 216a fen 83 v 89 z san 85 10 60 17 y tun 83 y ri v+
+C 216a 22 v_ 12 gen san 435 84 88 91 v_ y 22 175^ 72 83 20?
+C 216a q_ sen 17 K zin fen 97 82 san 72 gan 89 z san
+C 216a 17 t m sen 77 60 lon 72 gon 60 10 p_ 95 san 85
+C 216a 83 zan 72 fen 68_ A 10 lan 83 v 89 z san 85 17 y tun
+C 216a far sen q_ 89 17 t 85 94 18 t 161^ fin os 72 gen 15 17
+C 216a 85 91 fir 10 83 y 10 89 z san zan H sen 22 A 10 m?
+C 216a san 435 fur 72 gon que 16 t 12 fur san q y 22 z ce 90 26?
+C 216a 10 t 76 gin v gan 26 10 t 93 y 12 A 12 co+ 85 zan 72
+C 216a 12 78 y 18 82 p_ 60 v_ xer 15 22 v+ tor+ 169^ zan
+C 216a fin 17 t 85 da gon 82 q_ y 71 89 z san q_ for t p_ san
+C 216a 16 t q_ y 10 son 20+
+C 216b 20+ os 25 m q_ gan t gen y 12 83 A
+C 216b y 12 san 89 22 t cus q_ 60 72 33_ v 83 72 fen 177^
+C 216b zan 427 A 12 sar y gan 85 12 y 10 q_ far y 12 m san q_
+C 216b 60 f son 94 fan v zan A 10 82 85 10 435 cer 22 17 t?
+C 216b sir t os fur 17 83 A 12 88 q 91 fan me+ zan 17 t 72
+C 216b gan v_ 12 far K gan 85 83 20+
+G 216a de auerse descifrado ai el despacho del Conde de Oñate que V.S. dize, con lo qual es de creer que se mudara esta cifra
+G 216a en breue, y yo estoy admirado de que ese hombre aya descifrado el despacho, pareciendome imposible sino es teniendo copia
+G 216a de la cifra, que creo aura V.S. puesto cuidado en aueriguarlo, aunque Juan Baptista Ramala? ha auisado que es abilidad y
+G 216a ingenio de dicha persona, que siendo assi todas las cifras pondra en claro.
+G 216b No obstante la declaracion, diligencias, y esfuerços de ese Rey, que tanto ha faltado a las palabras y promesas que ha dado
+G 216b a V.S., pero en fin no puede hazer cosa buena quien esta tan apartado de nuestro Señor.
+
+# vista 228, página derecha (misma mano de la cifra que la 216). Dos bloques; glosa al margen izquierdo. El «20?» con que acaba el
+# renglón en claro anterior se copia como primer grupo. No se copian los signos sueltos del margen derecho (91, 4t, v), salvo el 13
+# de 228b renglón 3, que sigue el renglón.
+C 228a 20? 12 82 K zan t gan v+ y 22 zin far fan zin 72 ga 4t 22
+C 228a gen t xar t 17 t gen t 84 85 ge 60 os A 12 car 17 89
+C 228a 85 93 y 16 y 91 y 22 zin 22 zan 435 gun 79 91 t 17 y
+C 228a sul v+ 419 zan ce A 10 lan car 10 85 y 12 165^ 17 t
+C 228a sin fan 26 18 17 es 12 154^ 10 77 88 q_ 26 as fur t gan
+C 228a 84 4t 10
+C 228b v 8? y 71 83 H y 10 san 89 22 es q_ 83 72 fen 177^ fon t m?
+C 228b 85 san 82 q_ 60 fan gin v sar H gon sin 71 fur 72 17 t
+C 228b y 12 fun v gan t 89 40 72 83 q sen 17 K zan gon 93 20+ 13
+C 228b san y 71 91 v 71 83 fun A^ 18 17 q os 91 t 93 v sur
+C 228b xar 60 87 y 22 K 83 4t 22 zan 82 10 17 t gen t 83 K
+G 228a a dar quenta de lo que pasa, que es bien lo tengan entendido alla, y no ha parecido mal el coloquio que V.S. tuuo con el
+G 228a Embaxador de Saboya, que aunque a parado la platica en risa viene a proposito aquella puntadilla;
+G 228b Las declaraciones de ese Rey son doradas y satisfactorias, pues en la sustancia es de creer que tomara las cosas de su
+G 228b hierno con mas fuga y calor de lo que da a entender, y procurara
+
+# vista 229, página izquierda (sigue la carta de la 228, Terburen, 2 de noviembre de 1620). Glosa al margen izquierdo; su
+# comienzo puede ser el final de la glosa de 228b.
+C 229a 60 158^ 10 4t 22 A 12 xar t da fun q_ fu v 83 174^ 93
+C 229a es san A+ 10 da 85 12 88 K gan 85 fan 87 q_ 4t 17 cor 72
+C 229a q_ sin gon y 10 36_ 83 tor+ 83 H y 10 san 89 22 t 26 12 y
+C 229a xar 4_ 22 zan 26 10 y 18 x EQ fur 72 v+ for p_ sin 10 fen K
+C 229a sur 17 fen z sen os car 10 83 gen es q y 17 12 y xor 4t v?
+C 229a 77 q xur 17 t 87 12 os 12 son xar q_ fen 83 xor y fer 20+
+C 229a 60 83 v 92 78 17 q_ gan 123^ 17 t gon 85 ce 10 87 fen 84 v?
+C 229a zan y 74 for 91 q_ 94 84 74 83 66_ 4_ 17 12 91 76 q 82 t
+# La glosa de la 229 empieza dos renglones por encima de la cifra («lo hagan assi sus amigos,»): se copia al final de 228b.
+G 228b lo hagan assi sus amigos,
+G 229a de qualquiera manera ha sido acertado sacarle por escrito la forma de dicha declaracion, valga lo que valiere, pues con
+G 229a ella podria ser fuese freno para detenerle algo la verguença a no arrojarse de golpe, y descubiertamente en todo, aunque
+G 229a aca se dize que los pocos medios de hazienda le acobardan.
+
+# vista 169, página izquierda entera (carta firmada por el marqués de Bedmar, 28 de julio de 1620). Dos bloques; glosa al margen
+# izquierdo, que sigue en la columna estrecha de la página derecha. «12» y «ri» son grupos distintos (se ven juntos en 169a r. 9).
+C 169a 4t 74 50 lon A 24 4t x 13 sin 12 A 13 q gon zin 28 27 18 7?
+C 169a fen 13 4t xor 83 4t 24 zin 94 84 70 14 435 83 zen 72 fen
+C 169a 177^ 13 28 18 12 15 v gen t 84 85 zen 16 v 86 v zan q zin
+C 169a fen gon 93 son vs os q_ f y 18 16 xor v 83 ze q_ A y
+C 169a ri far 4t 11 gin os zin 60 28 13 v car 13 12 50 60 zen fen 16 v
+C 169a 78 12 son v 13 zin= 13 402 50 zin 408 72 fen 177^ zin 12
+C 169a 26 18 12 15 v 3 sen v+ q_ gi+ ze car 11 15 y 76 son v v+ 85 as
+C 169a sul v+ y far 4t 11 gin os 26 v 72 fan 91 R gen 22 car 11 15 y
+C 169a 13 q_ 80 25 m 73 for v+ 87 v gun 11 sin 12 ri 83 fun 427 v 22 8?
+C 169a fer 4_ m sun H 24 142^ q_ 91 v gi+ q_ far y 12 m san q_ 22 f?
+C 169a son 94 fan q_ v+ y far 4t 12 gin os 24 A 11 y xur v 95 15 q?
+C 169a 4 son fun lon cor zin gon 85 car 14 88 zin 72 fen v as 4t 85?
+C 169a zin os fen sir 13 83 fun len q os v 18 83 q_ 75 95 v 73 4 R
+C 169a cer 24 os q_ sen 24 zin fen 13 lan v gon 93 85 ze q_ cor 143^ 83
+C 169a 402 cor zin 72 91 fan 125^ 13 x 14 as v+ q_ 28 ru os 24 m q_
+C 169a 427 EQ zin 72 135^ A 13 70 14 q 4t 24 16 v gi+ q_ 146^ 72
+C 169a cer 24 con 158^ 14 fan 77 q y 24 zin 28 27 18 14 sen 16 v+ v?
+C 169a 50 co+ sen 13 435 83 4t 24 zin A ge R 16
+C 169a A 14 D 24 4t x 13 85 124^ 83 zin 14 y ri v+ xer son q_ 26 15 sir?
+C 169a fen 13 ti 84 70 14 435 16 v gen son zu 50 gan v qua 50 fe?
+C 169a 83 435 fur 72 car 14 88 zin fen cor gan san ti gan 4t 14 v y
+C 169a 24 zin 72 fen 177^ 4t 14 A 13 143^ 12 85 zin 424 EQ 91 es 4t
+C 169a tra 83 mu 14 4t 175^ 28 13 91 v q_ 29 18_ 4t 12 81 14 4t gan 8?
+C 169a 75 4 sin 13 80 83 79 A 14 95 13 lon z sen 88 zin ton 13 92 8?
+C 169a san 12 4t 12 17_ 83 4t 76 v 85 72_+ 4t ce os 83 40 13 san 83 13 28 14 q 16 v v?
+C 169a 13 q 4 71 86_ p_ 71 50 cos 72
+# La raya tras 169a renglón 18 no corta la frase de la glosa («…agena de su condicion, no obstante que…»): los 26 renglones van
+# en un solo tramo. Los dos primeros renglones de la glosa («Creo que V.S. procurara fomentar essos zelos,») quedan por encima de
+# la cifra y parecen ser el final de la glosa de la vista 168: no se copian aquí.
+G 169a y yo holgaria harto que huuiese algo de lo que me dize V.S. de que esse Rey auia entendido que en Dunquerque se tomaron
+G 169a unos pliegos de cartas del Conde Palatino, que yuan para ai, y que se embiaron aqui a su A., y que sospecha ese Rey que
+G 169a auia entre ellos alguna carta para el Baron de Dona Embaxador del Palatino en esa Corte, o para el Arcobispo de Cantuaria,
+G 169a Conde de Sutanton?, o de Pembruc, o otros, con algunas palabras o promesas del Palatino, o de algun ministro suyo, porque todo
+G 169a parece que es señal de que no se fia de su hierno, ni de sus ministros, pero no creo que se ayan tomado cartas por orden de
+G 169a su A. porque es cosa muy agena de su condicion, no obstante que es necesario hazerlo en algunas ocasiones, pero yo procurare
+G 169a saber lo que huuiere en ello, y auisare a V.S. de lo que allare. He holgado mucho de que el Conde de Gerosueri? sea como
+G 169a dize V.S., entero Catolico, y tan confidente y amigo de V.S., pues parece que se portara como tal en lo que ese Rey le ha
+G 169a ordenado, y trate con el Duque de Baviera, el qual va con su exercito la buelta de Austria, y de Bohemia, y offrece que
+G 169a despues acudira a la execucion del bando Imperial, aunque no dexara de auer en ello hartas dudas y dilaciones.
