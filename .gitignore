@@ -1,0 +1,10 @@
+*
+!.gitignore
+!informe*.md
+!analisis/
+!analisis/*.py
+!resultados/
+!resultados/*.txt
+!resultados/*.tsv
+!datos/
+!datos/PROCEDENCIA.md
