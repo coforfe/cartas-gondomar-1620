@@ -1,0 +1,24 @@
+palabras enteras de la clave, por documento, antes de corregir · tabla que no ha visto el documento · lectura sin nulos
+vista	archivo	enteras	palabras	porcentaje
+73	pares_v1	46	93	49
+219	pares_v1	30	54	56
+220	pares_v1	92	195	47
+221	pares_v1	2	6	33
+231	pares_v1	30	123	24
+234	pares_v1	20	48	42
+114	apartadas_v1	22	37	59
+171	apartadas_v1	140	240	58
+213	apartadas_v1	42	62	68
+240	apartadas_v1	28	45	62
+248	apartadas_v1	11	19	58
+169	pares_v2_nuevos	138	239	58
+216	pares_v2_nuevos	65	120	54
+228	pares_v2_nuevos	47	84	56
+229	pares_v2_nuevos	24	51	47
+85	apartadas_v2	30	50	60
+126	apartadas_v2	37	50	74
+127	apartadas_v2	15	44	34
+142	apartadas_v2	35	52	67
+143	apartadas_v2	40	66	61
+177-178	carta del 5 de agosto (tabla sin la 171)	196	342	57
+total de las vistas con glosa		894	1678	53

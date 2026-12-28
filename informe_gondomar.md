@@ -174,3 +174,72 @@ El tomo MSS/18421 no está en su catálogo (comprobado el 2026-12-27). No hemos 
 - Tema: los enviados de Jacobo I piden a los Archiduques que el ejército no entre en el Palatinado. Bedmar contesta y nota que
   llaman a Federico «el yerno del Rey».
 - La 152 no tiene traducción; su lectura es más dudosa.
+
+## Respuesta a Cyphersolver, issue 4580 (2026-12-28)
+
+El 2026-12-28 Dbourdeau pidió cuatro cosas: cotejar la tabla con una clave impresa, corregirla con la carta del 5 de agosto, contar
+palabras enteras por documento y dar una lectura con palabras separadas de la vista 152.
+
+### 1. La clave impresa: es la misma cifra (comprobado)
+
+- José Luis Rodríguez Gómez reconstruyó el nomenclátor de la «cifra general» de 1620 a partir de una carta del conde de Oñate al
+  archiduque Alberto (Viena, 28-VI-1620; Real Biblioteca, II/2209, doc. 69): *Avisos. Noticias de la Real Biblioteca* 28, n.º 98
+  (2022), pp. 6-8. La web de la revista frena la lectura automática; la persona usuaria bajó el PDF con su navegador
+  (`datos/PROCEDENCIA.md`).
+- Se copió a mano su nomenclátor (246 entradas, en seis bloques; no va a git) y se cotejó con nuestra tabla v1, que sale solo de
+  nuestros pares (`analisis/cotejar_rodriguez2022.py`, recuento en `resultados/cotejo_rodriguez2022.txt`):
+
+| Bloque del artículo | Coinciden | Parciales | Difieren | No los tenemos | Notación dudosa |
+|:---|:---:|:---:|:---:|:---:|:---:|
+| 1 · alfabeto | 32 | 0 | 10 | 4 | 4 |
+| 2 · sílabas de dos letras | 24 | 0 | 3 | 0 | 1 |
+| 3 · sílabas de tres letras | 32 | 0 | 1 | 1 | 1 |
+| 4 · palabras, números de tres cifras | 18 | 11 | 16 | 24 | 0 |
+| 5 · palabras, números subrayados | 0 | 4 | 9 | 12 | 0 |
+| 6 · palabras, grupos de letras | 0 | 12 | 13 | 14 | 0 |
+| **Total** | **106** | **27** | **52** | **55** | **6** |
+
+  En el alfabeto, «coinciden» incluye las dos «h» (A y D), que nuestra tabla da como nulas porque la h inicial se quita al
+  normalizar las glosas.
+- **Es la misma cifra.** En el alfabeto y las sílabas coinciden 88 de 102 valores comparables.
+- **Por qué difieren las palabras (inferido).** Nuestro alineador solo deja valer palabra entera a los números de tres cifras.
+  A los números subrayados y a los grupos de letras, que en el artículo son palabras (ze = carta, gos = emperador), les da trozos
+  (ze = «cart», gos = «emp»). Muchas palabras salen una o dos veces en nuestros pares.
+- **Diferencias firmes** (3 usos o más y respaldo 0,5 o más en nuestra tabla): 22 = o (artículo a; 41 usos), zin = que
+  (artículo qui; 83 usos), 77 = ue (artículo e y be; 13 usos), ca = en (artículo «aviendo»; 3 usos), ge = a (artículo «allí»; 3
+  usos). Pueden ser errores de una de las dos tablas o variantes de la misma cifra general: NO VERIFICADO.
+- **Lo que nuestra tabla añade** (firmes, no están en el artículo): 24 = o, 28 = u, v+ = de, R = r, sir = fi, sul = dor, 402 = su,
+  419 = Saboya, 23 subrayado = Francia, entre otros (14 en total).
+- Consecuencia: la tabla no es nuestra; es la del artículo, ampliada y corregida con los pares del tomo. Se cita siempre.
+
+### 2. Corrección de la tabla con la carta del 5 de agosto (edición)
+
+- Tabla v2 (`analisis/tabla_gondomar_v2.py`, `resultados/tabla_gondomar_v2.tsv`): la v1 más la cifra de 177-178 con su traducción
+  de la época como un par más. La vista 152 queda fuera. La v1 no se toca.
+- Grupos firmes: de 98 a 113. Cambian 88 grupos en valor o en respaldo (`resultados/tabla_v1_v2_cambios.tsv`). Cinco valores del
+  diccionario pasan a coincidir con el artículo: 76 = ba, 127 = misma, 174 = qualquiera, 413 = señor, 19 = i.
+- Los signos débiles siguen débiles: q_ = s (respaldo 0,30), 4t = l (0,50) y A (nulo en el 73 %). El artículo explica dos:
+  - A y D valen h, que se quita al normalizar las glosas;
+  - q_ vale s, y las glosas juntan «ss» en una «s», así que uno de los dos signos sobra como nulo (inferido).
+
+### 3. Palabras enteras por documento, antes de corregir (comprobado)
+
+`analisis/contar_palabras.py`, `resultados/palabras_enteras_v1.tsv`. Cada documento se lee con una tabla que no lo ha visto
+(sin nulos). Una palabra cuenta si sale entera, letra a letra, dentro de un mismo tramo igual.
+
+- En las 20 vistas con glosa: 894 de 1678 palabras (53 %); de 24 % (vista 231) a 74 % (vista 126).
+- Carta del 5 de agosto, con la tabla sin la 171: 196 de 342 (57 %). Cyphersolver cuenta 210 de 342 sobre la salida publicada, que
+  se hizo con la tabla que incluía la 171.
+- **Con la clave combinada** (`analisis/clave_combinada.py`): artículo donde da valor, nuestra tabla sin la 171 donde no. El
+  artículo da valor al 87 % de los grupos de esta carta. Resultado: **213 de 342 palabras (62 %)**, y recupera el **81,3 %** de las
+  letras (nuestra tabla sola, 70,2 %; 200 claves combinadas barajadas, p99 25,3 %). Ninguna de las dos fuentes había visto esta
+  carta. No es prueba sellada.
+
+### 4. Lectura de la vista 152 con palabras separadas (edición)
+
+En `lectura_152_v2.md`. Se lee con la clave combinada; la tabla nuestra es la v2. Con el artículo, 401 = Su Majestad, no
+«bohemia». La frase queda así: «… acudirán a resistir a las de Su Majestad …». El tema parece ser la paz entre Baviera y la Unión
+protestante (tratado de Ulm, julio de 1620), que deja libres a las tropas de la Unión frente al ejército de Spínola (inferido).
+
+**Avance.** La tabla es en lo esencial la de Rodríguez Gómez (2022), ampliada con los pares del tomo. Leída junto con ella, la
+carta del 5 de agosto sube del 70 % al 81 % de las letras de su traducción. La 152 queda leída en buena parte, con corchetes.

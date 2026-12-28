@@ -1,0 +1,15 @@
+lectura de la vista 152 con la tabla v2 (4696 grupos de entrenamiento) · edición
+Clave: [x?] = grupo visto menos de 3 veces o con respaldo < 0,5; · = grupo nunca visto en los pares.
+grupos firmes (3 usos o más, respaldo 0,5 o más): v1 98, v2 113
+
+grupo a grupo:
+435=[u?]  13=a  28=u  san=ra  14=e  v=n  gen=te  v=n  84=di  85=do  ti=co  14=e  4t=[l?]  tra=[tez?]  83=de  mu=de  A=[g?]  13=a  67_=[cho?]  28=u  as=[na?]  36_=[na?]
+83=de  420=·  24=o  170^=[paz?]  91=co  v=n  4=[t?]  74=[os?]  71_=[na?]  q_=[s?]  83=de  go=·  18=i  13=a  8=[de?]  27=u  v+=de  93=ma  v=n  83=de  y=l  12=a  28=u
+v=n  19=i  23=[o?]  t=n  zin=que  q_=[s?]  AST=ra  83=de  A=[g?]  13=a  q=r  gon=to  22_=·  car=par  13=a  4t=[l?]  13=a  16=e  v=n  4=[t?]  san=ra  82=da  zin=que
+13=a  28=u  18=i  12=a  83=de  A=[g?]  13=a  70=[z?]  16=e  sen=re  4t=[l?]  137^=[exercito?]  EQ=[e?]  85=do  18_=[ex?]  83=de  401=[bohemia?]  cor=por  zin=que  zan=que  82=da
+v=n  85=do  83=de  fen=se  4_=[m?]  76=ba  san=ra  70=[z?]  13=a  p_=d  74=[os?]  83=de  4t=[l?]  71=as  33_=[zos?]  q_=[s?]  83=de  4=[t?]  v+=de  mu=de  zin=que  fon=so
+v=n  gon=to  p_=d  71=as  4t=[l?]  71=as  83=de  y=l  13=a  105^=[conuiniente?]  zu+=·  13=a  92=[cu?]  84=di  san=ra  as=[na?]  sen=re  q_=[s?]  73=[is?]  gin=ti  san=ra
+4t=[l?]  71=as  83=de  401=[bohemia?]  91=co  v=n  zin=que  fen=se  84=di  Z=·  sir=fi  92=[cu?]  4=[t?]  gan=ta  san=ra  4t=[l?]  13=a  sel=·  124^=[mucho?]
+
+corrida:
+uauraentendidocoeltezdedegachounanade·opazcontosnasde·iadeudemandelaunionquesradegarto·paralaentradaqueauiadegazerelexercitoedoexdebohemiaporquequedandodesembarazadosdelaszossdetdedequesontodaslasdelaconuiniente·acudiranaresistiralasdebohemiaconquesedi·ficuttarala·mucho

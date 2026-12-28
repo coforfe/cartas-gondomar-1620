@@ -1,0 +1,12 @@
+cotejo con el nomenclátor de Rodríguez Gómez (Avisos 98, 2022) · nuestra tabla: tabla_gondomar_v1.tsv (solo nuestros pares)
+bloque	coincide	parcial	h muda	difiere	no la tenemos	notación dudosa	total
+1 alfabeto	30	0	2	10	4	4	50
+2 silabario (dos letras)	24	0	0	3	0	1	28
+3 silabario (tres letras)	32	0	0	1	1	1	35
+4 diccionario, números de tres cifras	18	11	0	16	24	0	69
+5 diccionario, números subrayados	0	4	0	9	12	0	25
+6 diccionario, letras	0	12	0	13	14	0	39
+total	104	27	2	52	55	6	246
+de las 185 entradas que tenemos y se pueden comparar: coinciden 106, parciales 27, difieren 52
+grupos firmes de nuestra tabla (3 usos o más, respaldo 0,5 o más) que el artículo no recoge: 14
+  24=o, 28=u, v+=de, R=r, sul=dor, me+=bue, 402=su, sir=fi, 23_=fran, 419=saboia, ga=bi, gi+=gun, vs=nu, zin+=qua

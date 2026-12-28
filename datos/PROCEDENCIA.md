@@ -17,3 +17,11 @@ Nota: un segundo clic en «Descargar» bajó otra copia (23:12). Era idéntica s
 | `referencia/pg2000_es_quijote.txt` | https://www.gutenberg.org/cache/epub/2000/pg2000.txt; copiado del proyecto de la carta de Londres de 1687 el 2026-12-27, sin descarga nueva | Cervantes, *Don Quijote* (1605-1615). Dominio público; el archivo lleva los términos de Project Gutenberg | `8a3738c61aa507f2319fad526a886c2de74c17c7ba1d64726c53d3591fa62321` |
 
 Se usa en la prueba 1 como control positivo: pasajes de la primera parte cifrados con una tabla del mismo tipo. No va a git.
+
+## Artículo con la clave impresa (2026-12-28)
+
+| Archivo | Origen | Derechos | Bytes | SHA-256 |
+|:---|:---|:---|:---:|:---|
+| `raw/jluis_rodriguez,+9803.pdf` | José Luis Rodríguez Gómez, «Criptoanálisis de una carta en cifra del conde de Oñate al archiduque Alberto y reconstrucción del nomenclátor», *Avisos. Noticias de la Real Biblioteca* 28, n.º 98 (2022), pp. 6-8; https://avisos.realbiblioteca.es/index.php/Avisos/article/download/813/705 | De su autor y de la revista (Patrimonio Nacional); revista en abierto. Se cita; no se publica su tabla | 271.074 | `2c5c52e6b43d0ff58820329fbde8e06516573511b14df260186602deb5e9ea0d` |
+
+La web de la revista frena la lectura automática con una prueba antibots; no se esquivó. La persona usuaria lo descargó con su navegador y lo dejó en `raw/` el 2026-12-28 a las 14:37. PDF de 3 páginas (QuarkXPress, 20-I-2023). Copia a mano de su nomenclátor en `derivados/avisos98/nomenclator_rodriguez2022.tsv` (246 entradas); imágenes de sus tablas a 300 ppp en `derivados/avisos98/`. Nada de esto va a git.
