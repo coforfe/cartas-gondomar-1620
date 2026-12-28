@@ -221,6 +221,20 @@ def descifrar(grupos, tabla):
     return "".join(out)
 
 
+def descifrar_sin_nulos(grupos, tabla):
+    """Como descifrar, pero un grupo que alguna vez vale algo nunca se lee como nulo: toma su valor no nulo más frecuente.
+    Añadido el 2026-12-28 para la prueba 2 (calibrado solo con pares de entrenamiento); no cambia descifrar."""
+    out = []
+    for g in grupos:
+        if g in tabla:
+            nn = [s for s, _ in tabla[g].most_common() if s]
+            s = nn[0] if nn else ""
+            out.append(s.lstrip("#").replace(" ", ""))
+        else:
+            out.append("·")
+    return "".join(out)
+
+
 def comparar(texto, palabras):
     """Parte de las letras de la glosa que aparecen, en orden, en el texto descifrado (bloques de 2+ letras)."""
     import difflib
