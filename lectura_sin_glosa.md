@@ -2,7 +2,7 @@
 
 **Qué es.** Se ha aplicado la tabla de las pruebas 1 y 2, entrenada con todos los pares de cifra y glosa (3876 grupos), a tres
 bloques que no llevan glosa al margen. Es edición, no prueba. Salida literal en `resultados/lectura_sin_glosa_v1.txt`; cifra en
-`resultados/sin_glosa_v1.txt`.
+`resultados/sin_glosa_v1.txt`. La vista 152 se lee ahora con otra clave, la combinada; se explica en su apartado.
 
 **Ojo:** la vista 171, con glosa, es otra copia de la segunda mitad de la carta de 177-178. Esa parte ya la leyó la secretaría de
 Gondomar; lo nuevo de 177-178 es sobre todo el principio.
@@ -66,23 +66,40 @@ No tiene glosa y no se ha encontrado traducción. La parte en claro de la carta 
 Mag. que ha de sacar en Campaña el S. Marques Spinola». Quién la firma no se ha comprobado: una nota al margen de la vista parece
 decir «El Conde de Añober» (NO VERIFICADO).
 
-**Salida de la tabla** (comprobado): «sauraentendidocoelsudelosaachounana de·opazcontosnasde·iadeudemandelau nnirtenquesradeaarto·
-paralaentradaque auiadeaazerelexercitolledoportdebohemiaporquequeda ndodesemronrazadosdelaszossdetdelosqueso ntodaslasdela
-conuiniente·acudiranaresistira lasdebohemiaconquesedi·ficuttarala·mucho».
+**Con qué clave se lee.** Desde el 28 de diciembre de 2026 por la tarde, con la clave combinada: el nomenclátor impreso de José Luis
+Rodríguez Gómez (*Avisos. Noticias de la Real Biblioteca* 28, n.º 98, 2022, pp. 6-8) donde da valor, y nuestra tabla v2 donde no. De los
+151 grupos, 129 toman el valor del artículo; 17, el de nuestra tabla (4 de ellos dudosos), y 5 no se han visto nunca. La vista 152 no se
+usó para sacar ninguna de las dos.
 
-**Lectura propuesta (inferido, más dudosa que la anterior).**
+**Salida de la clave** (comprobado, `resultados/clave_combinada_v1.txt`):
 
-> [V.S. ha]urá entendido … de los … para la entrada que auía de hazer el exército … de Bohemia, porque queda[ndo] … todas las de la
-> [·] … acudirán a resistir a las de Bohemia, con que se dificultará la … mucho.
+```text
+uuestraseñoriaauraentendidocomoelduquedebauieraaechounaformade·opazconoosereiesdealemaniadeedemandelaunionquisradearto·p
+aralaenoradaquiauiadeazerelnueuaedoeiercitodesumaiestadporquiquedandodesembarazadosdelasfuerzasdeodebauieraquisontodasla
+sdelaconuiniente·acudiranaresistiralasdesumaiestadconquisedi·ficuotarala·mucho
+```
 
-El tema parece ser la entrada del ejército de Spínola y su efecto en la guerra de Bohemia. Quién acude a resistir a quién no se puede
-decir con seguridad: falta la palabra que va tras «todas las de la».
+**Lectura propuesta (inferido, más dudosa que la anterior).** Las notas a cada duda están en [`lectura_152_v2.md`](lectura_152_v2.md).
+
+> Vuestra Señoría aurá entendido cómo el duque de Baviera ha hecho una forma de [·] o [paz] con [l]os herejes de Alemania, [de e de
+> man] de la Unión, que [se]rá de harto [·] para la en[t]rada que auía de hazer el nueuo [e] [·] exército de Su Majestad; porque,
+> quedando desembaraçados de las fuerzas de[l] de Baviera, que son todas las de la [¿Liga?] [·], acudirán a resistir a las de Su
+> Majestad, con que se di[·]ficu[l]tará la [·] mucho.
+
+**De qué trata (inferido).** Baviera ha hecho una paz o tregua con los protestantes de Alemania, la Unión. Libres de las fuerzas de
+Baviera, las de la Unión podrán ir a resistir al nuevo ejército de Su Majestad, el que Spínola va a llevar al Palatinado. Encaja con el
+tratado de Ulm, de julio de 1620, entre la Liga católica y la Unión (contexto conocido; NO VERIFICADO aquí con otra fuente).
+
+**Corrección (28 de diciembre de 2026).** La primera lectura, hecha solo con nuestra tabla, decía: «acudirán a resistir a las de
+Bohemia», y veíamos en ella el efecto del ejército en la guerra de Bohemia. Era un error. El grupo 401 sale solo tres veces en nuestras glosas y
+la tabla le daba «Bohemia» con poco respaldo (0,33); en la clave impresa es «Su Majestad». La frase cambia de sentido: a quien van a
+resistir es al ejército español. La salida de la primera lectura sigue en `resultados/lectura_sin_glosa_v1.txt`.
 
 ## Límite
 
-- En los tres bloques, entre el 56 % y el 63 % de los grupos tienen un valor firme: vistos 3 veces o más y respaldados por la mitad
-  de sus usos al menos. El resto es dudoso o no se ha visto nunca.
+- Con la tabla de las pruebas 1 y 2, en los tres bloques, entre el 56 % y el 63 % de los grupos tienen un valor firme: vistos 3
+  veces o más y respaldados por la mitad de sus usos al menos. El resto es dudoso o no se ha visto nunca.
 - La lectura de la 152 no tiene con qué cotejarse.
 - La traducción de 177-178 se vio después de leer la cifra, pero antes de calcular el cotejo; no es una prueba sellada.
-- Lo que va sin corchetes en las dos lecturas está, en orden, en la salida literal de la tabla: el 96,1 % de las letras en 177-178 y
-  el 99,3 % en la 152 (`analisis/cotejo_lectura_gondomar.py`).
+- Lo que va sin corchetes en las dos lecturas está, en orden, en la salida literal con que se leyó cada una: el 96,1 % de las letras en
+  177-178 y el 97,9 % en la 152 (`analisis/cotejo_lectura_gondomar_v2.py`).

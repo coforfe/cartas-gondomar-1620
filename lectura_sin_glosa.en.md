@@ -2,7 +2,7 @@
 
 **What this is.** The key from tests 1 and 2, trained on all the cipher-and-gloss pairs (3876 groups), was applied to three stretches
 that have no gloss in the margin. This is an edition, not a test. Literal output in `resultados/lectura_sin_glosa_v1.txt`; cipher in
-`resultados/sin_glosa_v1.txt`. The quotations stay in the Spanish of 1620; an English summary follows each one.
+`resultados/sin_glosa_v1.txt`. View 152 is now read with another key, the combined one; its section explains it. The quotations stay in the Spanish of 1620; an English summary follows each one.
 
 **Note:** view 171, which has a gloss, is another copy of the second half of the letter on 177-178. That part had already been read by
 Gondomar's secretariat; what is new in 177-178 is mostly the beginning.
@@ -75,26 +75,47 @@ It has no gloss and no translation has been found. The clear part of the letter 
 which the Marquis Spínola is to take into the field”. Who signed it has not been checked: a marginal note on the view seems to say
 “El Conde de Añober” (NOT VERIFIED).
 
-**Output of the key** (checked): “sauraentendidocoelsudelosaachounana de·opazcontosnasde·iadeudemandelau nnirtenquesradeaarto·
-paralaentradaque auiadeaazerelexercitolledoportdebohemiaporquequeda ndodesemronrazadosdelaszossdetdelosqueso ntodaslasdela
-conuiniente·acudiranaresistira lasdebohemiaconquesedi·ficuttarala·mucho”.
+**Which key is used.** Since the afternoon of 28 December 2026, the combined key: the printed nomenclator of José Luis Rodríguez Gómez
+(*Avisos. Noticias de la Real Biblioteca* 28, no. 98, 2022, pp. 6-8) where it gives a value, and our table v2 where it does not. Of the 151
+groups, 129 take the article's value; 17, that of our table (4 of them doubtful), and 5 have never been seen. View 152 was not used to
+build either of them.
 
-**Proposed reading (inferred, more doubtful than the previous one).**
+**Output of the key** (checked, `resultados/clave_combinada_v1.txt`):
 
-> [V.S. ha]urá entendido … de los … para la entrada que auía de hazer el exército … de Bohemia, porque queda[ndo] … todas las de la
-> [·] … acudirán a resistir a las de Bohemia, con que se dificultará la … mucho.
+```text
+uuestraseñoriaauraentendidocomoelduquedebauieraaechounaformade·opazconoosereiesdealemaniadeedemandelaunionquisradearto·p
+aralaenoradaquiauiadeazerelnueuaedoeiercitodesumaiestadporquiquedandodesembarazadosdelasfuerzasdeodebauieraquisontodasla
+sdelaconuiniente·acudiranaresistiralasdesumaiestadconquisedi·ficuotarala·mucho
+```
 
-*In English.* “Your Lordship will have understood … for the entry that the army was to make … of Bohemia, because … all those of the
-[·] … will hasten to resist those of Bohemia, whereby the … will be much hindered.”
+**Proposed reading (inferred, more doubtful than the previous one).** The notes on each doubt are in
+[`lectura_152_v2.md`](lectura_152_v2.md) (in Spanish).
 
-The subject seems to be the entry of Spínola's army and its effect on the war in Bohemia. Who hastens to resist whom cannot be said
-with certainty: the word after “todas las de la” is missing.
+> Vuestra Señoría aurá entendido cómo el duque de Baviera ha hecho una forma de [·] o [paz] con [l]os herejes de Alemania, [de e de
+> man] de la Unión, que [se]rá de harto [·] para la en[t]rada que auía de hazer el nueuo [e] [·] exército de Su Majestad; porque,
+> quedando desembaraçados de las fuerzas de[l] de Baviera, que son todas las de la [¿Liga?] [·], acudirán a resistir a las de Su
+> Majestad, con que se di[·]ficu[l]tará la [·] mucho.
+
+*In English.* “Your Lordship will have understood how the Duke of Bavaria has made a kind of [·] or [peace] with the heretics of Germany,
+[…] of the Union, which will be of much [·] for the entry that His Majesty's new army was to make; because, being rid of the forces of
+the one of Bavaria, which are all those of the [League?] [·], they will hasten to resist those of His Majesty, whereby the [·] will be much
+hindered.”
+
+**What it is about (inferred).** Bavaria has made a peace or truce with the Protestants of Germany, the Union. Freed from Bavaria's
+forces, those of the Union will be able to go and resist His Majesty's new army, the one Spínola is to take into the Palatinate. It fits
+the treaty of Ulm, of July 1620, between the Catholic League and the Union (well-known context; NOT VERIFIED here against another source).
+
+**Correction (28 December 2026).** The first reading, made with our table alone, said “acudirán a resistir a las de Bohemia” (they will
+hasten to resist those of Bohemia), and we took it to be about the army's effect on the war in Bohemia. That was a mistake. Group 401 turns
+up only three times in our glosses and the table gave it as “Bohemia” with little support (0.33); in the printed key it is “Su Majestad” (His Majesty).
+The sentence changes meaning: the army they will resist is the Spanish one. The output of the first reading is still in
+`resultados/lectura_sin_glosa_v1.txt`.
 
 ## Limits
 
-- In the three stretches, between 56% and 63% of the groups have a firm value: seen 3 times or more and supported by at least half
+- With the key from tests 1 and 2, in the three stretches, between 56% and 63% of the groups have a firm value: seen 3 times or more and supported by at least half
   their uses. The rest are doubtful or have never been seen.
 - The reading of view 152 has nothing to be checked against.
 - The translation of 177-178 was seen after the cipher was read, but before the comparison was computed; it is not a sealed test.
-- What is outside brackets in both readings is, in order, in the literal output of the key: 96.1% of the letters in 177-178 and 99.3%
-  in 152 (`analisis/cotejo_lectura_gondomar.py`).
+- What is outside brackets in both readings is, in order, in the literal output each was read from: 96.1% of the letters in 177-178 and
+  97.9% in 152 (`analisis/cotejo_lectura_gondomar_v2.py`).

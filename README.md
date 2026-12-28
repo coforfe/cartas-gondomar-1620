@@ -213,7 +213,8 @@ Details, sealed predictions and limits in [`informe_gondomar.md`](informe_gondom
   the cipher was fully copied; this is recorded.
 - **The measure is partial.** It counts the gloss letters that appear in order in the reading; it does not say the reading is clean.
 - **The reading of view 152 is editorial:** there is nothing to check it against.
-- **The commented reading matches the key.** Of the letters outside brackets, 96% (177-178) and 99% (152) are in the literal output.
+- **The commented reading matches the key.** Of the letters outside brackets, 96% (177-178) and 98% (152) are in the literal output
+  each block was read from.
 - **Search for earlier readings.** The key of this *cifra general* was published by Rodríguez Gómez (2022), from a letter of the Count of Oñate; we learnt of it from the Cyphersolver maintainers on 28 December 2026. The volume is not in the Cyphersolver catalogue (checked on 27 December 2026). We have found no
   earlier reading.
 
@@ -228,7 +229,7 @@ python3 -I analisis/prueba_tabla_glosas.py . comprobar
 python3 -I analisis/prueba_tabla_ampliada.py . comprobar
 python3 -I analisis/leer_sin_glosa.py . resultados/sin_glosa_v1.txt
 python3 -I analisis/cotejar_traduccion_sin171.py .
-python3 -I analisis/cotejo_lectura_gondomar.py . lectura_sin_glosa.md resultados/lectura_sin_glosa_v1.txt
+python3 -I analisis/cotejo_lectura_gondomar_v2.py . lectura_sin_glosa.md
 python3 -I analisis/tabla_gondomar.py .
 python3 -I analisis/tabla_gondomar_v2.py .
 python3 -I analisis/contar_palabras.py .

@@ -214,8 +214,8 @@ Detalle, predicciones selladas y límites en [`informe_gondomar.md`](informe_gon
   glosa antes de acabar de copiar la cifra; está anotado.
 - **La medida es parcial.** Cuenta las letras de la glosa que salen en orden en la lectura; no dice que la lectura sea limpia.
 - **La lectura de la 152 es edición:** no tiene con qué cotejarse.
-- **La lectura comentada casa con la tabla.** De las letras que van sin corchetes, el 96 % (177-178) y el 99 % (152) están en la
-  salida literal.
+- **La lectura comentada casa con la clave.** De las letras que van sin corchetes, el 96 % (177-178) y el 98 % (152) están en la
+  salida literal con que se leyó cada bloque.
 - **Búsqueda de lecturas anteriores.** La clave de esta *cifra general* la publicó Rodríguez Gómez (2022), a partir de una carta del conde de Oñate; nos la señalaron los responsables de Cyphersolver el 28 de diciembre de 2026. El tomo no está en el catálogo de Cyphersolver (comprobado el 27 de diciembre de 2026). No
   hemos encontrado ninguna lectura anterior.
 
@@ -230,7 +230,7 @@ python3 -I analisis/prueba_tabla_glosas.py . comprobar
 python3 -I analisis/prueba_tabla_ampliada.py . comprobar
 python3 -I analisis/leer_sin_glosa.py . resultados/sin_glosa_v1.txt
 python3 -I analisis/cotejar_traduccion_sin171.py .
-python3 -I analisis/cotejo_lectura_gondomar.py . lectura_sin_glosa.md resultados/lectura_sin_glosa_v1.txt
+python3 -I analisis/cotejo_lectura_gondomar_v2.py . lectura_sin_glosa.md
 python3 -I analisis/tabla_gondomar.py .
 python3 -I analisis/tabla_gondomar_v2.py .
 python3 -I analisis/contar_palabras.py .
