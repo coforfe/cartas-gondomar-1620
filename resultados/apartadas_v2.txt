@@ -48,3 +48,25 @@ C 143a 81 16 v 154^ 50 14 4t tra 83 mu 121^ 124^ 83 q_ fen 24
 C 143a 83 24 m san q 110^ 91 v fun 18_ 16 v 46_ 83 4t gos 50
 C 143a 16 v fun 4_ 93 fen 28 16 14 15 v gon 85 fo 94 90 24 q
 C 143a 84 q_ for fin 89 24 v 83 4 13 zin fen fer v fan 28 13
+
+# ---- Glosas, copiadas después de guardar la cifra (commit b68d190). ----
+G 85a y el auer el Embaxador sobre dicho tenido respuesta de su Rey de que procure acomodar la cosa sin salirse de ai ni hazer
+G 85a ruido continuando con V.S. buena correspondencia, nos enseña quan seguramente podemos intentar muchas cosas en que sin causa
+G 85a tememos rompimientos con Francia y con otros.
+# En 126a la glosa empieza a la altura del renglón 2 de cifra; el renglón 1 sigue en el mismo renglón al texto en claro. Al leer la
+# glosa se vio que 126a r. 3 empieza seguramente por «18», no «13»: no se cambia la cifra ya guardada.
+G 126a y que a mi se me haze verisimil, pues el de Saxonia se resuelue a entrar con exercito en Bohemia.
+G 126b sirven de pretexto a los ministros del Emperador
+G 126c lo qual me confirma la sospecha que he tenido de que la Corona de Francia no holgara de ver destruido al Palatino.
+# En 127a la glosa es mucho más larga de lo que caben dos renglones de cifra (unas 230 letras para 46 grupos): puede recoger también
+# cifra de otra hoja. Se copia entera, tal como está junto a la cifra, hasta donde enlaza con el texto en claro («que apunte en el
+# despacho»): es la opción que juega en contra de la predicción.
+G 127a y assi para facilitar la execucion que se huuiere de hacer contra los Caluinistas, y asegurar la posesion de lo que se
+G 127a ocupare, pienso que es conuiniente la liga entre el Emperador, su Alteza, y los Duques de Saxonia y Bauiera, que apunte en
+G 142a Aunque es muy de temer que se yra declarando poco a poco hasta llegar a donde otros tales, y particularmente Venecianos con
+G 142a el Duque de Saboya, pero la condicion tan timida de ese Rey, y el mal estado de su hazienda parece que seran buen fundamento
+G 142a para las diligencias de V.S.
+# En 143a la glosa sigue tres renglones por debajo de la cifra; se copia entera. «mejor disposicion» es lectura dudosa.
+G 143a Y segun este despacho del Conde de Oñate, parece que se van encaminando bien aquellas cosas, y que presto se podran uer
+G 143a buenos effectos, porque el Elector de Saxonia continua en su buen proposito, y el Duque de Bauiera muestra mucho deseo de
+G 143a obrar luego con su exercito en fauor del Emperador, en suma se vee en todo aquello mejor? disposicion de la que se pensaba,
