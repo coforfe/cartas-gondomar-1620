@@ -1,0 +1,6 @@
+prueba 2 · calibrar · semilla 20310002
+texto no visto: pares nuevos (1102 grupos)
+T1 (1146 grupos de entrenamiento): recuperado 0.551
+T2 (2203 grupos de entrenamiento): recuperado 0.549; ganancia -0.001
+sin nulos: T1 0.594; T2 0.638; ganancia de T2 sin nulos sobre T1 como en la prueba 1 +0.087
+T2 barajada, leída sin nulos: p95 0.189, p99 0.198

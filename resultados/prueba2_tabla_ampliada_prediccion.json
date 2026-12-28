@@ -1,0 +1,31 @@
+{
+ "prueba": 2,
+ "semilla": 20310002,
+ "fecha": "2026-12-28",
+ "apartadas": [
+  85,
+  126,
+  127,
+  142,
+  143
+ ],
+ "tablas": {
+  "T1": "pares_v1.txt",
+  "T3": "pares_v1.txt + apartadas_v1.txt + pares_v2_nuevos.txt"
+ },
+ "medida": "recuperado agregado, como en la prueba 1",
+ "lecturas": {
+  "B1": "T1 con alinear_pares.descifrar (como en la prueba 1)",
+  "B3": "T3 con alinear_pares.descifrar_sin_nulos"
+ },
+ "calibracion": {
+  "T1_en_nuevos": 0.551,
+  "T2_en_nuevos": 0.549,
+  "T1_sin_nulos": 0.594,
+  "T2_sin_nulos": 0.638,
+  "barajadas_sin_nulos_p99": 0.198
+ },
+ "P1": "en las apartadas, B3 supera el percentil 99 de 200 tablas T3 barajadas leídas sin nulos",
+ "P2": "en las apartadas, B3 recupera al menos 0,05 más que B1",
+ "refuta": "B3 no recupera más que B1 en las apartadas"
+}
