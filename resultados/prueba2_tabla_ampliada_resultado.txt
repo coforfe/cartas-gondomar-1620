@@ -1,0 +1,27 @@
+prueba 2 · comprobar · semilla 20310002 · T3 con 3305 grupos de entrenamiento
+  126a: B1 0.507; B3 0.787; grupos conocidos T3 0.98
+    lectura B3: iqueamisemeauaceuerisi·pueseldepuesaaoniaseresuelueaentrarconaencaauemia
+    glosa:      iqueamisemeazeuerisimilpueseldesaxoniaseresuelueaentrarconexercitoenbohemia
+  126b: B1 0.341; B3 0.659; grupos conocidos T3 1.00
+    lectura B3: seruendepreteatoalosminintrondelbo
+    glosa:      siruendepretextoalosministrosdelemperador
+  126c: B1 0.633; B3 0.889; grupos conocidos T3 0.98
+    lectura B3: loqualmeconfirmalasospechaqueau·tenidodequelacoronadeunoauolgaradeuesdentruidoalpalatinoisiparafacilitarl·equeseauubieredeauacercontraloscalbinintapiasegurarlaposesi
+    glosa:      loqualmeconfirmalasospechaqueetenidodequelacoronadefrancianoolgaradeuerdestruidoalpalatino
+  127a: B1 0.221; B3 0.289; grupos conocidos T3 0.96
+    lectura B3: ondeloqueseoreiparepiensoes·la·entreelbosuilossndesaaoniaipuequeapun
+    glosa:      iasiparafacilitarlaexecucionqueseuuieredeacercontraloscaluinistasiasegurarlaposesiondeloqueseocuparepiensoqueesconuinientelaligaentreelemperadorsualtezailosduquesdesaxoniaibauieraqueapunteen
+  142a: B1 0.586; B3 0.727; grupos conocidos T3 0.99
+    lectura B3: ceaescosadetemerqueseiracaslarandopocoapocoauastdedegaradondeotrosstalesiparticularmenteasegurandolesuenecianosnosconelduquedesaboiaperolacondtantimidadeessereiielmalsucasuzparecequessernren·paralasbaxsdeu
+    glosa:      aunqueesmuidetemerqueseiradeclarandopocoapocoastallegaradondeotrostalesiparticularmenteuenecianosconelduquedesaboiaperolacondiciontantimidadeesereiielmalestadodesuaziendaparecequeseranbuenfundamentoparalasdiligenciasdeus
+  143a: B1 0.491; B3 0.655; grupos conocidos T3 0.96
+    lectura B3: isegunestechodelcondeonnateparecequeseuanen·ndoa·ssosasiqueprestosepodranueer·sfecsporqueel·desaaoniacontiuaensurenpropositoielsdepue·muchodesseodeobrarmismoconsuportenordelboiensummaseueeentodoriameiordisposiciondetaquesepensaua
+    glosa:      isegunestedespachodelcondedeoñateparecequeseuanencaminandobienaquellascosasiqueprestosepodranuerbuenoseffectosporqueelelectordesaxoniacontinuaensubuenpropositoielduquedebauieramuestramuchodeseodeobrarluegoconsuexercitoenfauordelemperadorensumaseueeentodoaquellomeiordisposiciondelaquesepensaba
+  85a: B1 0.521; B3 0.727; grupos conocidos T3 0.98
+    lectura B3: formietaueseldorsobre·tenidorespuestadesureidequeproreireadodarlacosasinsaltessedeainillaarcesrunirdocontiniandoconubue·nosensennadeunseguraasegurandolespodemosintentformarmuchocosasenquesincafueatememosrompimientosconuiconotross
+    glosa:      ielauerelembaxadorsobredichotenidorespuestadesureidequeprocureacomodarlacosasinsalirsedeainiazerruidocontinuandoconusbuenacorrespondencianosenseñaquanseguramentepodemosintentarmuchascosasenquesincausatememosrompimientosconfranciaiconotros
+agregado: B1 0.478; B3 0.650; diferencia +0.173
+T3 barajada, leída sin nulos: p95 0.218, p99 0.241; p = 0.0050
+P1 (B3 supera el p99 de las barajadas): se cumple
+P2 (B3 ≥ B1 + 0,05): se cumple
+refuta (B3 ≤ B1): no

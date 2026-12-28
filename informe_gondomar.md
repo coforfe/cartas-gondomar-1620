@@ -96,12 +96,13 @@ letras, con huecos y valores equivocados). Lo que muestra es que la tabla sacada
 sirve para otras del mismo tomo, y refuerza que las glosas son el descifrado (inferido); para leer las cifras sin glosa hará falta una tabla más completa, con más pares de entrenamiento. Las cartas de Bedmar se leen peor que la del
 Rey (vista 231b: 23 %), y puede haber más de una tabla en el tomo (inferido).
 
-## Prueba 2 · ¿la tabla ampliada, leída sin nulos, lee mejor? (preparada 2026-12-28, sin comprobar)
+## Prueba 2 · ¿la tabla ampliada, leída sin nulos, lee mejor? (preparada y hecha 2026-12-28)
 
 - Scripts: `analisis/particion_prueba2.py`, `analisis/alinear_pares.py`, `analisis/prueba_tabla_ampliada.py`
 - Semilla: 20310002
 - Orden: `python3 -I analisis/prueba_tabla_ampliada.py . calibrar`, después `... comprobar`
-- Resultados: `resultados/particion_prueba2.tsv`, `resultados/pares_v2_nuevos.txt`, `resultados/prueba2_tabla_ampliada_calibracion.txt`
+- Resultados: `resultados/particion_prueba2.tsv`, `resultados/pares_v2_nuevos.txt`, `resultados/apartadas_v2.txt`,
+  `resultados/prueba2_tabla_ampliada_calibracion.txt`, `resultados/prueba2_tabla_ampliada_resultado.txt`
 - Predicción sellada: commit local 8486dec, antes de mirar las vistas apartadas
 
 **Antes de mirar.**
@@ -116,7 +117,32 @@ Rey (vista 231b: 23 %), y puede haber más de una tabla en el tomo (inferido).
 - Predicción: P1, la tabla ampliada leída sin nulos supera el p99 de 200 barajadas; P2, recupera al menos 5 puntos más que la tabla
   de la prueba 1 leída como entonces (en la calibración, 8,7). Lo refuta no ganar nada.
 
-**Resultado.** Pendiente: falta transcribir las cinco vistas apartadas, primero la cifra y después la glosa.
+**Resultado (comprobado).** Se cumplen las dos predicciones.
+- Transcripción: primero la cifra de las cinco vistas (commit b68d190), después la glosa (commit 1c1b274). En la 126 no se copió el
+  bloque grande con glosa entre renglones, desvaída; en la 126 y la 142 se vieron de refilón palabras sueltas de la glosa al recortar la
+  cifra (anotado en el archivo).
+- Recuperado agregado: tabla de la prueba 1, **48 %**; tabla ampliada leída sin nulos, **65 %** (+17 puntos; hacían falta 5).
+  Barajadas: p99 24 %; p = 0,005.
+
+| Tramo | Grupos | Tabla de la prueba 1 | Tabla ampliada, sin nulos |
+|:---:|:---:|:---:|:---:|
+| 85a | 125 | 52 % | 73 % |
+| 126a | 46 | 51 % | 79 % |
+| 126b | 22 | 34 % | 66 % |
+| 126c | 98 | 63 % | 89 % |
+| 127a | 45 | 22 % | 29 % |
+| 142a | 95 | 59 % | 73 % |
+| 143a | 140 | 49 % | 66 % |
+
+- La lectura sale ya casi corrida en texto que no se usó para sacar la tabla. Por ejemplo, en la 126c: «lo qual me confirma la
+  sospecha que [h]e tenido de que la corona de [·] no [h]olgara de [u]er destruido al palatino»; en la 142a: «es cosa de temer que se
+  ira [de]clarando poco a poco [h]asta [lle]gar a donde otros tales i particularmente uenecianos con el duque de saboia».
+- La 127a lee mal (29 %) porque su glosa no le corresponde entera: la cifra de la 126c, al final, da ya el comienzo de esa glosa
+  («i si para facilitar … contra los calbinistas i asegurar la posesi[on]»). La glosa de la época va desplazada respecto a la cifra
+  entre una hoja y otra (comprobado en este caso).
+
+**Límite.** La medida sigue siendo lo recuperado de la glosa; aún hay huecos y valores equivocados («francia» sale «uno», «exercito»
+sale «aenca»). Los grupos de palabra entera vistos pocas veces son los que más fallan.
 
 **Nota histórica (comprobado en la glosa de la vista 216, octubre de 1620).** El remitente dice que allí se ha descifrado un despacho
 del conde de Oñate, que «es de creer que se mudara esta cifra en breue», y que alguien, por habilidad, «todas las cifras pondra en claro».
