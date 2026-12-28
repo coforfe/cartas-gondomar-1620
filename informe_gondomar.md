@@ -96,6 +96,32 @@ letras, con huecos y valores equivocados). Lo que muestra es que la tabla sacada
 sirve para otras del mismo tomo, y refuerza que las glosas son el descifrado (inferido); para leer las cifras sin glosa hará falta una tabla más completa, con más pares de entrenamiento. Las cartas de Bedmar se leen peor que la del
 Rey (vista 231b: 23 %), y puede haber más de una tabla en el tomo (inferido).
 
+## Prueba 2 · ¿la tabla ampliada, leída sin nulos, lee mejor? (preparada 2026-12-28, sin comprobar)
+
+- Scripts: `analisis/particion_prueba2.py`, `analisis/alinear_pares.py`, `analisis/prueba_tabla_ampliada.py`
+- Semilla: 20310002
+- Orden: `python3 -I analisis/prueba_tabla_ampliada.py . calibrar`, después `... comprobar`
+- Resultados: `resultados/particion_prueba2.tsv`, `resultados/pares_v2_nuevos.txt`, `resultados/prueba2_tabla_ampliada_calibracion.txt`
+- Predicción sellada: commit local 8486dec, antes de mirar las vistas apartadas
+
+**Antes de mirar.**
+- Apartadas por sorteo, antes de mirarlas (commit f57bc8d): vistas 85, 126, 127, 142 y 143.
+- Pares nuevos: vistas 216, 228, 229 y 169, unos 1100 grupos. Con los de la prueba 1, el entrenamiento pasa de 1146 a unos 3300 grupos.
+  La mano de la cifra cambia en la 216-229, pero la tabla vieja ya las lee al 55-64 %: es el mismo sistema (inferido).
+- Calibración, con los pares nuevos como texto no visto (comprobado):
+  - doblar los pares no mejora nada si la tabla se lee como en la prueba 1 (55,1 % → 54,9 %);
+  - el tope estaba en la lectura: los grupos frecuentes valen unas veces una letra y otras nada («4t» = l o nulo, «q_» = s o nulo),
+    y se leían como nulos. Leyendo cada grupo con su valor no nulo más frecuente: 59 % con la tabla vieja y 64 % con la ampliada.
+    Las tablas barajadas, leídas igual, no pasan del 20 %.
+- Predicción: P1, la tabla ampliada leída sin nulos supera el p99 de 200 barajadas; P2, recupera al menos 5 puntos más que la tabla
+  de la prueba 1 leída como entonces (en la calibración, 8,7). Lo refuta no ganar nada.
+
+**Resultado.** Pendiente: falta transcribir las cinco vistas apartadas, primero la cifra y después la glosa.
+
+**Nota histórica (comprobado en la glosa de la vista 216, octubre de 1620).** El remitente dice que allí se ha descifrado un despacho
+del conde de Oñate, que «es de creer que se mudara esta cifra en breue», y que alguien, por habilidad, «todas las cifras pondra en claro».
+Las cartas posteriores podrían usar otra tabla (inferido; NO VERIFICADO).
+
 ## Estado en Cyphersolver
 
 El tomo MSS/18421 no está en su catálogo (comprobado el 2026-12-27). No hemos encontrado ninguna lectura anterior de estas cartas.
