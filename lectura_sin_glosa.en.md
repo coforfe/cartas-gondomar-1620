@@ -80,21 +80,21 @@ which the Marquis Spínola is to take into the field”. Who signed it has not b
 groups, 129 take the article's value; 17, that of our table (4 of them doubtful), and 5 have never been seen. View 152 was not used to
 build either of them.
 
-**Output of the key** (checked, `resultados/clave_combinada_v1.txt`):
+**Output of the key** (checked, `resultados/clave_combinada_v2.txt`):
 
 ```text
-uuestraseñoriaauraentendidocomoelduquedebauieraaechounaformade·opazconoosereiesdealemaniadeedemandelaunionquisradearto·p
-aralaenoradaquiauiadeazerelnueuaedoeiercitodesumaiestadporquiquedandodesembarazadosdelasfuerzasdeodebauieraquisontodasla
-sdelaconuiniente·acudiranaresistiralasdesumaiestadconquisedi·ficuotarala·mucho
+uuestraseñoriaauraentendidocomoelduquedebauieraaechounaformade·opazconlosereiesdealemaniadeedemandelaunionquisradearto·p
+aralaenoradaquiauiadeazerelnueuaedoeiercitodesumaiestadporquiquedandodesembarazadosdelasfuerzasdeldebauieraquisontodasla
+sdelaconuiniente·acudiranaresistiralasdesumaiestadconquisedi·ficultarala·mucho
 ```
 
 **Proposed reading (inferred, more doubtful than the previous one).** The notes on each doubt are in
-[`lectura_152_v2.md`](lectura_152_v2.md) (in Spanish).
+[`lectura_152_v3.md`](lectura_152_v3.md) (in Spanish).
 
-> Vuestra Señoría aurá entendido cómo el duque de Baviera ha hecho una forma de [·] o [paz] con [l]os herejes de Alemania, [de e de
+> Vuestra Señoría aurá entendido cómo el duque de Baviera ha hecho una forma de [·] o [paz] con los herejes de Alemania, [de e de
 > man] de la Unión, que [se]rá de harto [·] para la en[t]rada que auía de hazer el nueuo [e] [·] exército de Su Majestad; porque,
-> quedando desembaraçados de las fuerzas de[l] de Baviera, que son todas las de la [¿Liga?] [·], acudirán a resistir a las de Su
-> Majestad, con que se di[·]ficu[l]tará la [·] mucho.
+> quedando desembaraçados de las fuerzas del de Baviera, que son todas las de la [¿Liga?] [·], acudirán a resistir a las de Su
+> Majestad, con que se di[·]ficultará la [·] mucho.
 
 *In English.* “Your Lordship will have understood how the Duke of Bavaria has made a kind of [·] or [peace] with the heretics of Germany,
 […] of the Union, which will be of much [·] for the entry that His Majesty's new army was to make; because, being rid of the forces of
@@ -104,6 +104,11 @@ hindered.”
 **What it is about (inferred).** Bavaria has made a peace or truce with the Protestants of Germany, the Union. Freed from Bavaria's
 forces, those of the Union will be able to go and resist His Majesty's new army, the one Spínola is to take into the Palatinate. It fits
 the treaty of Ulm, of July 1620, between the Catholic League and the Union (well-known context; NOT VERIFIED here against another source).
+
+**Three miscopied signs (28 December 2026, night).** Cyphersolver asked us to look at the «4» of *los*, *entrada*, *del* and
+*dificultará* in the photo. In *los*, *del* and *dificultará* it has the stroke of «4t», which stands for «l»; in *entrada* it is a plain 4
+(checked, one reader; figure in [`docs/img/vista152_cuatros.jpg`](docs/img/vista152_cuatros.jpg)). The corrected transcription is
+`resultados/sin_glosa_v2.txt`, and with it those three words come whole from the key.
 
 **Correction (28 December 2026).** The first reading, made with our table alone, said “acudirán a resistir a las de Bohemia” (they will
 hasten to resist those of Bohemia), and we took it to be about the army's effect on the war in Bohemia. That was a mistake. Group 401 turns

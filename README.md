@@ -9,7 +9,7 @@
 > - **Most of the ciphers in the volume were already read by Gondomar's secretariat**: their decipherment is written in the margin.
 > - **We have read two blocks that have no gloss.** One is a letter from Bedmar to the King whose period translation is in the same
 >   volume and confirms the reading; the other cannot be checked.
-> - **The key was already in print** (Rodríguez Gómez, *Avisos* 98, 2022), rebuilt from another letter; we found it after our own. We have found no earlier reading of these letters. Reported to Cyphersolver: [notice 4580](https://github.com/dbourdeau/cyphersolver/issues/4580).
+> - **The key was already in print** (Rodríguez Gómez, *Avisos* 98, 2022), rebuilt from another letter; we found it after our own. We have found no earlier reading of these letters. Reported to Cyphersolver: [notice 4580](https://github.com/dbourdeau/cyphersolver/issues/4580); it has an entry there, [`bedmar1620`](https://github.com/dbourdeau/cyphersolver/tree/main/targets/bedmar1620).
 >   **Still to come:** review by an expert.
 
 **Go to:** [Context and people](#historical-context-and-people) · [What they say](#what-they-say-in-spanish-and-in-english) · [The key and the system](#the-key-and-the-cipher-system) ·
@@ -107,7 +107,7 @@ los ingleses llamaban a Federico «el yerno del Rey», un término medio para no
 
 ### The foot of the letter on view 152 (summer 1620)
 
-- **What the cipher says** (inferred; read with the printed key and ours, see [`lectura_152_v2.md`](lectura_152_v2.md)): the Duke
+- **What the cipher says** (inferred; read with the printed key and ours, see [`lectura_152_v3.md`](lectura_152_v3.md)): the Duke
   of Bavaria has made a peace with the heretics of Germany, the Union. Freed from Bavaria's forces, “which are all those of the
   [League?]”, the Union's troops “will hasten to resist those of His Majesty, whereby the … will be much hindered”.
 - The clear text of the same letter speaks of “His Majesty's new army, which the Marquis Spínola is to take into the field”.
@@ -159,6 +159,22 @@ The full key, with how often each group occurs and how reliable its value is, is
 <!-- /clave -->
 
 ## Recent changes and conclusions
+
+### Three signs on view 152, corrected from the photo · 28 December 2026, night
+
+![Six enlarged signs: three «4» with a stroke, a plain «4» and two «4» with a stroke for reference](docs/img/vista152_cuatros.jpg)
+
+*Left to right: the «4» of* los, entrada, del *and* dificultará*, and two sure «4t» from the same view. Photo: Biblioteca Nacional
+de España, MSS/18421, view 152, CC BY 4.0; cropped.*
+
+- **Cyphersolver has opened an entry** for view 152 and the letter of 5 August: [`targets/bedmar1620`](https://github.com/dbourdeau/cyphersolver/tree/main/targets/bedmar1620), with our name and
+  José Luis Rodríguez Gómez's. They count 62 of the 80 words of view 152 as coming whole from the key.
+- **They asked us to look at one sign.** In *los*, *del* and *dificultará*, the «4» has the stroke of «4t», which stands for «l»; in
+  *entrada* it is a plain 4 (checked; one reader, Claude). We had copied it without the stroke. With the corrected transcription
+  (`resultados/sin_glosa_v2.txt`), those three words come whole from the key ([`lectura_152_v3.md`](lectura_152_v3.md)).
+- **A repeatability fault, fixed.** `analisis/clave_combinada.py` went through an unordered set, and the shuffled-key control changed
+  a little on every run (p99 between 0.24 and 0.25). It now goes in order and always gives the same result (p99 0.241). The conclusion
+  does not change: 81.3% against at most 25%.
 
 ### The key was already in print; read together with it, the letter of 5 August comes out at 81% · 28 December 2026
 
@@ -229,13 +245,13 @@ python3 -I analisis/prueba_tabla_glosas.py . comprobar
 python3 -I analisis/prueba_tabla_ampliada.py . comprobar
 python3 -I analisis/leer_sin_glosa.py . resultados/sin_glosa_v1.txt
 python3 -I analisis/cotejar_traduccion_sin171.py .
-python3 -I analisis/cotejo_lectura_gondomar_v2.py . lectura_sin_glosa.md
+python3 -I analisis/cotejo_lectura_gondomar_v2.py . lectura_sin_glosa.md v2
 python3 -I analisis/tabla_gondomar.py .
 python3 -I analisis/tabla_gondomar_v2.py .
 python3 -I analisis/contar_palabras.py .
 # these two need a local copy of the printed key (not in this repository):
 python3 -I analisis/cotejar_rodriguez2022.py .
-python3 -I analisis/clave_combinada.py .
+python3 -I analisis/clave_combinada.py . v2
 ```
 
 ## Licence and credits

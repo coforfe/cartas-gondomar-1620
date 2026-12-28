@@ -243,3 +243,20 @@ protestante (tratado de Ulm, julio de 1620), que deja libres a las tropas de la 
 
 **Avance.** La tabla es en lo esencial la de Rodríguez Gómez (2022), ampliada con los pares del tomo. Leída junto con ella, la
 carta del 5 de agosto sube del 70 % al 81 % de las letras de su traducción. La 152 queda leída en buena parte, con corchetes.
+
+## Segunda respuesta de Cyphersolver y el signo 4 de la vista 152 (2026-12-28, noche)
+
+- **Ficha.** Cyphersolver abrió `targets/bedmar1620` con la vista 152 («in progress»: 62 de 80 palabras enteras, según su cuenta) y
+  la carta del 5 de agosto (leída por su traducción de la época). Copiaron solo los 70 signos que usa la 152, no la tabla del artículo.
+- **Lo que pidieron.** Mirar en la foto el «4» de *los*, *entrada*, *del* y *dificultará*.
+- **Comprobado** (foto ampliada, un lector, Claude; figura `docs/img/vista152_cuatros.jpg`): en *los*, *del* y *dificultará* el signo
+  lleva la raya del «4t» (= l); en *entrada* es un 4 simple. La transcripción v1 se saltó la raya tres veces.
+- **Transcripción v2** (`resultados/sin_glosa_v2.txt`): solo cambian esos tres signos. La v1 no se toca.
+- **Lectura v2** (`python3 -I analisis/clave_combinada.py . v2` → `resultados/clave_combinada_v2.txt`): esas tres palabras salen
+  enteras de la clave. Lectura comentada en `lectura_152_v3.md` y en `lectura_sin_glosa.md` / `.en.md`; lo que va sin corchetes
+  sigue estando en la salida literal (97,9 %, `analisis/cotejo_lectura_gondomar_v2.py . lectura_sin_glosa.md v2`).
+- **Fallo de repetición encontrado y arreglado.** `clave()` recorría `set(tab) | set(art)` sin ordenar: el orden de las claves, y con
+  él el control de las 200 claves barajadas, cambiaba en cada ejecución (p99 0,253 en la publicada, 0,236 al repetir). La lectura de
+  la 152 y el 81,3 % no dependen de ese orden. Ahora se recorre con `sorted(...)`; la v2 se ejecutó dos veces por separado y salió
+  idéntica (p99 0,241). La salida v1 publicada se conserva; repetida, iría a `clave_combinada_v1_ordenada.txt`.
+- **Respuesta en Cyphersolver** con permiso: https://github.com/dbourdeau/cyphersolver/issues/4580#issuecomment-8164818962.

@@ -71,24 +71,29 @@ Rodríguez Gómez (*Avisos. Noticias de la Real Biblioteca* 28, n.º 98, 2022, p
 151 grupos, 129 toman el valor del artículo; 17, el de nuestra tabla (4 de ellos dudosos), y 5 no se han visto nunca. La vista 152 no se
 usó para sacar ninguna de las dos.
 
-**Salida de la clave** (comprobado, `resultados/clave_combinada_v1.txt`):
+**Salida de la clave** (comprobado, `resultados/clave_combinada_v2.txt`):
 
 ```text
-uuestraseñoriaauraentendidocomoelduquedebauieraaechounaformade·opazconoosereiesdealemaniadeedemandelaunionquisradearto·p
-aralaenoradaquiauiadeazerelnueuaedoeiercitodesumaiestadporquiquedandodesembarazadosdelasfuerzasdeodebauieraquisontodasla
-sdelaconuiniente·acudiranaresistiralasdesumaiestadconquisedi·ficuotarala·mucho
+uuestraseñoriaauraentendidocomoelduquedebauieraaechounaformade·opazconlosereiesdealemaniadeedemandelaunionquisradearto·p
+aralaenoradaquiauiadeazerelnueuaedoeiercitodesumaiestadporquiquedandodesembarazadosdelasfuerzasdeldebauieraquisontodasla
+sdelaconuiniente·acudiranaresistiralasdesumaiestadconquisedi·ficultarala·mucho
 ```
 
-**Lectura propuesta (inferido, más dudosa que la anterior).** Las notas a cada duda están en [`lectura_152_v2.md`](lectura_152_v2.md).
+**Lectura propuesta (inferido, más dudosa que la anterior).** Las notas a cada duda están en [`lectura_152_v3.md`](lectura_152_v3.md).
 
-> Vuestra Señoría aurá entendido cómo el duque de Baviera ha hecho una forma de [·] o [paz] con [l]os herejes de Alemania, [de e de
+> Vuestra Señoría aurá entendido cómo el duque de Baviera ha hecho una forma de [·] o [paz] con los herejes de Alemania, [de e de
 > man] de la Unión, que [se]rá de harto [·] para la en[t]rada que auía de hazer el nueuo [e] [·] exército de Su Majestad; porque,
-> quedando desembaraçados de las fuerzas de[l] de Baviera, que son todas las de la [¿Liga?] [·], acudirán a resistir a las de Su
-> Majestad, con que se di[·]ficu[l]tará la [·] mucho.
+> quedando desembaraçados de las fuerzas del de Baviera, que son todas las de la [¿Liga?] [·], acudirán a resistir a las de Su
+> Majestad, con que se di[·]ficultará la [·] mucho.
 
 **De qué trata (inferido).** Baviera ha hecho una paz o tregua con los protestantes de Alemania, la Unión. Libres de las fuerzas de
 Baviera, las de la Unión podrán ir a resistir al nuevo ejército de Su Majestad, el que Spínola va a llevar al Palatinado. Encaja con el
 tratado de Ulm, de julio de 1620, entre la Liga católica y la Unión (contexto conocido; NO VERIFICADO aquí con otra fuente).
+
+**Tres signos mal copiados (28 de diciembre de 2026, noche).** Cyphersolver pidió mirar en la foto el «4» de *los*, *entrada*, *del* y
+*dificultará*. En *los*, *del* y *dificultará* lleva la raya del «4t», que vale «l»; en *entrada* es un 4 simple (comprobado, un lector;
+figura en [`docs/img/vista152_cuatros.jpg`](docs/img/vista152_cuatros.jpg)). La transcripción corregida es `resultados/sin_glosa_v2.txt`,
+y con ella esas tres palabras salen enteras de la clave.
 
 **Corrección (28 de diciembre de 2026).** La primera lectura, hecha solo con nuestra tabla, decía: «acudirán a resistir a las de
 Bohemia», y veíamos en ella el efecto del ejército en la guerra de Bohemia. Era un error. El grupo 401 sale solo tres veces en nuestras glosas y

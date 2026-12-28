@@ -1,7 +1,9 @@
 """Clave combinada: el nomenclátor impreso de Rodríguez Gómez (Avisos 98, 2022) donde da valor, y nuestra tabla donde no.
 Petición de Cyphersolver (issue 4580, 2026-12-28): «leer con la clave de fuentes externas».
 
-Uso:  python3 -I analisis/clave_combinada.py .
+Uso:  python3 -I analisis/clave_combinada.py . [v1|v2]   (versión de la transcripción sin glosa; por omisión v1)
+      v1 lee sin_glosa_v1.txt y escribe clave_combinada_v1_ordenada.txt; v2, sin_glosa_v2.txt y clave_combinada_v2.txt (2026-12-28: tres
+      signos «4» de la vista 152 son «4t», vistos de nuevo en la foto). Lo demás no cambia.
 1. Cotejo con la traducción de la época de la carta del 5 de agosto (vistas 177-178): el artículo no ha visto esta carta y la
    tabla nuestra se entrena sin la vista 171 (otra copia de la carta), como en cotejar_traduccion_sin171.py. Se dan el recuperado
    y las palabras enteras con nuestra tabla sola y con la combinada, y 200 claves combinadas barajadas. No es prueba sellada.
@@ -20,6 +22,11 @@ import alinear_pares as ap
 import contar_palabras_lib as cp
 
 ROOT = Path(sys.argv[1])
+VER = sys.argv[2] if len(sys.argv) > 2 else "v1"
+assert VER in ("v1", "v2")
+# La v1 publicada (clave_combinada_v1.txt) se hizo recorriendo un set sin ordenar: su línea de las 200 claves barajadas no se puede
+# repetir exactamente (el resto, sí). Desde el 2026-12-28 se recorre ordenado; la v1 repetida va a otro archivo para no pisarla.
+SALIDA = "clave_combinada_v1_ordenada.txt" if VER == "v1" else f"clave_combinada_{VER}.txt"
 RES = ROOT / "resultados"
 SEED = 20319003
 
@@ -49,7 +56,7 @@ def valor_t(tab, g):
 
 def clave(tab):
     k = {}
-    for g in set(tab) | set(art):
+    for g in sorted(set(tab) | set(art)):
         t = valor_t(tab, g)
         if g in art:
             vs = art[g]
@@ -75,7 +82,7 @@ def entrenar(excluir171, con_agosto, G=None, P=None):
     return tab
 
 
-sg = (RES / "sin_glosa_v1.txt").read_text(encoding="utf-8").splitlines()
+sg = (RES / f"sin_glosa_{VER}.txt").read_text(encoding="utf-8").splitlines()
 G = [ap.grupo(x) for ln in sg if ln.startswith(("C 177a ", "C 178a ")) for x in ln.split()[2:]]
 P = ap.norm(" ".join(ln.split(" ", 2)[2] for ln in (RES / "traduccion_177_178.txt").read_text(encoding="utf-8").splitlines()
                      if ln.startswith("G ")))
@@ -121,5 +128,5 @@ for ln in sg:
         filas.append("  ".join(f))
 lin += ["", "vista 152 con la clave combinada (artículo + tabla v2) · (A) artículo, (T) nuestra tabla, ? = dudoso, · = no visto"]
 lin += filas + ["", "corrida:", "".join(corr)]
-(RES / "clave_combinada_v1.txt").write_text("\n".join(lin) + "\n", encoding="utf-8")
+(RES / SALIDA).write_text("\n".join(lin) + "\n", encoding="utf-8")
 print("\n".join(lin))

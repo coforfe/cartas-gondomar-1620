@@ -9,7 +9,7 @@
 > - **La mayoría de las cifras del tomo ya las leyó la secretaría de Gondomar**: su descifrado va escrito al margen.
 > - **Hemos leído dos bloques que no tienen glosa.** Uno es una carta de Bedmar al Rey, cuya traducción de la época está en el mismo
 >   tomo y confirma la lectura; el otro no tiene con qué cotejarse.
-> - **La clave ya estaba impresa** (Rodríguez Gómez, *Avisos* 98, 2022), sacada de otra carta; la conocimos después de sacar la nuestra. No hemos encontrado ninguna lectura anterior de estas cartas. Avisado en Cyphersolver: [aviso 4580](https://github.com/dbourdeau/cyphersolver/issues/4580).
+> - **La clave ya estaba impresa** (Rodríguez Gómez, *Avisos* 98, 2022), sacada de otra carta; la conocimos después de sacar la nuestra. No hemos encontrado ninguna lectura anterior de estas cartas. Avisado en Cyphersolver: [aviso 4580](https://github.com/dbourdeau/cyphersolver/issues/4580); allí tiene ficha, [`bedmar1620`](https://github.com/dbourdeau/cyphersolver/tree/main/targets/bedmar1620).
 >   **Falta** que lo revise una persona experta.
 
 **Ir a:** [Contexto y personajes](#contexto-histórico-y-personajes) · [Qué dicen](#qué-dicen-en-español-y-en-inglés) · [La clave y el sistema](#la-clave-y-el-sistema-de-cifrado) ·
@@ -107,7 +107,7 @@ English called Frederick “the King's son-in-law”, a middle term so as not to
 
 ### El pie de la carta de la vista 152 (verano de 1620)
 
-- **Lo que dice la cifra** (inferido; leída con la clave impresa y la nuestra, ver [`lectura_152_v2.md`](lectura_152_v2.md)): el
+- **Lo que dice la cifra** (inferido; leída con la clave impresa y la nuestra, ver [`lectura_152_v3.md`](lectura_152_v3.md)): el
   duque de Baviera ha hecho una paz con los herejes de Alemania, la Unión. Libres de las fuerzas de Baviera, «que son todas las de la
   [¿Liga?]», las tropas de la Unión «acudirán a resistir a las de Su Majestad, con que se dificultará la … mucho».
 - El texto en claro de la misma carta habla del «nuevo exército de Su Magestad, que ha de sacar en campaña el señor marqués Spínola».
@@ -159,6 +159,22 @@ La tabla completa, con las veces que sale cada grupo y cuánto se fía su valor,
 <!-- /clave -->
 
 ## Cambios recientes y conclusiones
+
+### Tres signos de la vista 152, corregidos en la foto · 28 de diciembre de 2026, noche
+
+![Seis signos ampliados: tres «4» con raya, un «4» simple y dos «4» con raya de referencia](docs/img/vista152_cuatros.jpg)
+
+*De izquierda a derecha: el «4» de* los, entrada, del *y* dificultará*, y dos «4t» seguros de la misma vista. Foto: Biblioteca Nacional
+de España, MSS/18421, vista 152, CC BY 4.0; recortada.*
+
+- **Cyphersolver ha abierto ficha** para la vista 152 y la carta del 5 de agosto: [`targets/bedmar1620`](https://github.com/dbourdeau/cyphersolver/tree/main/targets/bedmar1620), con nuestro nombre y
+  el de José Luis Rodríguez Gómez. Cuentan 62 de 80 palabras de la vista 152 que salen enteras de la clave.
+- **Nos pidieron mirar un signo.** En *los*, *del* y *dificultará*, el «4» lleva la raya del «4t», que vale «l»; en *entrada* es un 4
+  simple (comprobado; un lector, Claude). Lo habíamos copiado sin raya. Con la transcripción corregida
+  (`resultados/sin_glosa_v2.txt`), esas tres palabras salen enteras de la clave ([`lectura_152_v3.md`](lectura_152_v3.md)).
+- **Un fallo de repetición, arreglado.** `analisis/clave_combinada.py` recorría un conjunto sin ordenar, y el control de las claves
+  barajadas cambiaba un poco en cada ejecución (p99 entre 0,24 y 0,25). Ahora va ordenado y da siempre lo mismo (p99 0,241). La
+  conclusión no cambia: 81,3 % frente a un 25 % como mucho.
 
 ### La clave ya estaba impresa; leída con ella, la carta del 5 de agosto sale al 81 % · 28 de diciembre de 2026
 
@@ -230,13 +246,13 @@ python3 -I analisis/prueba_tabla_glosas.py . comprobar
 python3 -I analisis/prueba_tabla_ampliada.py . comprobar
 python3 -I analisis/leer_sin_glosa.py . resultados/sin_glosa_v1.txt
 python3 -I analisis/cotejar_traduccion_sin171.py .
-python3 -I analisis/cotejo_lectura_gondomar_v2.py . lectura_sin_glosa.md
+python3 -I analisis/cotejo_lectura_gondomar_v2.py . lectura_sin_glosa.md v2
 python3 -I analisis/tabla_gondomar.py .
 python3 -I analisis/tabla_gondomar_v2.py .
 python3 -I analisis/contar_palabras.py .
 # estos dos necesitan una copia local de la clave impresa (no está en este repositorio):
 python3 -I analisis/cotejar_rodriguez2022.py .
-python3 -I analisis/clave_combinada.py .
+python3 -I analisis/clave_combinada.py . v2
 ```
 
 ## Licencia y créditos
