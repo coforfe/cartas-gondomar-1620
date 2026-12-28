@@ -23,7 +23,7 @@ despedida.
 
 **La traducción de la época existe.** En la página derecha de la 178 y arriba de la 179 está la misma carta en claro; una nota a
 lápiz arriba dice «84 traduc…». Se vio después de leer la cifra. Se copió (`resultados/traduccion_177_178.txt`, commit babec2c)
-sin cambiar la tabla, y se cotejó (`analisis/cotejar_traduccion.py`):
+sin cambiar la tabla, y se cotejó (`analisis/cotejar_traduccion_sin171.py`):
 
 | Tabla con que se lee | Recuperado de la traducción |
 |:---:|:---:|
@@ -60,9 +60,11 @@ Bruselas y dos embajadores extraordinarios pidieron a los Archiduques que no ata
 Dice también que los ingleses llamaban a Federico «el yerno del Rey», sin darle el título de rey de Bohemia (comprobado en la
 traducción; el contexto es conocido, NO VERIFICADO aquí con otra fuente).
 
-## Pie de la carta de Bedmar en la vista 152
+## Pie de una carta de la vista 152, verano de 1620
 
-No tiene glosa y no se ha encontrado traducción.
+No tiene glosa y no se ha encontrado traducción. La parte en claro de la carta habla de don Antonio y del «nueuo Exercito de Su
+Mag. que ha de sacar en Campaña el S. Marques Spinola». Quién la firma no se ha comprobado: una nota al margen de la vista parece
+decir «El Conde de Añober» (NO VERIFICADO).
 
 **Salida de la tabla** (comprobado): «sauraentendidocoelsudelosaachounana de·opazcontosnasde·iadeudemandelau nnirtenquesradeaarto·
 paralaentradaque auiadeaazerelexercitolledoportdebohemiaporquequeda ndodesemronrazadosdelaszossdetdelosqueso ntodaslasdela
@@ -71,10 +73,10 @@ conuiniente·acudiranaresistira lasdebohemiaconquesedi·ficuttarala·mucho».
 **Lectura propuesta (inferido, más dudosa que la anterior).**
 
 > [V.S. ha]urá entendido … de los … para la entrada que auía de hazer el exército … de Bohemia, porque queda[ndo] … todas las de la
-> [Unión?] … acudirán a resistir a las de Bohemia, con que se dificultará la … mucho.
+> [·] … acudirán a resistir a las de Bohemia, con que se dificultará la … mucho.
 
-El tema parece el mismo: la entrada del ejército, y que las tropas de la Unión Protestante, ocupadas en defender el Palatinado, no
-podrán ayudar a Bohemia. La palabra «Unión» no sale en la cifra: es una conjetura.
+El tema parece ser la entrada del ejército de Spínola y su efecto en la guerra de Bohemia. Quién acude a resistir a quién no se puede
+decir con seguridad: falta la palabra que va tras «todas las de la».
 
 ## Límite
 

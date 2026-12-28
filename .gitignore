@@ -11,3 +11,14 @@
 !datos/PROCEDENCIA.md
 !resultados/*.json
 !resultados/*.py.txt
+!README.md
+!README.es.md
+!LICENSE
+!LICENSE-CC-BY-4.0.md
+!docs/
+!docs/img/
+!docs/img/*.jpg
+__pycache__/
+*.pyc
+.DS_Store
+._*

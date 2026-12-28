@@ -1,0 +1,186 @@
+# Cartas en cifra al conde de Gondomar, 1620: un estudio reproducible
+
+[English](README.md) · **Español**
+
+**Parte de la serie [Cartas en clave, 1524-1687](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md#carta-1620).**
+
+> **Estado:**
+> - **La tabla de la época está reconstruida y probada dos veces**, con la predicción sellada antes de mirar.
+> - **La mayoría de las cifras del tomo ya las leyó la secretaría de Gondomar**: su descifrado va escrito al margen.
+> - **Hemos leído dos bloques que no tienen glosa.** Uno es una carta de Bedmar al Rey, cuya traducción de la época está en el mismo
+>   tomo y confirma la lectura; el otro no tiene con qué cotejarse.
+> - **No hemos encontrado ninguna lectura anterior** de estas cifras. **Falta** que lo revise una persona experta.
+
+**Ir a:** [Qué dicen](#qué-dicen-en-español-y-en-inglés) · [La clave y el sistema](#la-clave-y-el-sistema-de-cifrado) ·
+[Cambios recientes](#cambios-recientes-y-conclusiones) · [Pruebas](#todas-las-pruebas-en-orden) · [Límites](#límites) ·
+[Reproducirlo](#cómo-reproducirlo)
+
+## Resumen ejecutivo
+
+*Última actualización: 28 de diciembre de 2026.*
+
+Diego Sarmiento de Acuña, **conde de Gondomar**, era el embajador de Felipe III en Londres. En 1620 recibió muchas cartas de Bruselas,
+casi todas del **marqués de Bedmar**, embajador del rey ante los archiduques Alberto e Isabel. La Biblioteca Nacional de España las
+conserva en un tomo, el MSS/18421, y lo publica en abierto. Hay cifra en 90 de sus 265 vistas. En muchas, la secretaría de Gondomar
+escribió al margen el texto en claro.
+
+Este es un estudio histórico y lingüístico. «Cifra», «clave» y «descifrar» se refieren solo a estos textos del siglo XVII.
+
+![A la izquierda, renglones de números y sílabas como «san 142 q car gen»; a la derecha, la misma carta en letra corriente: «El residente, o agente como aquí dizen, de Ingalaterra que está en esta corte…»](docs/img/carta_1620_cifra_y_traduccion.jpg)
+
+*Carta de Bedmar al Rey, 5 de agosto de 1620. A la izquierda, el final de la copia en cifra; a la derecha, la «traducción» de la época,
+la misma carta en claro. Foto: Biblioteca Nacional de España, MSS/18421, vista 178, CC BY 4.0; recortada.*
+
+### Lo que sabemos
+
+- **La glosa al margen es el descifrado de la época.** Lo comprobamos con una carta cifrada del Rey a Bedmar que tiene su copia en
+  claro en el mismo tomo: los grupos de números caen palabra por palabra en la copia.
+- **De esas glosas sale la tabla.** Casamos cifra y glosa grupo a grupo, con un alineado automático, en una parte de las cartas.
+- **Prueba 1** (sellada): esa tabla lee cinco vistas que no se usaron para sacarla. Recupera el 51 % de las letras de su glosa;
+  200 tablas barajadas, el 20 % como mucho (p99).
+- **Prueba 2** (sellada): con más pares, y leyendo cada grupo con su valor más frecuente, recupera el 65 % en otras cinco vistas
+  apartadas. Las barajadas se quedan en el 24 %.
+- **Cotejo con una traducción de la época.** Una carta de Bedmar al Rey va entera en cifra y sin glosa, y su traducción está dos
+  páginas después. La tabla recupera el 70 % de sus letras sin haber visto ese texto; las barajadas, el 19 %.
+
+### Lo que no sabemos
+
+- **Si hay más de una tabla en el tomo.** Las cartas de Bedmar se leen peor que la del Rey.
+- **Los valores de los grupos raros.** Solo 98 de los 301 grupos de la tabla son firmes. Las palabras enteras vistas una o dos veces
+  fallan a menudo: «Francia» sale como «uno».
+- **Quién escribió el bloque de la vista 152.** Una nota al margen parece decir «El Conde de Añober» (NO VERIFICADO).
+- **Cuánto falla la transcripción.** La hizo un solo lector, un modelo de Claude.
+
+<!-- contexto -->
+<!-- /contexto -->
+
+## Qué dicen, en español y en inglés
+
+Lectura comentada completa: [en español](lectura_sin_glosa.md) · [in English](lectura_sin_glosa.en.md).
+
+### Bedmar al Rey, Bruselas, 5 de agosto de 1620 (vistas 177 y 178)
+
+- El agente de Inglaterra en Bruselas habló a los Archiduques de parte de su rey: corría la fama de que el nuevo ejército era para
+  invadir el Palatinado.
+- Luego vinieron dos embajadores extraordinarios de Jacobo I. Pidieron que se suspendiera cualquier acción contra el Palatinado; se
+  les dijo que el archiduque Alberto aún no había decidido qué hacer con el ejército.
+- Visitaron a Bedmar, que se remitió a la respuesta de Sus Altezas. Les añadió que las acciones del Palatino eran injustas y
+  escandalosas: se había rebelado contra el Emperador, su señor natural, después de haberlo aceptado como rey de Bohemia y de haberlo
+  elegido emperador.
+- Bedmar nota que los ingleses no llaman a Federico rey de Bohemia, sino «el yerno del Rey»: «un término medio que deuen auer
+  inuentado para no preiudicar[le] ni ofender al Emp[erador]».
+
+*In English.* Bedmar tells Philip III that James I's agent and two special ambassadors asked the Archdukes not to send the new army
+against the Palatinate. He answered that the Elector Palatine had rebelled against the Emperor without cause, and noticed that the
+English called Frederick “the King's son-in-law”, a middle term so as not to offend the Emperor.
+
+### El pie de la carta de la vista 152 (verano de 1620)
+
+- **Lo que dice la cifra** (inferido, más dudoso): la entrada que había de hacer el ejército, y que ciertas tropas «acudirán a
+  resistir a las de Bohemia, con que se dificultará la … mucho».
+- El texto en claro de la misma carta habla del «nuevo exército de Su Magestad, que ha de sacar en campaña el señor marqués Spínola».
+
+*In English.* The ciphered foot of a letter of summer 1620 speaks of the army's entry and of troops that “will hasten to resist those
+of Bohemia”. The clear part of the same letter mentions Spínola's new army. This reading cannot be checked.
+
+<!-- clave -->
+## La clave y el sistema de cifrado
+
+**Origen.** La tabla es nuestra: la sacamos de los pares de cifra y glosa del propio tomo. No hemos encontrado una clave publicada
+de estas cartas.
+
+**El sistema** mezcla cuatro recursos:
+- **Sílabas cambiadas.** Se escribe una sílaba y se lee otra con la misma vocal, por marcos fijos:
+
+| Marco | Vale | Ejemplos |
+|:---:|:---:|:---:|
+| f·n | s· | fan sa, fen se, fin si, fon so, fun su |
+| g·n | t· | gan ta, gen te, gin ti, gon to |
+| s·n | r· | san ra, sen re, sin ri, son ro |
+| f·r | p· | far pa, fer pe, fir pi, for po, fur pu |
+| c·r | p·r | car par, cer per, cor por |
+| x·r | g· | xar ga, xor go, xur gu |
+| z·n | que | zin, zan, zen |
+
+- **Sílabas al revés:** os = no, as = na, es = ne, is = ni.
+- **Letras cambiadas:** v = n, y = l, q = r, t = n, m = b, z = f, f = p, x = g.
+- **Números de una o dos cifras** para letras y sílabas, con varios para la misma: 10, 12 y 13 = a; 14, 16 y 17 = e; 22 y 24 = o;
+  83 = de, 85 = do, 91 = co, 87 = ca, 72 = es, 71 = as, 74 = os.
+- **Números de tres cifras**, casi siempre con una marca encima, para palabras: 446 = venecianos, 177 = rey, 188 = respuesta,
+  419 = Saboya, 175 = qual, 171 = particularmente.
+- **Una raya o cruz** cambia a veces el valor: 4 con raya = l; q con raya debajo = s.
+
+**Los grupos más frecuentes**:
+
+| Grupo | Valor | Grupo | Valor | Grupo | Valor |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| v | n | y | l | 13 | a |
+| 83 | de | 14 | e | 12 | a |
+| zin | que | fen | se | 85 | do |
+| 24 | o | 91 | co | san | ra |
+
+La tabla completa, con las veces que sale cada grupo y cuánto se fía su valor, está en
+[`resultados/tabla_gondomar_v1.tsv`](resultados/tabla_gondomar_v1.tsv).
+<!-- /clave -->
+
+## Cambios recientes y conclusiones
+
+### La tabla lee una carta sin glosa, y su traducción de la época lo confirma · 28 de diciembre de 2026
+
+![Siete renglones de números y sílabas al pie de una carta: «435.13.28.san.14…»](docs/img/carta_152_cifra.jpg)
+
+*El bloque cifrado sin glosa de la vista 152, al pie de una carta de Bruselas del verano de 1620. Foto: Biblioteca Nacional de
+España, MSS/18421, vista 152, CC BY 4.0; recortada.*
+
+- **Dos pruebas selladas, superadas.** La tabla sacada de las glosas lee cartas que no se usaron para sacarla: el 51 % de sus
+  letras en la prueba 1 y el 65 % en la prueba 2, frente a un 20-24 % con tablas barajadas.
+- **Bloques sin glosa.** Solo hemos encontrado dos: la carta de Bedmar al Rey de 5 de agosto de 1620 (vistas 177-178) y el pie de
+  la carta de la vista 152.
+- **La traducción de la época confirma la lectura.** La carta al Rey está en claro dos páginas después. La tabla, sin tocarla,
+  recupera el 70 % de sus letras; las barajadas, el 19 %.
+- **Una corrección el mismo día.** Primero dimos un 74,5 %, con una tabla que había visto la vista 171. Esa vista es otra copia de
+  media carta con la misma cifra, así que repetimos el cotejo sin ella.
+
+## Todas las pruebas, en orden
+
+| Prueba | Pregunta | Resultado | Medida | Umbral |
+|:---:|:---|:---:|:---:|:---:|
+| 1 | ¿Lee la tabla de las glosas cinco vistas apartadas? | Superada | 51 % de la glosa; barajadas p99 20 % | > p99 de las barajadas y ≥ 39 % |
+| 2 | ¿Lee mejor la tabla ampliada, sin nulos, otras cinco vistas apartadas? | Superada | 65 % frente a 48 % de la tabla de la prueba 1; barajadas p99 24 % | > p99 y al menos 5 puntos más |
+| — | Cotejo de la carta de 177-178 con su traducción, tabla sin la vista 171 (sin sellar) | Coincide | 70,2 % de la traducción; barajadas p99 18,7 % | — |
+
+Detalle, predicciones selladas y límites en [`informe_gondomar.md`](informe_gondomar.md). Huellas de las predicciones, en
+[`resultados/PREDICCIONES_SELLADAS.tsv`](resultados/PREDICCIONES_SELLADAS.tsv).
+
+## Límites
+
+- **Un solo lector.** Toda la transcripción la hizo un modelo de Claude. En dos vistas se vieron de refilón palabras sueltas de la
+  glosa antes de acabar de copiar la cifra; está anotado.
+- **La medida es parcial.** Cuenta las letras de la glosa que salen en orden en la lectura; no dice que la lectura sea limpia.
+- **La lectura de la 152 es edición:** no tiene con qué cotejarse.
+- **La lectura comentada casa con la tabla.** De las letras que van sin corchetes, el 96 % (177-178) y el 99 % (152) están en la
+  salida literal.
+- **Búsqueda de lecturas anteriores.** El tomo no está en el catálogo de Cyphersolver (comprobado el 27 de diciembre de 2026). No
+  hemos encontrado ninguna lectura anterior.
+
+## Cómo reproducirlo
+
+Los programas solo leen las transcripciones de estas cartas y el texto del *Quijote* (Proyecto Gutenberg, libro 2000, en
+`datos/referencia/`). Las fotos no van en el repositorio: se descargan de la BNE, como explica
+[`datos/PROCEDENCIA.md`](datos/PROCEDENCIA.md).
+
+```bash
+python3 -I analisis/prueba_tabla_glosas.py . comprobar
+python3 -I analisis/prueba_tabla_ampliada.py . comprobar
+python3 -I analisis/leer_sin_glosa.py . resultados/sin_glosa_v1.txt
+python3 -I analisis/cotejar_traduccion_sin171.py .
+python3 -I analisis/cotejo_lectura_gondomar.py . lectura_sin_glosa.md resultados/lectura_sin_glosa_v1.txt
+python3 -I analisis/tabla_gondomar.py .
+```
+
+## Licencia y créditos
+
+- **Fotos:** Biblioteca Nacional de España, MSS/18421, CC BY 4.0.
+- **Este trabajo:** el código va con licencia MIT ([LICENSE](LICENSE)); textos, figuras y resultados, con CC BY 4.0
+  ([LICENSE-CC-BY-4.0.md](LICENSE-CC-BY-4.0.md)).
+- Transcripción, tabla y lectura hechas con Claude Code (Claude, de Anthropic), dirigido por el autor.
