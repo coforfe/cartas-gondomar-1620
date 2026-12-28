@@ -166,8 +166,11 @@ El tomo MSS/18421 no está en su catálogo (comprobado el 2026-12-27). No hemos 
 - El inventario se equivocaba: las vistas 74, 88, 121 y 232 sí tienen glosa al margen.
 - **Cotejo con una traducción de la época (comprobado).** La 177-178 es la copia de una carta de Bedmar al Rey del 5 de agosto de
   1620. La misma carta está en claro en la 178 (página derecha) y la 179, con la nota a lápiz «84 traduc…». Se copió después de leer
-  la cifra (commit babec2c), sin cambiar la tabla. La lectura recupera el **74,5 %** de la traducción; las tablas barajadas, el
-  20,3 % (p99); p = 0,005. No es una prueba sellada.
+  la cifra (commit babec2c), sin cambiar la tabla. No es una prueba sellada.
+- **Corrección (mismo día).** La tabla completa recuperaba el 74,5 % de la traducción, pero la vista 171 (entrenamiento) lleva la
+  segunda mitad de esta carta con la misma cifra (418 grupos en tramos iguales de 4 o más). Con la tabla sin la 171
+  (`analisis/cotejar_traduccion_sin171.py`): **70,2 %**; barajadas p99 18,7 %; p = 0,005. La 152 no se parece a ningún par.
+- La lectura comentada casa con la salida literal: 96,1 % de sus letras sin corchetes en 177-178, 99,3 % en la 152.
 - Tema: los enviados de Jacobo I piden a los Archiduques que el ejército no entre en el Palatinado. Bedmar contesta y nota que
   llaman a Federico «el yerno del Rey».
 - La 152 no tiene traducción; su lectura es más dudosa.

@@ -4,6 +4,9 @@
 bloques que no llevan glosa al margen. Es edición, no prueba. Salida literal en `resultados/lectura_sin_glosa_v1.txt`; cifra en
 `resultados/sin_glosa_v1.txt`.
 
+**Ojo:** la vista 171, con glosa, es otra copia de la segunda mitad de la carta de 177-178. Esa parte ya la leyó la secretaría de
+Gondomar; lo nuevo de 177-178 es sobre todo el principio.
+
 **Cómo leer esta página.**
 - *Salida de la tabla* (comprobado): lo que da `analisis/leer_sin_glosa.py`, cada grupo con su valor no nulo más frecuente, sin
   tocar.
@@ -22,14 +25,17 @@ despedida.
 lápiz arriba dice «84 traduc…». Se vio después de leer la cifra. Se copió (`resultados/traduccion_177_178.txt`, commit babec2c)
 sin cambiar la tabla, y se cotejó (`analisis/cotejar_traduccion.py`):
 
-| Lectura | Recuperado de la traducción |
+| Tabla con que se lee | Recuperado de la traducción |
 |:---:|:---:|
-| Tabla completa, sin nulos | 74,5 % |
-| Tabla completa, con nulos | 71,2 % |
-| 200 tablas barajadas (p99) | 20,3 % |
+| Todos los pares menos la vista 171, sin nulos | 70,2 % |
+| La misma, con nulos | 64,3 % |
+| 200 tablas barajadas (p99) | 18,7 % |
 
-Son 820 grupos frente a 1558 letras de traducción, con p = 0,005. Es el mejor resultado hasta ahora en texto que no se usó para
-entrenar la tabla (prueba 2: 65 %).
+Son 820 grupos frente a 1558 letras de traducción, con p = 0,005 (`resultados/cotejo_traduccion_177_178_sin171.txt`).
+
+**Corrección del mismo día.** Primero se cotejó con la tabla de todos los pares y salió el 74,5 %. Pero la vista 171, que está entre
+esos pares, lleva con su glosa la segunda mitad de esta misma carta con la misma cifra: 418 grupos en tramos iguales. Ese número
+estaba inflado. El bueno es el de la tabla sin la 171, que no ha visto este texto: **70,2 %**.
 
 **Lectura propuesta (inferido).** Lo que va sin corchetes sale de la cifra. Lo que va entre corchetes falta o sale mal en la salida y
 se ha completado con la traducción de la época; «…» es un trozo que se salta.
@@ -76,3 +82,5 @@ podrán ayudar a Bohemia. La palabra «Unión» no sale en la cifra: es una conj
   de sus usos al menos. El resto es dudoso o no se ha visto nunca.
 - La lectura de la 152 no tiene con qué cotejarse.
 - La traducción de 177-178 se vio después de leer la cifra, pero antes de calcular el cotejo; no es una prueba sellada.
+- Lo que va sin corchetes en las dos lecturas está, en orden, en la salida literal de la tabla: el 96,1 % de las letras en 177-178 y
+  el 99,3 % en la 152 (`analisis/cotejo_lectura_gondomar.py`).
