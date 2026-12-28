@@ -1,0 +1,50 @@
+# Prueba 2: vistas apartadas (85, 126, 127, 142, 143), transcritas el 2026-12-28, DESPUÉS de sellar la predicción (commit 8486dec).
+# Mismo formato y notación que resultados/pares_v1.txt y pares_v2_nuevos.txt. Una sola lectura, a ojo, a tamaño completo.
+# Orden: primero la cifra de todas (recortes del bloque cifrado, con la vista reducida a 1/5 solo para localizarlo), después la glosa.
+# No se corrige nunca: las correcciones van en una versión nueva del archivo.
+
+# vista 85, página derecha. Glosa al margen izquierdo.
+C 85a 88^ 60 14 4 13 28 14 q_ 14 y sul fon m sen tor gen is
+C 85a 85 188^ 83 fun 177^ v+ zin TRIUP son 92 sen 11 ti 82 q y 11
+C 85a 91 fan fin v fan y 20 q_ fen v+ 13 60 is D 11 80 15
+C 85a q_ sun 19 85 91 v gin is? 11 v 85 91 t 435 me+ tu os
+C 85a fen v q_ 14 v as 8 28 v fen xur san 123^ for 83 4_
+C 85a 74 18 v gen v 3 88^ 13 R 124^ 91 q_ 71 16 v zin fin v
+C 85a 87 75 13 gen 94 4_ 74 son 4_ fir 95 16 v 4 74 91 v
+C 85a 23_ 50 91 v 142^ q_
+
+# vista 126. Tres bloques con glosa: 126a, página izquierda abajo; 126b, página derecha, un renglón; 126c, página derecha abajo.
+# El bloque grande de arriba de la página izquierda no se copia: su glosa es entre renglones, pequeña y desvaída (decidido por
+# su aspecto en la vista reducida, sin leerla). Al recortar el comienzo de 126a r. 3 se vieron dos trozos de la glosa de al lado.
+C 126a 60 zen 12 95 fen 94 A 12 88 77 sin fin gs?
+C 126a fur 72 14 y v+ mu fan 40 24 is 10 fen sen fun 14 y 77 11 14 t 4 san q 91 t
+C 126a 13 14 t 79 A 14 95 12
+C 126b fen q 77 t v+ TRIUP sen gen 40 gon 12 y 74 95 is v 4 son v 83 y gos
+C 126c y 24 175^ 94 91 t
+C 126c sir q 93 y 12 408 zen A 14_ gen is 85 v+ zen y 12 91 son as v+ 23_ os A 24
+C 126c y xar san v+ 77 q_ 83 v 4 sun 60 85 12 y far y 12 gin os 60 da far san
+C 126c sar 89 y 18 gan q y 1? 17 zen fen A 26 78 14 sen v+ A 12 88 q 91 t 4
+C 126c san y 74 87 y 78 is v gan TRIUP 60 12 fen xur san q y 12 for fen fin
+
+# vista 127, página izquierda arriba: dos renglones de cifra; glosa al margen izquierdo.
+C 127a 24 t v+ y 24 zen fen 24 92 far sen fir 14 t fon 72 por y 12 105^ 14 t 4
+C 127a sen 14 y gos 402 60 y 74 tra v 83 fan 40 24 is 12 60 mu zen 12 fur t
+
+# vista 142, página derecha. Glosa al margen izquierdo (al recortar se vio de refilón «Venecia» y «Sauoya» en la glosa). En el
+# renglón 2 hay un añadido entre renglones, «v 83», con llamada entre 85 y 142: se copia en ese sitio.
+C 142a 88 ce 72 125^ 83 gen 94 q zin fen 50 san 87 q_ y 12 san
+C 142a v 85 for 91 13 TRIUP 24 91 A 71 3 ge EQ x 12 san 85 v 83 142^
+C 142a q_ gan y 72 50 171^ 123^ 446 v 74 91 es 4t 86 zin 83
+C 142a 419 cer 24 4t 12 ru gan v gin 95 82 83 72 fen 177^ len
+C 142a 4t 93 y 16_ 87 fun 66_ car 14 88 zin q_ AST v 81 14 v 48_
+C 142a car 12 y 71 cus q_ 83 435
+
+# vista 143, página izquierda (carta firmada por el marqués de Bedmar, Bruselas, 7 de julio). Glosa al margen izquierdo.
+C 143a 60 fen xur es q_ gen tun 83 4t ri v+ 24 v as gen car 16 88
+C 143a zin fen 28 13 es v za+ v 85 ga fo+ q_ q_ 74 71 50 zin TRIUP
+C 143a sen q_ gon fen for p_ san v 28 16 14 q me q_ sil q_ cor zin 14
+C 143a 4t gas 83 fan 40 24 v 18 13 91 v gin vs 13 16 v fun
+C 143a 81 16 v 154^ 50 14 4t tra 83 mu 121^ 124^ 83 q_ fen 24
+C 143a 83 24 m san q 110^ 91 v fun 18_ 16 v 46_ 83 4t gos 50
+C 143a 16 v fun 4_ 93 fen 28 16 14 15 v gon 85 fo 94 90 24 q
+C 143a 84 q_ for fin 89 24 v 83 4 13 zin fen fer v fan 28 13
