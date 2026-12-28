@@ -1,0 +1,161 @@
+lectura sin glosa · tabla T4 (3876 grupos de entrenamiento) · sin_glosa_v1.txt
+Clave: [x?] = grupo visto menos de 3 veces o con respaldo < 0,5; · = grupo nunca visto en los pares.
+
+152a
+  435 13 28 san 14 v gen v 84 85 ti 14 4t tra 83 mu A 13 67_ 28 as 36_
+  → sauraentendidocoelsudelosaachounana
+  → [s?] a u ra [e?] [n?] te [n?] di do [co?] [e?] [l?] [su?] de [los?] [a?] a [cho?] u [na?] [na?]
+  83 420 24 170^ 91 v 4 74 71_ q_ 83 go 18 13 8 27 v+ 93 v 83 y 12 28
+  → de·opazcontosnasde·iadeudemandelau
+  → de · o [paz?] co [n?] [t?] [os?] [na?] [s?] de · i a [de?] [u?] de ma [n?] de l a u
+  v 19 23 t zin q_ AST 83 A 13 q gon 22_ car 13 4t 13 16 v 4 san 82 zin
+  → nnirtenquesradeaarto·paralaentradaque
+  → [n?] [nir?] [te?] n que [s?] [ra?] de [a?] a r to · par a [l?] a e [n?] [t?] ra da que
+  13 28 18 12 83 A 13 70 16 sen 4t 137^ EQ 85 18_ 83 401 cor zin zan 82
+  → auiadeaazerelexercitolledoportdebohemiaporquequeda
+  → a u i a de [a?] a [z?] e re [l?] [exercito?] [lle?] do [port?] de [bohemia?] por que que da
+  v 85 83 fen 4_ 76 san 70 13 p_ 74 83 4t 71 33_ q_ 83 4 v+ mu zin fon
+  → ndodesemronrazadosdelaszossdetdelosqueso
+  → [n?] do de se [m?] [ron?] ra [z?] a d [os?] de [l?] as [zos?] [s?] de [t?] de [los?] que so
+  v gon p_ 71 4t 71 83 y 13 105^ zu+ 13 92 84 san as sen q_ 73 gin san
+  → ntodaslasdelaconuiniente·acudiranaresistira
+  → [n?] to d as [l?] as de l a [conuiniente?] · a [cu?] di ra [na?] re [s?] is ti ra
+  4t 71 83 401 91 v zin fen 84 Z sir 92 4 gan san 4t 13 sel 124^
+  → lasdebohemiaconquesedi·ficuttarala·mucho
+  → [l?] as de [bohemia?] co [n?] que se di · fi [cu?] [t?] ta ra [l?] a · [mucho?]
+  grupos 151; nunca vistos 6; dudosos 61; firmes 84 (56%)
+
+177a
+  14 4t sen fin 83 v gen 24 13 54_ ti 13 zin EQ 84 70 16 v 83
+  → elresidenteoaingcoaquelledizende
+  → [e?] [l?] re si de [n?] te o a [ing?] [co?] a que [lle?] di [z?] e [n?] de
+  79_ zin 72 gan 14 v 72 gan 91 q gen A 13 m 4t 24 13 24^ 83 99
+  → ·queestaenestacorteaabloadei
+  → · que es ta [e?] [n?] es ta co r te [a?] a b [l?] o a [?] de [i?]
+  28 v 18 24 13 q_ 75 13 4t gen 70 72 83 car gen 83 fun 177^ 84 70
+  → unioasusaltezesdepartedesureidiz
+  → u [n?] i o a [s?] [us?] a [l?] te [z?] es de par te de su rei di [z?]
+  18 14 v 85 zin 91 K sin 13 sar 93 83 zin 14 18_ zin fen 4t 16
+  → iendoquecorriafamadequeeportquesele
+  → i [e?] [n?] do que co r ri a fa ma de que [e?] [port?] que se [l?] e
+  28 12 v gan 28 12 13 zin EQ AST car 12 18 v 28 13 84 sen 4t far
+  → uantauaaquelleraparainuadirelpa
+  → u a [n?] ta u a a que [lle?] [ra?] par a i [n?] u a di re [l?] pa
+  y 12 gin as 3 88^ 23 50 da for 15 13 14 v 50 4t 24 124^ zin fen
+  → latinatateiapoeaenilomuchoquese
+  → l a ti [na?] t [a?] [te?] i a po [e?] a [e?] [n?] i [l?] o [mucho?] que se
+  v gin sen 13 zin fen A 18 70 19 72 fen cor fen q A 14 sen
+  → ntireaqueseaizniresseporseraere
+  → [n?] ti re a que se [a?] i [z?] [nir?] es se por se r [a?] [e?] re
+  828 p_ 83 fun q v 18 14 gon q 50 414 83 y 12 85 gen 83 fun
+  → ·ddesurnietori·deladotedesu
+  → · d de su r [n?] i [e?] to r i · de l a do te de su
+  70+ 13 zin fen y 16 q 72 for v 84 24 110^ 91 v me+ q_ far y
+  → ·aqueselerespondioluegoconbuespal
+  → · a que se l e r es po [n?] di o [luego?] co [n?] bue [s?] pa l
+  13 m q 71 53_ 72 50 cor 13 28 14 q_ fer 84 85 188^ cor 72 q_ sin
+  → abrasesiporauespedidorespuestaporessri
+  → a b r as [?] es i por a u [e?] [s?] pe di do [respuesta?] por es [s?] ri
+  gon fen 4t 14 84 24 16 v y 12 127^ q_ 75 gan v 89 13 50 13 A
+  → toseledioenlaaceptadosustanciaiaa
+  → to se [l?] [e?] di o e [n?] l a [aceptado?] [s?] [us?] ta [n?] ci a i a [a?]
+  24 san A 13 v 28 14 15 85 p_ 74 sul 72 14 40 3 san 24 q_
+  → oraaanueedodosdoresextraos
+  → o ra [a?] a [n?] u [e?] [e?] do d [os?] dor es [e?] [x?] t ra o [s?]
+  84 as sin 74 83 4t 127 zin gun 28 18 14 son v bu 83 q 75 13
+  → dinariosdel·quetuuieron·derusa
+  → di [na?] ri [os?] de [l?] · que [tu?] u i [e?] [ro?] [n?] · de r [us?] a
+  4t gen 70 71 13 20^ 51 vs 14 28 15 83 4t TRIUP dat 85 50 3 88^ 23
+  → ltezasa··nueuedelp·doitate
+  → [l?] te [z?] as a · · nu [e?] u [e?] de [l?] [p?] · do i t [a?] [te?]
+  p_ 71 q 75 18 v q gan v 89 72 sur 14 son v 149^ fen fen m
+  → dasrusinrtanciesfueronsobreseieseseseb
+  → d as r [us?] i [n?] r ta [n?] ci es [fu?] [e?] [ro?] [n?] [sobreseiese?] se se b
+  sen fen len q fen 174^ 17_ 91 v 4 san 14 4t far y 103 18 as
+  → reseierseexecucionorcontraelpal·ina
+  → re se ie r se [execucion?] [or?] co [n?] [t?] ra [e?] [l?] pa l · i [na?]
+  gon for 15 4t 14 v 85 16 v 50 4t 71 127^ q 194^ 72 zin sen TRIUP
+  → topoelendoenilasaceptadorrazonesesquerep
+  → to po [e?] [l?] [e?] [n?] do e [n?] i [l?] as [aceptado?] r [razones?] es que re [p?]
+  sen fen v 3 88^ 23 14 4t 13 54_ 80_ 13 24^ da+ xur san v 85
+  → resentateelainglesaagurando
+  → re se [n?] t [a?] [te?] [e?] [l?] a [ing?] [les?] a [?] [a?] gu ra [n?] do
+  4t 72 zin A 71 gan 14 v gon v H 72 os 13 28 18 13 14 4t
+  → lesqueaastaentoncesnoauiael
+  → [l?] es que [a?] as ta [e?] [n?] to [n?] c es no a u i a [e?] [l?]
+  4 13 be gon 93 85 189^ fon m sen y 24 zin fer 13 28 sin 13
+  → tatomadoresolucionsobreloquepeauria
+  → [t?] a [?] to ma do [resolucion?] so b re l o que pe a u ri a
+  83 A 13 70 14 q 91 es 4t 137^ EQ 18 zin fen A 13 90 28 v gan 85
+  → deaazerconelexercitolleiqueseaaiuntado
+  → de [a?] a [z?] [e?] r co [ne?] [l?] [exercito?] [lle?] i que se [a?] a [i?] u [n?] ta do
+  13 A 24 san 90 zin fur 72 gen 15 13 v 143 car 12 50 san 136+
+  → aaoraiquepuesteean·paraira·
+  → a [a?] o ra [i?] que pu es te [e?] a [n?] · par a i ra ·
+  grupos 422; nunca vistos 12; dudosos 145; firmes 265 (63%)
+
+178a
+  san 142+ q car gen q sur 72 fen as v+ q 50 q v 72 gon fen
+  → raotrasrparterfuessenaderirnestose
+  → ra [otras?] r par te r [fu?] es se [na?] de r i r [n?] es to se
+  A 13 v p_ 72 fer 84 85 50 ca 4t 74 son 28 73 18 gan 85 94 A 13
+  → aandespedidoienlosrouisitadomeaa
+  → [a?] a [n?] d es pe di do i en [l?] [os?] [ro?] u is i ta do me [a?] a
+  m 4t 12 son es v 4t 12 127+ qui 50 son K 72 for v 84 sen 95
+  → blaronenlaconformidad·irorespondiremi
+  → b [l?] a [ro?] [ne?] [n?] [l?] a [conformidad?] · i [ro?] r es po [n?] di re mi
+  gin 14 v 85 94 13 4t 12 188^ 83 402 fin v zin fun 84 72 fen
+  → tiendomealarespuestadesusinquesudiesse
+  → ti [e?] [n?] do me a [l?] a [respuesta?] de su si [n?] que su di es se
+  as car gan q_ 94 83 v+ 91 v 124+ q sen TRIUP 4t 18 87 q_ zin 94 A
+  → napartasmededecon·rreplicasquemea
+  → [na?] par ta [s?] me de de co [n?] · r re [p?] [l?] i ca [s?] que me [a?]
+  18 70 19 14 son v cer 24 sur 14 sor q 70 74 24 fi+ 84 q 14 v
+  → iznireronperofueforzosoñadiren
+  → i [z?] [nir?] [e?] [ro?] [n?] per o [fu?] [e?] [fo?] r [z?] [os?] o [ña?] di r [e?] [n?]
+  me+ 36 zin+ v 18 v 101+_ q 50 72 87 v 82 4t 74 72 AST v 4t 72 13
+  → bue·quanin·riescandalosesranlesa
+  → bue · qua [n?] i [n?] · r i es ca [n?] da [l?] [os?] es [ra?] [n?] [l?] es a
+  q_ gin 24 v 72 83 4t far y 13 gin os 14 v sen 77 4t 12 q_ fen
+  → stionesdelpalatinoenreuelasse
+  → [s?] ti o [n?] es de [l?] pa l a ti no [e?] [n?] re ue [l?] a [s?] se
+  fin v 87 75 13 91 v 3 san 14 4t gos zin 72 fun 413 as gun
+  → sincausacontraelempqueessualbertonatu
+  → si [n?] ca [us?] a co [n?] t ra [e?] [l?] [emp?] que es su [alberto?] [na?] [tu?]
+  san 4t 28 fun q far v 85 4t 14 50 sen 79 4t 28 18 14 v 85 4t
+  → ralusurpandoleiremoluiendol
+  → ra [l?] u su r pa [n?] do [l?] [e?] i re [mo?] [l?] u i [e?] [n?] do [l?]
+  14 q 75 177^ v 74 50 16_ q 50 for 84 14 v 85 de 13 4t 422 ca 14 4t
+  → erusreinosimiripodiendotoalexpresoenel
+  → [e?] r [us?] rei [n?] [os?] i [mi?] r i po di [e?] [n?] do [to?] a [l?] [expreso?] en [e?] [l?]
+  127^ far y 13 gin os 91 v 28 24 gon 14 40 TRIUP q 72 fon 13 88 TRIUP
+  → aceptadopalatinoconuotoexpressoacep
+  → [aceptado?] pa l a ti no co [n?] u o to [e?] [x?] [p?] r es so a [ce?] [p?]
+  gan 85 13 402 88 fan sen 13 cor 181^ 50 110^ 14 y 16 xur 85 y
+  → tadoasucesareaporeligidoloiluegoelegudol
+  → ta do a su [ce?] sa re a por [eligidolo?] i [luego?] [e?] l e gu do l
+  cor gos 50 zin 14 4t 127^ 183^ ce AST fun q 28 14 x son sen TRIUP
+  → porempiqueelaceptadoaunqueerasuruegrorep
+  → por [emp?] i que [e?] [l?] [aceptado?] [aunque?] [e?] [ra?] su r u [e?] [g?] [ro?] re [p?]
+  son 76 28 13 4t 72 q 74 72 83 4t len q os ti gan v 93 4t 67^
+  → roronualesrosesdeliernocotanmal·
+  → [ro?] [ron?] u a [l?] es r [os?] es de [l?] ie r no [co?] ta [n?] ma [l?] ·
+  q gon 85 y 24 175 24 len son v 125 sa 50 fin v 3 san 83 70
+  → rtodolo·oieronbien·isintradez
+  → r to do l o · o ie [ro?] [n?] [bien?] · i si [n?] t ra de [z?]
+  18 q_ 94 50 os gen zin 172^ os q_ m san 28 13 as 4t far y 13 gin
+  → ismeinotequequandonosbrauanalpalati
+  → i [s?] me i no te que [quando?] no [s?] b ra u a [na?] [l?] pa l a ti
+  os y v+ 93 28 13 v 14 4t len q os 83 4t 177^ zin 72 28 v 430
+  → noldemauaneliernodelreiqueesuntermino
+  → no l de ma u a [n?] [e?] [l?] ie r no de [l?] rei que es u [n?] [termino?]
+  94 84 24 zin 83 28 14 as 28 16 q 18 v 27 14 v gan 85 car 12
+  → medioquedeuenauerinuentadopara
+  → me di o que de u [e?] [na?] u e r i [n?] [u?] [e?] [n?] ta do par a
+  os TRIUP sen 90 28 84 87 q 4t 14 v 18 145^ 13 4t gos v 19 12 432
+  → nopreiudicarleniofenderalempnnira·
+  → no [p?] re [i?] u di ca r [l?] [e?] [n?] i [ofender?] a [l?] [emp?] [n?] [nir?] a ·
+  san q 28 87 q_ 13
+  → rarucasa
+  → ra r u ca [s?] a
+  grupos 398; nunca vistos 8; dudosos 151; firmes 239 (60%)

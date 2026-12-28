@@ -1,6 +1,7 @@
 *
 !.gitignore
 !informe*.md
+!lectura*.md
 !analisis/
 !analisis/*.py
 !resultados/

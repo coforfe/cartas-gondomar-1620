@@ -1,0 +1,5 @@
+cotejo 177-178 con la traducción · semilla 20319001
+grupos 820; letras de la traducción 1558
+recuperado, T4 sin nulos: 0.745
+recuperado, T4 con nulos (como en la prueba 1): 0.712
+barajadas (sin nulos): mediana 0.144, p95 0.185, p99 0.203, máx 0.227; p = 0.0050

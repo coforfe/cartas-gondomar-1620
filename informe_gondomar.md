@@ -157,3 +157,17 @@ El tomo MSS/18421 no está en su catálogo (comprobado el 2026-12-27). No hemos 
 1. Hecho: la glosa es el descifrado (ver «Comprobación a tamaño completo»).
 2. Si lo es, sacar la tabla de cada sistema de una parte de los pares cifra-glosa. Antes se aparta y se sella otra parte, para la prueba de fuera de muestra.
 3. Leer después los pasajes sin glosa con esa tabla.
+
+## Lectura de los bloques sin glosa (2026-12-28; edición, no prueba)
+
+- Se leyó con la tabla completa (todos los pares, 3876 grupos; sin nulos) la cifra sin glosa de las vistas 152 y 177-178. Cifra en
+  `resultados/sin_glosa_v1.txt` (commit 36685c4); salida en `resultados/lectura_sin_glosa_v1.txt`; lectura comentada en
+  `lectura_sin_glosa.md`.
+- El inventario se equivocaba: las vistas 74, 88, 121 y 232 sí tienen glosa al margen.
+- **Cotejo con una traducción de la época (comprobado).** La 177-178 es la copia de una carta de Bedmar al Rey del 5 de agosto de
+  1620. La misma carta está en claro en la 178 (página derecha) y la 179, con la nota a lápiz «84 traduc…». Se copió después de leer
+  la cifra (commit babec2c), sin cambiar la tabla. La lectura recupera el **74,5 %** de la traducción; las tablas barajadas, el
+  20,3 % (p99); p = 0,005. No es una prueba sellada.
+- Tema: los enviados de Jacobo I piden a los Archiduques que el ejército no entre en el Palatinado. Bedmar contesta y nota que
+  llaman a Federico «el yerno del Rey».
+- La 152 no tiene traducción; su lectura es más dudosa.

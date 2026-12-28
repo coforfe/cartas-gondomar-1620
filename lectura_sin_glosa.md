@@ -1,0 +1,78 @@
+# Lectura de los bloques cifrados sin glosa (2026-12-28)
+
+**Qué es.** Se ha aplicado la tabla de las pruebas 1 y 2, entrenada con todos los pares de cifra y glosa (3876 grupos), a tres
+bloques que no llevan glosa al margen. Es edición, no prueba. Salida literal en `resultados/lectura_sin_glosa_v1.txt`; cifra en
+`resultados/sin_glosa_v1.txt`.
+
+**Cómo leer esta página.**
+- *Salida de la tabla* (comprobado): lo que da `analisis/leer_sin_glosa.py`, cada grupo con su valor no nulo más frecuente, sin
+  tocar.
+- *Lectura propuesta* (inferido): la salida con la ortografía regularizada y separada en palabras. Entre corchetes va lo que se
+  completa o se corrige a mano; [·] es un grupo que no se ha leído.
+
+**Corrección al inventario.** El inventario marcaba sin glosa las vistas 74, 88, 121 y 232, pero sí tienen glosa al margen. Solo se
+han encontrado bloques sin glosa en la 152 y en la 177-178.
+
+## Carta de Bedmar al Rey, 5 de agosto de 1620 (vistas 177 y 178)
+
+La 177 se titula «Copia de Carta del Marq. de Bedmar … a su Mag. a 5 de Ag.to 1620». Está toda en cifra salvo «Señor» y la
+despedida.
+
+**La traducción de la época existe.** En la página derecha de la 178 y arriba de la 179 está la misma carta en claro; una nota a
+lápiz arriba dice «84 traduc…». Se vio después de leer la cifra. Se copió (`resultados/traduccion_177_178.txt`, commit babec2c)
+sin cambiar la tabla, y se cotejó (`analisis/cotejar_traduccion.py`):
+
+| Lectura | Recuperado de la traducción |
+|:---:|:---:|
+| Tabla completa, sin nulos | 74,5 % |
+| Tabla completa, con nulos | 71,2 % |
+| 200 tablas barajadas (p99) | 20,3 % |
+
+Son 820 grupos frente a 1558 letras de traducción, con p = 0,005. Es el mejor resultado hasta ahora en texto que no se usó para
+entrenar la tabla (prueba 2: 65 %).
+
+**Lectura propuesta (inferido).** Lo que va sin corchetes sale de la cifra. Lo que va entre corchetes falta o sale mal en la salida y
+se ha completado con la traducción de la época; «…» es un trozo que se salta.
+
+> El residente [de] Ing[laterra] que está en esta corte habló a Sus Altezas de parte de su Rey, diziendo que corría fama de que [el
+> exército] se l[e]u[a]ntaua para inuadir el Pa[la]tina[do] … que se le respondió luego con bue[nas] pal[a]bras … y por auer pedido
+> respuesta por [e]s[c]ri[to] se le dio en la [sustancia] … [Embaxa]dores extraordinarios del [mismo] que tuuieron [audiencia] de [Sus
+> Al]tezas … [instan]cias fueron [para que] sobreseyese [la] execución contra el Pal[at]ina[do] … [las mismas] razones que representó
+> el [agente] Ingles, asegurando[les] que hasta entonces no auía el … tomado resolución sobre lo que se auría de hazer con el
+> exército [que] se ha iuntado agora …
+> y en los [ha]uer visitado me hablaron en la conformidad, y yo respondí, remitiéndome a la respuesta de Su [Alteza], sin que … [con
+> muchas] réplicas que me [hi]zieron; pero fue forçoso añadir … [esca]ndalosas … [las acciones] del Palatino en re[b]e[l]ar[se] sin
+> causa contra el Emp[erador], que es su [señor] natu[ra]l, usurpándole y re[b]oluiéndole [sus] reinos … el [mismo] Palatino con voto
+> expresso [ha]uía aceptado a Su Cesárea [Majestad] por … y luego elegido por Emp[erador], y que [el mismo Rey de Inglaterra], aunque
+> era su suegro, repro[baua] … tan mal [hechas] … todo lo oyeron bien … [y noté] que quando nombrauan al Palatino [le] llamauan el
+> hierno del Rei, que es un término medio que deuen auer inuentado para no preiudicar[le] ni ofender al Emp[erador] ni … [a V. Mag.]
+> y a [su] casa.
+
+**Comentario histórico.** En el verano de 1620 el ejército de Spínola se preparaba en Flandes para entrar en el Palatinado. Jacobo I
+de Inglaterra era el suegro de Federico V, el elector palatino al que los rebeldes de Bohemia habían elegido rey. Su agente en
+Bruselas y dos embajadores extraordinarios pidieron a los Archiduques que no atacaran. Bedmar cuenta al Rey cómo les respondió.
+Dice también que los ingleses llamaban a Federico «el yerno del Rey», sin darle el título de rey de Bohemia (comprobado en la
+traducción; el contexto es conocido, NO VERIFICADO aquí con otra fuente).
+
+## Pie de la carta de Bedmar en la vista 152
+
+No tiene glosa y no se ha encontrado traducción.
+
+**Salida de la tabla** (comprobado): «sauraentendidocoelsudelosaachounana de·opazcontosnasde·iadeudemandelau nnirtenquesradeaarto·
+paralaentradaque auiadeaazerelexercitolledoportdebohemiaporquequeda ndodesemronrazadosdelaszossdetdelosqueso ntodaslasdela
+conuiniente·acudiranaresistira lasdebohemiaconquesedi·ficuttarala·mucho».
+
+**Lectura propuesta (inferido, más dudosa que la anterior).**
+
+> [V.S. ha]urá entendido … de los … para la entrada que auía de hazer el exército … de Bohemia, porque queda[ndo] … todas las de la
+> [Unión?] … acudirán a resistir a las de Bohemia, con que se dificultará la … mucho.
+
+El tema parece el mismo: la entrada del ejército, y que las tropas de la Unión Protestante, ocupadas en defender el Palatinado, no
+podrán ayudar a Bohemia. La palabra «Unión» no sale en la cifra: es una conjetura.
+
+## Límite
+
+- En los tres bloques, entre el 56 % y el 63 % de los grupos tienen un valor firme: vistos 3 veces o más y respaldados por la mitad
+  de sus usos al menos. El resto es dudoso o no se ha visto nunca.
+- La lectura de la 152 no tiene con qué cotejarse.
+- La traducción de 177-178 se vio después de leer la cifra, pero antes de calcular el cotejo; no es una prueba sellada.
