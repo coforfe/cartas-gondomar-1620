@@ -9,9 +9,10 @@
 > - **La mayoría de las cifras del tomo ya las leyó la secretaría de Gondomar**: su descifrado va escrito al margen.
 > - **Hemos leído dos bloques que no tienen glosa.** Uno es una carta de Bedmar al Rey, cuya traducción de la época está en el mismo
 >   tomo y confirma la lectura; el otro no tiene con qué cotejarse.
-> - **No hemos encontrado ninguna lectura anterior** de estas cifras. **Falta** que lo revise una persona experta.
+> - **No hemos encontrado ninguna lectura anterior** de estas cifras. Avisado en Cyphersolver: [aviso 4580](https://github.com/dbourdeau/cyphersolver/issues/4580).
+>   **Falta** que lo revise una persona experta.
 
-**Ir a:** [Qué dicen](#qué-dicen-en-español-y-en-inglés) · [La clave y el sistema](#la-clave-y-el-sistema-de-cifrado) ·
+**Ir a:** [Contexto y personajes](#contexto-histórico-y-personajes) · [Qué dicen](#qué-dicen-en-español-y-en-inglés) · [La clave y el sistema](#la-clave-y-el-sistema-de-cifrado) ·
 [Cambios recientes](#cambios-recientes-y-conclusiones) · [Pruebas](#todas-las-pruebas-en-orden) · [Límites](#límites) ·
 [Reproducirlo](#cómo-reproducirlo)
 
@@ -52,6 +53,36 @@ la misma carta en claro. Foto: Biblioteca Nacional de España, MSS/18421, vista 
 - **Cuánto falla la transcripción.** La hizo un solo lector, un modelo de Claude.
 
 <!-- contexto -->
+## Contexto histórico y personajes
+
+**Por qué se escribió.** En 1619 los rebeldes de Bohemia eligieron rey a Federico V, elector del Palatinado y yerno de Jacobo I de Inglaterra. En el verano de 1620 Spínola reunió en Flandes un ejército para entrar en el Palatinado, y en septiembre tomó sus primeras plazas.
+
+**Qué preocupaba.** Que Jacobo I entrara en la guerra para defender las tierras de su yerno. Sus enviados pidieron en Bruselas que el ejército no fuera contra el Palatinado. Bedmar les contestó que el Palatino se había rebelado sin causa contra el Emperador, y notó que los ingleses no lo llamaban rey de Bohemia, sino «el yerno del Rey».
+
+**Quién es quién**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Felipe-III-de-Espana_A-Vidal.jpg"><img src="docs/img/retratos/1605_felipe_iii.jpg" width="110" alt="Retrato de Felipe III"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Felipe_III_de_Espa%C3%B1a">Felipe III</a></b><br>recibe la copia del 5 de agosto</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Isabella_Rubens.jpg"><img src="docs/img/retratos/1629_isabel_clara_eugenia.jpg" width="110" alt="Retrato de Isabel Clara Eugenia"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Isabel_Clara_Eugenia_de_Austria">Isabel Clara Eugenia</a></b><br>con el archiduque Alberto, «Sus Altezas»</sub></td>
+</tr>
+</table>
+
+- *Escribe:* el **[marqués de Bedmar](https://es.wikipedia.org/wiki/Alonso_II_de_la_Cueva_y_Benavides)**, Alonso de la Cueva, embajador de Felipe III ante los archiduques en Bruselas, y otros corresponsales.
+- *Recibe:* el **[conde de Gondomar](https://es.wikipedia.org/wiki/Diego_Sarmiento_de_Acu%C3%B1a)**, Diego Sarmiento de Acuña, embajador en Londres; la copia de la carta del 5 de agosto va dirigida a **[Felipe III](https://es.wikipedia.org/wiki/Felipe_III_de_Espa%C3%B1a)**.
+- *Se menciona a:* **[Jacobo I](https://es.wikipedia.org/wiki/Jacobo_I_de_Inglaterra_y_VI_de_Escocia)** de Inglaterra; su yerno **[Federico V](https://es.wikipedia.org/wiki/Federico_V_del_Palatinado)**, el elector palatino; «Sus Altezas», el **[archiduque Alberto](https://es.wikipedia.org/wiki/Alberto_de_Austria)** e **[Isabel Clara Eugenia](https://es.wikipedia.org/wiki/Isabel_Clara_Eugenia_de_Austria)**; y el marqués **[Ambrosio Spínola](https://es.wikipedia.org/wiki/Ambrosio_Sp%C3%ADnola)**, que manda el ejército.
+
+*Cada nombre lleva a su biografía, casi siempre en Wikipedia, y cada retrato, a su original. Los nombres sin enlace son de personas de las que no hemos encontrado una biografía segura.*
+
+<details><summary><b>Retratos: autores, fechas y licencias</b></summary>
+
+Los retratos vienen de [Wikimedia Commons](https://commons.wikimedia.org/), recortados y reducidos. No todos son de la época de la carta. Autor, fecha e identificación son los que da Commons.
+
+- **Felipe III:** Pedro Antonio Vidal, 1617. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Felipe-III-de-Espana_A-Vidal.jpg)
+- **Isabel Clara Eugenia:** taller de Rubens, hacia 1615; National Gallery de Londres. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Isabella_Rubens.jpg)
+
+</details>
+
 <!-- /contexto -->
 
 ## Qué dicen, en español y en inglés
@@ -181,6 +212,7 @@ python3 -I analisis/tabla_gondomar.py .
 ## Licencia y créditos
 
 - **Fotos:** Biblioteca Nacional de España, MSS/18421, CC BY 4.0.
+- **Retratos:** Wikimedia Commons, cada uno con la licencia que se indica en [su apartado](#contexto-histórico-y-personajes).
 - **Este trabajo:** el código va con licencia MIT ([LICENSE](LICENSE)); textos, figuras y resultados, con CC BY 4.0
   ([LICENSE-CC-BY-4.0.md](LICENSE-CC-BY-4.0.md)).
 - Transcripción, tabla y lectura hechas con Claude Code (Claude, de Anthropic), dirigido por el autor.

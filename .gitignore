@@ -22,3 +22,5 @@ __pycache__/
 *.pyc
 .DS_Store
 ._*
+!docs/img/retratos/
+!docs/img/retratos/*.jpg

@@ -9,9 +9,10 @@
 > - **Most of the ciphers in the volume were already read by Gondomar's secretariat**: their decipherment is written in the margin.
 > - **We have read two blocks that have no gloss.** One is a letter from Bedmar to the King whose period translation is in the same
 >   volume and confirms the reading; the other cannot be checked.
-> - **We have found no earlier reading** of these ciphers. **Still to come:** review by an expert.
+> - **We have found no earlier reading** of these ciphers. Reported to Cyphersolver: [notice 4580](https://github.com/dbourdeau/cyphersolver/issues/4580).
+>   **Still to come:** review by an expert.
 
-**Go to:** [What they say](#what-they-say-in-spanish-and-in-english) · [The key and the system](#the-key-and-the-cipher-system) ·
+**Go to:** [Context and people](#historical-context-and-people) · [What they say](#what-they-say-in-spanish-and-in-english) · [The key and the system](#the-key-and-the-cipher-system) ·
 [Recent changes](#recent-changes-and-conclusions) · [Tests](#all-the-tests-in-order) · [Limits](#limits) ·
 [Reproducing it](#how-to-reproduce-it)
 
@@ -53,6 +54,36 @@ in clear. Photo: Biblioteca Nacional de España, MSS/18421, view 178, CC BY 4.0;
 - **How much the transcription errs.** It was made by a single reader, a Claude model.
 
 <!-- contexto -->
+## Historical context and people
+
+**Why it was written.** In 1619 the Bohemian rebels chose as king Frederick V, Elector Palatine and son-in-law of James I of England. In the summer of 1620 Spínola gathered an army in Flanders to enter the Palatinate, and in September he took its first strongholds.
+
+**What was worrying them.** That James I might go to war to defend his son-in-law's lands. His envoys asked in Brussels that the army not be sent against the Palatinate. Bedmar answered that the Elector had rebelled against the Emperor without cause, and noticed that the English did not call him King of Bohemia but “the King's son-in-law”.
+
+**Who is who**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Felipe-III-de-Espana_A-Vidal.jpg"><img src="docs/img/retratos/1605_felipe_iii.jpg" width="110" alt="Portrait of Philip III"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Philip_III_of_Spain">Philip III</a></b><br>recipient of the copy of 5 August</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Isabella_Rubens.jpg"><img src="docs/img/retratos/1629_isabel_clara_eugenia.jpg" width="110" alt="Portrait of Isabella Clara Eugenia"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Isabella_Clara_Eugenia">Isabella Clara Eugenia</a></b><br>with Archduke Albert, “Their Highnesses”</sub></td>
+</tr>
+</table>
+
+- *Writer:* the **[Marquis of Bedmar](https://en.wikipedia.org/wiki/Alfonso_de_la_Cueva,_1st_Marquess_of_Bedmar)**, Alonso de la Cueva, Philip III's ambassador to the Archdukes in Brussels, and other correspondents.
+- *Recipient:* the **[Count of Gondomar](https://en.wikipedia.org/wiki/Diego_Sarmiento_de_Acu%C3%B1a,_1st_Count_of_Gondomar)**, Diego Sarmiento de Acuña, ambassador in London; the copy of the letter of 5 August is addressed to **[Philip III](https://en.wikipedia.org/wiki/Philip_III_of_Spain)**.
+- *Mentioned:* **[James I](https://en.wikipedia.org/wiki/James_VI_and_I)** of England; his son-in-law **[Frederick V](https://en.wikipedia.org/wiki/Frederick_V_of_the_Palatinate)**, the Elector Palatine; “Their Highnesses”, **[Archduke Albert](https://en.wikipedia.org/wiki/Albert_VII_of_Austria)** and **[Isabella Clara Eugenia](https://en.wikipedia.org/wiki/Isabella_Clara_Eugenia)**; and the Marquis **[Ambrogio Spinola](https://en.wikipedia.org/wiki/Ambrogio_Spinola)**, who commands the army.
+
+*Each name leads to a biography, almost always on Wikipedia, and each portrait to its original. Names without a link are people for whom we have not found a biography we can be sure of.*
+
+<details><summary><b>Portraits: artists, dates and licences</b></summary>
+
+The portraits come from [Wikimedia Commons](https://commons.wikimedia.org/), cropped and reduced. Not all of them are from the time of the letter. Artist, date and identification are those given by Commons.
+
+- **Philip III:** Pedro Antonio Vidal, 1617. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Felipe-III-de-Espana_A-Vidal.jpg)
+- **Isabella Clara Eugenia:** workshop of Rubens, about 1615; National Gallery, London. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Isabella_Rubens.jpg)
+
+</details>
+
 <!-- /contexto -->
 
 ## What they say, in Spanish and in English
@@ -180,6 +211,7 @@ python3 -I analisis/tabla_gondomar.py .
 ## Licence and credits
 
 - **Photographs:** Biblioteca Nacional de España, MSS/18421, CC BY 4.0.
+- **Portraits:** Wikimedia Commons, each under the licence given in [its section](#historical-context-and-people).
 - **This work:** code under the MIT licence ([LICENSE](LICENSE)); texts, figures and results under CC BY 4.0
   ([LICENSE-CC-BY-4.0.md](LICENSE-CC-BY-4.0.md)).
 - Transcription, key and reading made with Claude Code (Claude, by Anthropic), directed by the author.
