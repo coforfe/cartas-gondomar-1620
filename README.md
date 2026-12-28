@@ -9,7 +9,7 @@
 > - **Most of the ciphers in the volume were already read by Gondomar's secretariat**: their decipherment is written in the margin.
 > - **We have read two blocks that have no gloss.** One is a letter from Bedmar to the King whose period translation is in the same
 >   volume and confirms the reading; the other cannot be checked.
-> - **We have found no earlier reading** of these ciphers. Reported to Cyphersolver: [notice 4580](https://github.com/dbourdeau/cyphersolver/issues/4580).
+> - **The key was already in print** (Rodríguez Gómez, *Avisos* 98, 2022), rebuilt from another letter; we found it after our own. We have found no earlier reading of these letters. Reported to Cyphersolver: [notice 4580](https://github.com/dbourdeau/cyphersolver/issues/4580).
 >   **Still to come:** review by an expert.
 
 **Go to:** [Context and people](#historical-context-and-people) · [What they say](#what-they-say-in-spanish-and-in-english) · [The key and the system](#the-key-and-the-cipher-system) ·
@@ -107,18 +107,22 @@ los ingleses llamaban a Federico «el yerno del Rey», un término medio para no
 
 ### The foot of the letter on view 152 (summer 1620)
 
-- **What the cipher says** (inferred, more doubtful): the entry the army was to make, and that certain troops “will hasten to resist
-  those of Bohemia, whereby the … will be much hindered”.
+- **What the cipher says** (inferred; read with the printed key and ours, see [`lectura_152_v2.md`](lectura_152_v2.md)): the Duke
+  of Bavaria has made a peace with the heretics of Germany, the Union. Freed from Bavaria's forces, “which are all those of the
+  [League?]”, the Union's troops “will hasten to resist those of His Majesty, whereby the … will be much hindered”.
 - The clear text of the same letter speaks of “His Majesty's new army, which the Marquis Spínola is to take into the field”.
 
-*En español.* El pie cifrado de una carta del verano de 1620 habla de la entrada del ejército y de tropas que «acudirán a resistir a
-las de Bohemia». La parte en claro de la misma carta menciona el nuevo ejército de Spínola. Esta lectura no se puede cotejar.
+*En español.* El duque de Baviera ha hecho una paz con los herejes de Alemania, la Unión; libres de las fuerzas de Baviera, las de la
+Unión «acudirán a resistir a las de Su Majestad», el nuevo ejército de Spínola. Esta lectura no se puede cotejar.
 
 <!-- clave -->
 ## The key and the cipher system
 
-**Origin.** The key is ours: we built it from the cipher-and-gloss pairs of the volume itself. We have found no published key for
-these letters.
+**Origin.** This is the *cifra general* of 1620, whose key was already published: José Luis Rodríguez Gómez, «Criptoanálisis de una carta en cifra del conde de Oñate al archiduque Alberto y reconstrucción del nomenclátor», *Avisos. Noticias de la Real Biblioteca* 28, no. 98 (2022), pp. 6-8. He rebuilt it from a letter of the Count of
+Oñate to Archduke Albert (Vienna, 28 June 1620; Real Biblioteca, II/2209, doc. 69). We first built our table, without knowing of the
+article, from the cipher-and-gloss pairs of this volume. Compared with his, 88 of 102 letter and syllable values agree. Our pairs add
+some values his table lacks (24 = o, 28 = u, 419 = Saboya, 23 underlined = Francia), and his table gives many words ours had only as
+fragments. We do not reproduce his table; we cite it. Details in [`informe_gondomar.md`](informe_gondomar.md).
 
 **The system** combines four devices:
 - **Swapped syllables.** One syllable is written and another with the same vowel is read, through fixed frames:
@@ -156,6 +160,25 @@ The full key, with how often each group occurs and how reliable its value is, is
 
 ## Recent changes and conclusions
 
+### The key was already in print; read together with it, the letter of 5 August comes out at 81% · 28 December 2026
+
+![Heading “Copia de Carta del Marq. de Bedmar … a su Mag. a 5 de Ag.to 1620” and lines of numbers and syllables: “Señor 14 4t sen fin 83 v gen 24 13 54…”](docs/img/carta_177_cifra.jpg)
+
+*Start of the ciphered copy of Bedmar's letter to the King of 5 August 1620. Photo: Biblioteca Nacional de España, MSS/18421, view
+177, CC BY 4.0; cropped.*
+
+This answers four questions from the Cyphersolver maintainers
+([issue 4580](https://github.com/dbourdeau/cyphersolver/issues/4580)).
+
+- **The key was published.** José Luis Rodríguez Gómez, «Criptoanálisis de una carta en cifra del conde de Oñate al archiduque Alberto y reconstrucción del nomenclátor», *Avisos. Noticias de la Real Biblioteca* 28, no. 98 (2022), pp. 6-8, rebuilt the nomenclator of this *cifra general*. It is the same cipher: 88 of 102 letter and
+  syllable values agree with our table. The key is his, enlarged with this volume's pairs.
+- **Read with his key where it gives a value, and ours elsewhere**, the letter of 5 August recovers 81.3% of the letters of its period
+  translation (our table alone, 70.2%; shuffled keys, 25%) and 213 of its 342 words whole. Neither source had seen that letter.
+- **View 152 changes meaning.** With the printed key, 401 is “Su Majestad”, not “Bohemia”: the Union's troops will go against Spínola's
+  army ([`lectura_152_v2.md`](lectura_152_v2.md)).
+- **Whole words, before any correction:** 53% across the 20 glossed views, from 24% to 74% (`resultados/palabras_enteras_v1.tsv`).
+- **Table v2**, with the letter of 5 August added: 113 firm groups instead of 98 (`resultados/tabla_gondomar_v2.tsv`).
+
 ### The key reads an unglossed letter, and its period translation confirms it · 28 December 2026
 
 ![Seven lines of numbers and syllables at the foot of a letter: “435.13.28.san.14…”](docs/img/carta_152_cifra.jpg)
@@ -179,6 +202,7 @@ España, MSS/18421, view 152, CC BY 4.0; cropped.*
 | 1 | Does the key from the glosses read five set-aside views? | Passed | 51% of the gloss; shuffled p99 20% | > shuffled p99 and ≥ 39% |
 | 2 | Does the enlarged key, read without nulls, read five other set-aside views better? | Passed | 65% against 48% for the test-1 key; shuffled p99 24% | > p99 and at least 5 points more |
 | — | Check of the 177-178 letter against its translation, key without view 171 (not sealed) | Matches | 70.2% of the translation; shuffled p99 18.7% | — |
+| — | The same letter with the printed key of Rodríguez Gómez (2022) where it gives a value, ours elsewhere (not sealed) | Matches | 81.3%; 213 of 342 words whole; shuffled p99 25.3% | — |
 
 Details, sealed predictions and limits in [`informe_gondomar.md`](informe_gondomar.md) (in Spanish). Fingerprints of the predictions in
 [`resultados/PREDICCIONES_SELLADAS.tsv`](resultados/PREDICCIONES_SELLADAS.tsv).
@@ -190,7 +214,7 @@ Details, sealed predictions and limits in [`informe_gondomar.md`](informe_gondom
 - **The measure is partial.** It counts the gloss letters that appear in order in the reading; it does not say the reading is clean.
 - **The reading of view 152 is editorial:** there is nothing to check it against.
 - **The commented reading matches the key.** Of the letters outside brackets, 96% (177-178) and 99% (152) are in the literal output.
-- **Search for earlier readings.** The volume is not in the Cyphersolver catalogue (checked on 27 December 2026). We have found no
+- **Search for earlier readings.** The key of this *cifra general* was published by Rodríguez Gómez (2022), from a letter of the Count of Oñate; we learnt of it from the Cyphersolver maintainers on 28 December 2026. The volume is not in the Cyphersolver catalogue (checked on 27 December 2026). We have found no
   earlier reading.
 
 ## How to reproduce it
@@ -206,11 +230,17 @@ python3 -I analisis/leer_sin_glosa.py . resultados/sin_glosa_v1.txt
 python3 -I analisis/cotejar_traduccion_sin171.py .
 python3 -I analisis/cotejo_lectura_gondomar.py . lectura_sin_glosa.md resultados/lectura_sin_glosa_v1.txt
 python3 -I analisis/tabla_gondomar.py .
+python3 -I analisis/tabla_gondomar_v2.py .
+python3 -I analisis/contar_palabras.py .
+# these two need a local copy of the printed key (not in this repository):
+python3 -I analisis/cotejar_rodriguez2022.py .
+python3 -I analisis/clave_combinada.py .
 ```
 
 ## Licence and credits
 
 - **Photographs:** Biblioteca Nacional de España, MSS/18421, CC BY 4.0.
+- **Printed key:** José Luis Rodríguez Gómez, *Avisos. Noticias de la Real Biblioteca* 28, no. 98 (2022), pp. 6-8. Cited, not reproduced.
 - **Portraits:** Wikimedia Commons, each under the licence given in [its section](#historical-context-and-people).
 - **This work:** code under the MIT licence ([LICENSE](LICENSE)); texts, figures and results under CC BY 4.0
   ([LICENSE-CC-BY-4.0.md](LICENSE-CC-BY-4.0.md)).

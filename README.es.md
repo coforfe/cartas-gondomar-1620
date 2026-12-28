@@ -9,7 +9,7 @@
 > - **La mayoría de las cifras del tomo ya las leyó la secretaría de Gondomar**: su descifrado va escrito al margen.
 > - **Hemos leído dos bloques que no tienen glosa.** Uno es una carta de Bedmar al Rey, cuya traducción de la época está en el mismo
 >   tomo y confirma la lectura; el otro no tiene con qué cotejarse.
-> - **No hemos encontrado ninguna lectura anterior** de estas cifras. Avisado en Cyphersolver: [aviso 4580](https://github.com/dbourdeau/cyphersolver/issues/4580).
+> - **La clave ya estaba impresa** (Rodríguez Gómez, *Avisos* 98, 2022), sacada de otra carta; la conocimos después de sacar la nuestra. No hemos encontrado ninguna lectura anterior de estas cartas. Avisado en Cyphersolver: [aviso 4580](https://github.com/dbourdeau/cyphersolver/issues/4580).
 >   **Falta** que lo revise una persona experta.
 
 **Ir a:** [Contexto y personajes](#contexto-histórico-y-personajes) · [Qué dicen](#qué-dicen-en-español-y-en-inglés) · [La clave y el sistema](#la-clave-y-el-sistema-de-cifrado) ·
@@ -107,18 +107,22 @@ English called Frederick “the King's son-in-law”, a middle term so as not to
 
 ### El pie de la carta de la vista 152 (verano de 1620)
 
-- **Lo que dice la cifra** (inferido, más dudoso): la entrada que había de hacer el ejército, y que ciertas tropas «acudirán a
-  resistir a las de Bohemia, con que se dificultará la … mucho».
+- **Lo que dice la cifra** (inferido; leída con la clave impresa y la nuestra, ver [`lectura_152_v2.md`](lectura_152_v2.md)): el
+  duque de Baviera ha hecho una paz con los herejes de Alemania, la Unión. Libres de las fuerzas de Baviera, «que son todas las de la
+  [¿Liga?]», las tropas de la Unión «acudirán a resistir a las de Su Majestad, con que se dificultará la … mucho».
 - El texto en claro de la misma carta habla del «nuevo exército de Su Magestad, que ha de sacar en campaña el señor marqués Spínola».
 
-*In English.* The ciphered foot of a letter of summer 1620 speaks of the army's entry and of troops that “will hasten to resist those
-of Bohemia”. The clear part of the same letter mentions Spínola's new army. This reading cannot be checked.
+*In English.* The Duke of Bavaria has made a peace with the heretics of Germany, the Union; freed from Bavaria's forces, the Union's
+troops “will hasten to resist those of His Majesty”, Spínola's new army. This reading cannot be checked.
 
 <!-- clave -->
 ## La clave y el sistema de cifrado
 
-**Origen.** La tabla es nuestra: la sacamos de los pares de cifra y glosa del propio tomo. No hemos encontrado una clave publicada
-de estas cartas.
+**Origen.** Es la *cifra general* de 1620, cuya clave ya estaba publicada: José Luis Rodríguez Gómez, «Criptoanálisis de una carta en cifra del conde de Oñate al archiduque Alberto y reconstrucción del nomenclátor», *Avisos. Noticias de la Real Biblioteca* 28, n.º 98 (2022), pp. 6-8. La reconstruyó a partir de una carta del conde de
+Oñate al archiduque Alberto (Viena, 28 de junio de 1620; Real Biblioteca, II/2209, doc. 69). Nosotros sacamos primero nuestra tabla, sin
+conocer el artículo, de los pares de cifra y glosa de este tomo. Comparada con la suya, coinciden 88 de 102 valores de letras y sílabas.
+Nuestros pares añaden algunos valores que su tabla no tiene (24 = o, 28 = u, 419 = Saboya, 23 subrayado = Francia), y su tabla da muchas
+palabras que la nuestra solo tenía a trozos. No reproducimos su tabla; la citamos. Detalle en [`informe_gondomar.md`](informe_gondomar.md).
 
 **El sistema** mezcla cuatro recursos:
 - **Sílabas cambiadas.** Se escribe una sílaba y se lee otra con la misma vocal, por marcos fijos:
@@ -156,6 +160,26 @@ La tabla completa, con las veces que sale cada grupo y cuánto se fía su valor,
 
 ## Cambios recientes y conclusiones
 
+### La clave ya estaba impresa; leída con ella, la carta del 5 de agosto sale al 81 % · 28 de diciembre de 2026
+
+![Encabezado «Copia de Carta del Marq. de Bedmar … a su Mag. a 5 de Ag.to 1620» y renglones de números y sílabas: «Señor 14 4t sen fin 83 v gen 24 13 54…»](docs/img/carta_177_cifra.jpg)
+
+*Principio de la copia cifrada de la carta de Bedmar al Rey de 5 de agosto de 1620. Foto: Biblioteca Nacional de España, MSS/18421,
+vista 177, CC BY 4.0; recortada.*
+
+Responde a cuatro preguntas de los responsables de Cyphersolver
+([issue 4580](https://github.com/dbourdeau/cyphersolver/issues/4580)).
+
+- **La clave estaba publicada.** José Luis Rodríguez Gómez, «Criptoanálisis de una carta en cifra del conde de Oñate al archiduque Alberto y reconstrucción del nomenclátor», *Avisos. Noticias de la Real Biblioteca* 28, n.º 98 (2022), pp. 6-8, reconstruyó el nomenclátor de esta *cifra general*. Es la misma cifra: coinciden con
+  nuestra tabla 88 de 102 valores de letras y sílabas. La clave es la suya, ampliada con los pares de este tomo.
+- **Leída con su clave donde da valor, y la nuestra donde no**, la carta del 5 de agosto recupera el 81,3 % de las letras de su
+  traducción de la época (nuestra tabla sola, 70,2 %; tablas barajadas, 25 %) y 213 de sus 342 palabras enteras. Ninguna de las dos
+  fuentes había visto esa carta.
+- **La vista 152 cambia de sentido.** Con la clave impresa, 401 es «Su Majestad», no «Bohemia»: las tropas de la Unión irán contra el
+  ejército de Spínola ([`lectura_152_v2.md`](lectura_152_v2.md)).
+- **Palabras enteras, antes de corregir:** el 53 % en las 20 vistas con glosa, del 24 % al 74 % (`resultados/palabras_enteras_v1.tsv`).
+- **Tabla v2**, con la carta del 5 de agosto: 113 grupos firmes en vez de 98 (`resultados/tabla_gondomar_v2.tsv`).
+
 ### La tabla lee una carta sin glosa, y su traducción de la época lo confirma · 28 de diciembre de 2026
 
 ![Siete renglones de números y sílabas al pie de una carta: «435.13.28.san.14…»](docs/img/carta_152_cifra.jpg)
@@ -179,6 +203,7 @@ España, MSS/18421, vista 152, CC BY 4.0; recortada.*
 | 1 | ¿Lee la tabla de las glosas cinco vistas apartadas? | Superada | 51 % de la glosa; barajadas p99 20 % | > p99 de las barajadas y ≥ 39 % |
 | 2 | ¿Lee mejor la tabla ampliada, sin nulos, otras cinco vistas apartadas? | Superada | 65 % frente a 48 % de la tabla de la prueba 1; barajadas p99 24 % | > p99 y al menos 5 puntos más |
 | — | Cotejo de la carta de 177-178 con su traducción, tabla sin la vista 171 (sin sellar) | Coincide | 70,2 % de la traducción; barajadas p99 18,7 % | — |
+| — | La misma carta con la clave impresa de Rodríguez Gómez (2022) donde da valor, la nuestra donde no (sin sellar) | Casa | 81,3 %; 213 de 342 palabras enteras; barajadas p99 25,3 % | — |
 
 Detalle, predicciones selladas y límites en [`informe_gondomar.md`](informe_gondomar.md). Huellas de las predicciones, en
 [`resultados/PREDICCIONES_SELLADAS.tsv`](resultados/PREDICCIONES_SELLADAS.tsv).
@@ -191,7 +216,7 @@ Detalle, predicciones selladas y límites en [`informe_gondomar.md`](informe_gon
 - **La lectura de la 152 es edición:** no tiene con qué cotejarse.
 - **La lectura comentada casa con la tabla.** De las letras que van sin corchetes, el 96 % (177-178) y el 99 % (152) están en la
   salida literal.
-- **Búsqueda de lecturas anteriores.** El tomo no está en el catálogo de Cyphersolver (comprobado el 27 de diciembre de 2026). No
+- **Búsqueda de lecturas anteriores.** La clave de esta *cifra general* la publicó Rodríguez Gómez (2022), a partir de una carta del conde de Oñate; nos la señalaron los responsables de Cyphersolver el 28 de diciembre de 2026. El tomo no está en el catálogo de Cyphersolver (comprobado el 27 de diciembre de 2026). No
   hemos encontrado ninguna lectura anterior.
 
 ## Cómo reproducirlo
@@ -207,11 +232,17 @@ python3 -I analisis/leer_sin_glosa.py . resultados/sin_glosa_v1.txt
 python3 -I analisis/cotejar_traduccion_sin171.py .
 python3 -I analisis/cotejo_lectura_gondomar.py . lectura_sin_glosa.md resultados/lectura_sin_glosa_v1.txt
 python3 -I analisis/tabla_gondomar.py .
+python3 -I analisis/tabla_gondomar_v2.py .
+python3 -I analisis/contar_palabras.py .
+# estos dos necesitan una copia local de la clave impresa (no está en este repositorio):
+python3 -I analisis/cotejar_rodriguez2022.py .
+python3 -I analisis/clave_combinada.py .
 ```
 
 ## Licencia y créditos
 
 - **Fotos:** Biblioteca Nacional de España, MSS/18421, CC BY 4.0.
+- **Clave impresa:** José Luis Rodríguez Gómez, *Avisos. Noticias de la Real Biblioteca* 28, n.º 98 (2022), pp. 6-8. Se cita; no se reproduce.
 - **Retratos:** Wikimedia Commons, cada uno con la licencia que se indica en [su apartado](#contexto-histórico-y-personajes).
 - **Este trabajo:** el código va con licencia MIT ([LICENSE](LICENSE)); textos, figuras y resultados, con CC BY 4.0
   ([LICENSE-CC-BY-4.0.md](LICENSE-CC-BY-4.0.md)).
