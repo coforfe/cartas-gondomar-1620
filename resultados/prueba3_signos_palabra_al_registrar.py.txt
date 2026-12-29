@@ -1,0 +1,601 @@
+# ===== prueba_signos_palabra.py =====
+"""Prueba 3: ¿lee mejor la clave del alineador v3 (signos-palabra con palabra entera y el artículo como guía) en vistas nuevas?
+
+Uso:  python3 -I analisis/prueba_signos_palabra.py . calibrar     (solo pares gastados; escribe la calibración)
+      python3 -I analisis/prueba_signos_palabra.py . registrar    (cierra las claves y escribe la predicción, antes de mirar nada)
+      python3 -I analisis/prueba_signos_palabra.py . comprobar    (con resultados/pares_v3_nuevos.txt, ya transcrito)
+
+Vistas apartadas: las once de reserva del sorteo de la prueba 2 (semilla 20310002) que nadie ha transcrito, en su orden. Se quita una
+vista solo si su glosa no se puede leer entera, y eso se decide por su aspecto, sin leer la cifra con ninguna clave.
+Claves, todas entrenadas con las 20 vistas gastadas y la carta del 5 de agosto:
+  sola       alinear_pares.py (tabla v2)        combinada  artículo donde da valor, tabla v2 donde no (clave_combinada.py)
+  v3         alinear_pares_v3.py
+Medidas: letras recuperadas y palabras enteras (como en la calibración), y aciertos de los signos-palabra: de los usos de un signo-
+palabra cuyo valor tiene 3 letras o más, cuántos tienen su palabra (o un derivado suyo) en la glosa de su tramo; control, 200 repartos
+al azar de los mismos valores entre los signos-palabra.
+Las claves llevan valores del artículo de Rodríguez Gómez: se guardan en datos/derivados/ (no va a git) y se sella su huella.
+"""
+import hashlib
+import json
+import random
+import sys
+from concurrent.futures import ProcessPoolExecutor
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import alinear_pares as ap
+import alinear_pares_v3 as v3
+import alinear_rapido
+import calibrar_signos_palabra as cal
+
+SEED = 20310003
+APARTADAS = [188, 83, 215, 132, 108, 225, 233, 241, 209, 230, 203]
+ROOT = Path(sys.argv[1])
+RES = ROOT / "resultados"
+CLAVES = ROOT / "datos/derivados/avisos98/claves_prueba3.json"
+
+
+def hacer_claves(d):
+    art = v3.guia(ROOT)
+    t1, _ = alinear_rapido.entrenar(ap, d, sorted(d))
+    t3, _ = v3.entrenar(d, sorted(d))
+    sola = {}
+    for g in sorted(t1):
+        nn = [s for s, _ in t1[g].most_common() if s]
+        sola[g] = nn[0].lstrip("#").replace(" ", "") if nn else ""
+    k3 = v3.valores(t3)
+    return {"sola": sola, "combinada": cal.combinada(t1, art), "v3": {g: k3[g][0] for g in k3},
+            "v3_origen": {g: k3[g][1] for g in k3}}
+
+
+def leer(G, k):
+    return "".join(k.get(g, "·") for g in G)
+
+
+def aciertos(items, k, valores=None):
+    a = u = 0
+    for G, P in items:
+        P = set(v3.glosa(P))
+        for g in G:
+            if v3.es_palabra(g) and g in k and len(k[g]) >= 3:
+                w = (valores or k)[g]
+                u += 1
+                a += w in P or any(v3.parecidas(x, w) for x in sorted(P))
+    return a, u
+
+
+def barajar(k, rnd):
+    gs = [g for g in sorted(k) if v3.es_palabra(g) and len(k[g]) >= 3]
+    vs = [k[g] for g in gs]
+    rnd.shuffle(vs)
+    return dict(zip(gs, vs))
+
+
+def informe(items, claves):
+    out = {}
+    for nom in ("sola", "combinada", "v3"):
+        k = claves[nom]
+        r, e, m = cal.medir(lambda G: leer(G, k), items)
+        a, u = aciertos(items, k)
+        rnd = random.Random(SEED)
+        b = sorted(x / max(1, y) for x, y in (aciertos(items, k, barajar(k, rnd)) for _ in range(200)))
+        out[nom] = dict(letras=round(r, 3), enteras=e, palabras=m, parte=round(e / m, 3), signos_palabra=u, aciertos=a,
+                        parte_aciertos=round(a / max(1, u), 3), azar_p99=round(b[198], 3))
+    return out
+
+
+def pliegue(a):
+    datos = cal.pares(ROOT)
+    d = {b + ":" + t: x for b in cal.ARCH if b != a for t, x in datos[b].items()}
+    d["agosto:177"] = cal.agosto(ROOT)
+    if a == "apartadas_v1.txt":
+        del d["agosto:177"]            # la vista 171 es otra copia de esa carta
+    return a, informe([datos[a][t] for t in sorted(datos[a])], hacer_claves(d))
+
+
+def escribir(nombre, lin):
+    (RES / nombre).write_text("\n".join(lin) + "\n", encoding="utf-8")
+    print("\n".join(lin))
+
+
+def filas(tit, r):
+    return [f"{tit}\t{n}\t{x['letras']:.3f}\t{x['enteras']}/{x['palabras']}\t{x['parte']:.3f}\t{x['aciertos']}/{x['signos_palabra']}"
+            f"\t{x['parte_aciertos']:.3f}\t{x['azar_p99']:.3f}" for n, x in r.items()]
+
+
+CAB = "documento\tclave\tletras\tpalabras enteras\tparte\tsignos-palabra acertados\tparte\tazar p99"
+
+if __name__ == "__main__":
+    fase = sys.argv[2]
+    if fase == "calibrar":
+        with ProcessPoolExecutor(4) as ex:
+            R = list(ex.map(pliegue, cal.ARCH))
+        lin = ["prueba 3 · calibración con pares gastados: cada archivo, con claves que no lo han visto", CAB]
+        for a, r in R:
+            lin += filas(a.replace(".txt", ""), r)
+        escribir("prueba3_signos_palabra_calibracion.txt", lin)
+    elif fase == "registrar":
+        datos = cal.pares(ROOT)
+        d = {b + ":" + t: x for b in cal.ARCH for t, x in datos[b].items()}
+        d["agosto:177"] = cal.agosto(ROOT)
+        CLAVES.write_text(json.dumps(hacer_claves(d), ensure_ascii=False, indent=0, sort_keys=True), encoding="utf-8")
+        pred = {
+            "prueba": 3, "semilla": SEED, "fecha": "2026-12-29", "apartadas": APARTADAS,
+            "claves_sha256": hashlib.sha256(CLAVES.read_bytes()).hexdigest(),
+            "P1": "palabras enteras: la clave v3 supera a la combinada en 5 puntos o más, en el conjunto de las vistas apartadas",
+            "P2": "letras recuperadas: la clave v3 supera a la combinada en 0,02 o más",
+            "P3": "signos-palabra de la clave v3: aciertan en la mitad de sus usos o más, y por encima del percentil 99 de 200 repartos al azar",
+            "refuta": "la clave v3 no saca más palabras enteras que la combinada",
+            "exclusion": "una vista se quita solo si su glosa no se puede leer entera, por su aspecto, y se dice cuál y por qué"}
+        (RES / "prueba3_signos_palabra_prediccion.json").write_text(json.dumps(pred, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        (RES / "prueba3_signos_palabra_al_registrar.py.txt").write_text(
+            "\n".join(f"# ===== {f} =====\n" + (ROOT / "analisis" / f).read_text(encoding="utf-8")
+                      for f in ("prueba_signos_palabra.py", "alinear_pares_v3.py", "alinear_rapido.py", "calibrar_signos_palabra.py")),
+            encoding="utf-8")
+        print(json.dumps(pred, ensure_ascii=False, indent=1))
+    elif fase == "comprobar":
+        pred = json.loads((RES / "prueba3_signos_palabra_prediccion.json").read_text(encoding="utf-8"))
+        assert hashlib.sha256(CLAVES.read_bytes()).hexdigest() == pred["claves_sha256"], "las claves no son las selladas"
+        v3.guia(ROOT)
+        cl = json.loads(CLAVES.read_text(encoding="utf-8"))
+        origen = cl.pop("v3_origen")
+        nue = ap.cargar(RES / "pares_v3_nuevos.txt")
+        lin = [f"prueba 3 · comprobar · {len(nue)} tramos, {sum(len(G) for G, _ in nue.values())} grupos", CAB]
+        vistas = sorted({int("".join(c for c in t if c.isdigit())) for t in nue})
+        for v in vistas:
+            lin += filas(f"vista {v}", informe([nue[t] for t in sorted(nue) if t.startswith(str(v)) and not t[len(str(v))].isdigit()], cl))
+        r = informe([nue[t] for t in sorted(nue)], cl)
+        lin += filas("todas", r)
+        a, c = r["v3"], r["combinada"]
+        lin += [f"P1 (palabras enteras, v3 - combinada = {100 * (a['parte'] - c['parte']):+.1f} puntos; hacían falta +5): "
+                + ("se cumple" if a["parte"] - c["parte"] >= 0.05 else "no se cumple"),
+                f"P2 (letras, v3 - combinada = {a['letras'] - c['letras']:+.3f}; hacía falta +0,02): "
+                + ("se cumple" if a["letras"] - c["letras"] >= 0.02 else "no se cumple"),
+                f"P3 (signos-palabra, {a['parte_aciertos']:.3f}; hacía falta 0,5 y más que {a['azar_p99']:.3f}): "
+                + ("se cumple" if a["parte_aciertos"] >= 0.5 and a["parte_aciertos"] > a["azar_p99"] else "no se cumple"),
+                "refuta (v3 no saca más palabras enteras que la combinada): " + ("sí" if a["parte"] <= c["parte"] else "no"),
+                "", "lecturas con la clave v3 (salida literal) y glosa:"]
+        for t in sorted(nue):
+            G, P = nue[t]
+            lin += [f"  {t}: {leer(G, cl['v3'])}", f"  {' ' * len(t)}  {''.join(v3.glosa(P))}"]
+        escribir("prueba3_signos_palabra_resultado.txt", lin)
+
+# ===== alinear_pares_v3.py =====
+"""Alineador v3 (2026-12-29): los signos-palabra pueden valer una palabra entera, con el nomenclátor impreso como guía.
+Petición de Cyphersolver (issue 4580, 2026-12-29): volver a alinear los signos que valen palabras con el artículo delante.
+
+Qué cambia respecto a alinear_pares.py (que no se toca; aquí se usa una copia suya con dos funciones cambiadas):
+1. Pueden valer una palabra entera, además de los números de tres cifras, los números subrayados (16_, 36_…) y los grupos de letras
+   que no son sílabas del artículo (mu, ti, gos…). Antes solo podían los de tres cifras, y a los demás se les daban trozos.
+2. Guía: si José Luis Rodríguez Gómez (Avisos. Noticias de la Real Biblioteca 28, n.º 98, 2022, pp. 6-8) da valor al signo, ese valor
+   empieza con ventaja (GUIA) y, en las palabras, algo menos sus derivados (mismo comienzo: socorro / socorre). Es una ventaja de
+   salida, no una obligación: si nuestros pares dicen otra cosa, ganan los pares.
+3. A y D, que en el artículo son la «h», empiezan valiendo nada (la h inicial se quita al normalizar las glosas).
+4. El signo «+» detrás de una palabra: derivado (casi siempre plural: otro / otras). Hereda la guía de su palabra.
+Lectura: el valor de un signo es el más votado en los pares; el del artículo cuenta como VOTO_ART votos. Un signo que no está en los
+pares se lee con el artículo; con «+», el valor del artículo en plural.
+
+La tabla del artículo es de su autor: se lee de datos/derivados/avisos98/ (no va a git) y no se publica.
+Uso como módulo: guia(), entrenar(), valores(), leer().
+"""
+import importlib.util
+import re
+import sys
+from collections import defaultdict
+from pathlib import Path
+
+AQUI = Path(__file__).resolve().parent
+sys.path.insert(0, str(AQUI))
+import alinear_rapido  # noqa: E402
+
+_s = importlib.util.spec_from_file_location("alinear_pares_copia_v3", AQUI / "alinear_pares.py")
+ap = importlib.util.module_from_spec(_s)
+_s.loader.exec_module(ap)
+
+GUIA = 0.6             # parte de la probabilidad inicial que se da al valor del artículo
+VOTO_ART = 1.5         # votos del artículo al leer
+_art = {}              # signo -> [valores del artículo, normalizados]; "" = h
+_silabas = set()       # signos de letras que el artículo da como letra o sílaba (bloques 1-3)
+
+
+def n(s):
+    if s == "Vuestra Señoría":
+        return "us"            # las glosas lo escriben «V.S.»
+    return "".join(ap.norm(s.replace("ç", "c")))
+
+
+def glosa(palabras):
+    """«V.S.» sale de ap.norm como dos palabras, «u» y «s»: aquí es una sola, «us» (435 = Vuestra Señoría)."""
+    out = []
+    for w in palabras:
+        if w == "s" and out and out[-1] == "u":
+            out[-1] = "us"
+        else:
+            out.append(w)
+    return out
+
+
+def guia(raiz):
+    """Lee el nomenclátor impreso (copia local). Devuelve {signo: [valores]}."""
+    _art.clear()
+    _silabas.clear()
+    for ln in (Path(raiz) / "datos/derivados/avisos98/nomenclator_rodriguez2022.tsv").read_text(encoding="utf-8").splitlines():
+        if not ln or ln.startswith(("#", "bloque")):
+            continue
+        b, _, sn, val, *nota = ln.split("\t")
+        if nota and "dudosa" in nota[0]:
+            continue
+        v = "" if val == "h" else n(val)
+        for g in ((sn, sn + "^") if b == "4" else (sn,)):
+            _art.setdefault(g, []).append(v)
+        if b in "123":
+            _silabas.add(sn)
+    return _art
+
+
+def es_palabra(g):
+    """¿Puede el signo valer una palabra entera?"""
+    if re.fullmatch(r"\d{3}\D*", g) or re.fullmatch(r"\d\d_\+?\^?", g):
+        return True
+    return bool(re.fullmatch(r"[a-z]{2,4}\+?", g)) and g.rstrip("+") not in _silabas
+
+
+def raiz_signo(g):
+    """103+^ -> 103^; mu+ -> mu."""
+    return g.replace("+", "")
+
+
+def parecidas(x, w):
+    """Derivado: mismo comienzo (5 letras, o la palabra corta entera si tiene 3 o 4)."""
+    k = min(5, len(w), len(x))
+    return k >= 3 and x[:k] == w[:k] and x != w
+
+
+def _base(g, s):
+    """Probabilidad inicial con guía."""
+    vs = _art.get(g)
+    derivado = False
+    if vs is None and "+" in g:
+        vs = _art.get(raiz_signo(g))
+        derivado = True
+    if s == "":
+        return 0.9 if vs and "" in vs else ap.P_NULO
+    pal = es_palabra(g)
+    if s.startswith("#"):
+        b = (0.6 if pal else 0.0) / 50
+    else:
+        b = (0.4 if pal else 1.0) * ap.forma(s) / 20
+    if not vs:
+        return b
+    x = s.lstrip("#")
+    if pal and not s.startswith("#"):
+        ig = 0.0
+    elif x in vs:
+        ig = 0.3 if derivado else 0.8
+    elif pal and any(parecidas(x, w) for w in vs):
+        ig = 0.7 if derivado else 0.2
+    else:
+        ig = 0.0
+    return (1 - GUIA) * b + GUIA * ig
+
+
+ap.clase = lambda g: "P" if es_palabra(g) else "S"
+ap.base = _base
+
+
+def _prob(cuentas):
+    """Como ap.prob, con el nulo inicial de cada signo (A y D = h)."""
+    tot = {g: sum(c.values()) for g, c in cuentas.items()}
+
+    def p(g, s):
+        b = _base(g, s)
+        k = tot.get(g, 0)
+        if not k:
+            return b
+        if b == 0:
+            return 0.0
+        if s == "":
+            m = 10 if b > 0.5 else 1
+            return (cuentas[g].get("", 0) + b * m) / (k + m)
+        return (cuentas[g].get(s, 0) + 10 * b) / (k + 10)
+    return p
+
+
+ap.prob = _prob
+
+
+def entrenar(datos, tramos):
+    return alinear_rapido.entrenar(ap, {t: (G, glosa(P)) for t, (G, P) in datos.items()}, tramos)
+
+
+def valores(tabla):
+    """{signo: (valor, procedencia, votos, usos)}; procedencia: P pares, A artículo, PA los dos."""
+    k = {}
+    for g in sorted(set(tabla) | set(_art)):
+        c = tabla.get(g, {})
+        usos = sum(c.values())
+        v = defaultdict(float)
+        for s, m in c.items():
+            if s:
+                v[s.lstrip("#").replace(" ", "")] += m
+        vs = _art.get(g)
+        if vs is None and "+" in g and raiz_signo(g) in _art and es_palabra(g):
+            w = _art[raiz_signo(g)][0]
+            vs = [w + ("s" if w[-1:] in "aeiou" else "es")] if w else None
+        if vs:
+            w = next((x for x in vs if x in v), vs[0])
+            if w == "":
+                k[g] = ("", "A", c.get("", 0), usos)
+                continue
+            v[w] += VOTO_ART
+        if not v:
+            k[g] = ("", "P", 0, usos)
+            continue
+        s = max(sorted(v), key=lambda x: v[x])
+        enp = any(x.lstrip("#").replace(" ", "") == s for x in c if x)
+        k[g] = (s, ("P" if enp else "") + ("A" if vs and s in vs else ""), v[s], usos)
+    return k
+
+
+def leer(grupos, k):
+    return "".join(k[g][0] if g in k else "·" for g in grupos)
+
+
+if __name__ == "__main__":
+    sys.exit("módulo: usar desde otro programa")
+
+# ===== alinear_rapido.py =====
+"""El mismo entrenamiento de alinear_pares.py (EM «blando» y mejor alineación), hecho con numpy: mismas cuentas, mucho más rápido.
+
+Uso como módulo:  entrenar(ap, datos, tramos, prob=None, vueltas=None) -> (tabla, alineación)
+`ap` es el módulo alinear_pares (o una copia con base/prob cambiados). Comprobación de que da lo mismo que el original:
+  python3 -I analisis/alinear_rapido.py .        (compara las dos tablas con pares_v1.txt)
+"""
+import math
+import sys
+from collections import Counter, defaultdict
+from pathlib import Path
+
+import numpy as np
+
+
+np.seterr(over="raise", invalid="raise", divide="raise")
+
+
+def entrenar(ap, datos, tramos, prob=None, vueltas=None):
+    prob = prob or ap.prob
+    vueltas = vueltas or ap.VUELTAS
+    ids, nombres = {}, []
+    RET = {}
+    for t in tramos:
+        E, m = ap.reticulo(*datos[t])
+        J, K, S = [], [], []
+        for j, e in enumerate(E):
+            for k, s in e:
+                if s not in ids:
+                    ids[s] = len(nombres)
+                    nombres.append(s)
+                J.append(j)
+                K.append(k)
+                S.append(ids[s])
+        RET[t] = (np.array(J), np.array(K), np.array(S), m)
+    signos = sorted({g for t in tramos for g in datos[t][0]})
+    usados = {t: np.unique(RET[t][2]) for t in tramos}
+
+    def tablas(p):
+        P = {}
+        donde = defaultdict(set)
+        for t in tramos:
+            for g in set(datos[t][0]):
+                donde[g].add(t)
+        for g in signos:
+            v = np.zeros(len(nombres))
+            for i in np.unique(np.concatenate([usados[t] for t in sorted(donde[g])])):
+                v[i] = max(p(g, nombres[i]), 0.0)
+            P[g] = v
+        return P
+
+    P = tablas(prob(defaultdict(Counter)))
+    prev = None
+    salto = ap.P_SALTO
+    for _ in range(vueltas):
+        ac = {g: np.zeros(len(nombres)) for g in signos}
+        total = 0.0
+        for t in tramos:
+            G = datos[t][0]
+            J, K, S, m = RET[t]
+            W = {g: P[g][S] for g in set(G)}
+            f = salto ** np.arange(m + 1)
+            lf = (m - np.arange(m + 1.0)) * math.log(salto)
+            F, lz = [f / f.sum()], math.log(f.sum())
+            for g in G:
+                x = np.bincount(K, F[-1][J] * W[g], minlength=m + 1)
+                c = x.sum()
+                F.append(x / c)
+                lz += math.log(c)
+            # el final, en logaritmos: en un tramo muy largo, salto ** m se iría a cero
+            with np.errstate(divide="ignore"):
+                lw = np.log(F[-1]) + lf
+            k0 = int(np.argmax(lw))
+            total += lz + lw[k0] + math.log(np.exp(lw - lw[k0]).sum())
+            b = np.where(F[-1] > 0, np.exp(np.minimum(lf - lf[k0] - math.log(F[-1][k0]), 600.0)), 0.0)
+            for i in range(len(G) - 1, -1, -1):
+                w = W[G[i]]
+                e = w * b[K]
+                post = F[i][J] * e
+                q = post.sum()
+                post = post / q
+                ac[G[i]] += np.bincount(S, np.where(post > 1e-4, post, 0.0), minlength=len(nombres))
+                b = np.bincount(J, e, minlength=m + 1) / q
+        nuevo = defaultdict(Counter)
+        for g in signos:
+            for i in np.nonzero(ac[g])[0]:
+                nuevo[g][nombres[i]] = float(ac[g][i])
+        P = tablas(prob(nuevo))
+        if prev is not None and abs(total - prev) < 0.05:
+            break
+        prev = total
+    al = {}
+    tabla = defaultdict(Counter)
+    for t in tramos:
+        G = datos[t][0]
+        J, K, S, m = RET[t]
+        ls = math.log(salto)
+        with np.errstate(divide="ignore"):
+            L = {g: np.log(P[g][S]) for g in set(G)}
+        v = np.arange(m + 1) * ls
+        atras = []
+        orden = np.arange(len(J))
+        for g in G:
+            x = v[J] + L[g]
+            o = np.lexsort((orden, -x, K))
+            kk = K[o]
+            pri = np.concatenate(([True], kk[1:] != kk[:-1]))
+            mejor = np.full(m + 1, -1)
+            mejor[kk[pri]] = o[pri]
+            nv = np.full(m + 1, -np.inf)
+            nv[kk[pri]] = x[o[pri]]
+            atras.append(mejor)
+            v = nv
+        k = int(np.argmax(v + (m - np.arange(m + 1)) * ls))
+        out = []
+        for mejor in reversed(atras):
+            e = mejor[k]
+            out.append(nombres[S[e]])
+            k = int(J[e])
+        al[t] = out[::-1]
+        for g, s in zip(G, al[t]):
+            tabla[g][s] += 1
+    return tabla, al
+
+
+if __name__ == "__main__":
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import time
+
+    import alinear_pares as ap0
+    d = ap0.cargar(Path(sys.argv[1]) / "resultados/pares_v1.txt")
+    tr = sorted(d)[-6:]
+    a = time.time()
+    t1, al1 = ap0.entrenar(d, tr, decir=lambda *x: None)
+    b = time.time()
+    t2, al2 = entrenar(ap0, d, tr)
+    c = time.time()
+    ig = sum(x == y for t in tr for x, y in zip(al1[t], al2[t]))
+    n = sum(len(al1[t]) for t in tr)
+    print(f"original {b - a:.1f} s; rápido {c - b:.1f} s; alineaciones iguales {ig} de {n}")
+
+# ===== calibrar_signos_palabra.py =====
+"""Calibración del alineador v3 con los pares ya gastados (vistas de las pruebas 1 y 2 y carta del 5 de agosto). No es prueba.
+
+Uso:  python3 -I analisis/calibrar_signos_palabra.py . [salida]
+Cada archivo de pares se lee con una tabla que no lo ha visto (como contar_palabras.py); la carta del 5 de agosto, con la de los
+cuatro archivos sin la vista 171. Tres claves:
+  sola       nuestra tabla con el alineador de siempre (alinear_pares.py), sin nulos
+  combinada  la de clave_combinada.py: artículo donde da valor, nuestra tabla donde no
+  v3         alinear_pares_v3.py
+Medidas: letras recuperadas (ap.comparar, ponderadas por letras) y palabras enteras (contar_palabras_lib).
+"""
+import sys
+from concurrent.futures import ProcessPoolExecutor
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import alinear_pares as ap
+import alinear_pares_v3 as v3
+import alinear_rapido
+import contar_palabras_lib as cp
+
+ARCH = ("pares_v1.txt", "apartadas_v1.txt", "pares_v2_nuevos.txt", "apartadas_v2.txt")
+
+
+def pares(raiz):
+    return {a: ap.cargar(Path(raiz) / "resultados" / a) for a in ARCH}
+
+
+def agosto(raiz):
+    R = Path(raiz) / "resultados"
+    G = [ap.grupo(x) for ln in (R / "sin_glosa_v2.txt").read_text(encoding="utf-8").splitlines()
+         if ln.startswith(("C 177a ", "C 178a ")) for x in ln.split()[2:]]
+    P = ap.norm(" ".join(ln.split(" ", 2)[2] for ln in (R / "traduccion_177_178.txt").read_text(encoding="utf-8").splitlines()
+                         if ln.startswith("G ")))
+    return G, P
+
+
+def combinada(tab, art):
+    k = {}
+    for g in sorted(set(tab) | set(art)):
+        t = None
+        if g in tab:
+            nn = [s for s, _ in tab[g].most_common() if s]
+            t = nn[0].lstrip("#").replace(" ", "") if nn else ""
+        if g in art:
+            k[g] = next((v for v in art[g] if t is not None and v == t), art[g][0])
+        else:
+            k[g] = t
+    return k
+
+
+def claves(d, art):
+    """Las tres claves de un conjunto de pares, como funciones grupos -> texto."""
+    t1, _ = alinear_rapido.entrenar(ap, d, sorted(d))
+    t3, _ = v3.entrenar(d, sorted(d))
+    kc = combinada(t1, art)
+    k3 = v3.valores(t3)
+    return {"sola": lambda G: ap.descifrar_sin_nulos(G, t1),
+            "combinada": lambda G: "".join(kc.get(g, "·") for g in G),
+            "v3": lambda G: v3.leer(G, k3)}, t3, k3
+
+
+def medir(lee, items):
+    """items: [(grupos, palabras)] -> letras recuperadas (0-1), palabras enteras, palabras."""
+    rec = tot = e = m = 0
+    for G, P in items:
+        P = v3.glosa(P)
+        L = sum(map(len, P))
+        tx = lee(G)
+        rec += ap.comparar(tx, P) * L
+        tot += L
+        a, b = cp.enteras(tx, P)
+        e, m = e + a, m + b
+    return rec / tot, e, m
+
+
+def caso(arg):
+    raiz, a, quita = arg
+    art = v3.guia(raiz)
+    datos = pares(raiz)
+    d = {}
+    for b in ARCH:
+        if b == a:
+            continue
+        for t, x in datos[b].items():
+            if not (quita and t.startswith(quita)):
+                d[b + ":" + t] = x
+    ks, _, _ = claves(d, art)
+    items = [agosto(raiz)] if a == "agosto" else [datos[a][t] for t in sorted(datos[a])]
+    return a, {nom: medir(lee, items) for nom, lee in ks.items()}, sum(len(w) for _, P in items for w in P)
+
+
+if __name__ == "__main__":
+    ROOT = sys.argv[1]
+    casos = [(ROOT, a, None) for a in ARCH] + [(ROOT, "agosto", "171")]
+    with ProcessPoolExecutor(5) as ex:
+        res = list(ex.map(caso, casos))
+    lin = ["calibración del alineador v3 con pares ya gastados · cada documento, con una tabla que no lo ha visto",
+           "archivo\tclave\tletras\tenteras\tpalabras\tporcentaje"]
+    suma = {}
+    for a, r, L in res:
+        for nom, (x, e, m) in r.items():
+            lin.append(f"{a.replace('.txt', '')}\t{nom}\t{x:.3f}\t{e}\t{m}\t{100 * e / m:.0f}")
+            if a != "agosto":
+                s = suma.setdefault(nom, [0, 0, 0, 0])
+                s[0] += x * L
+                s[1] += L
+                s[2] += e
+                s[3] += m
+    for nom, (x, L, e, m) in suma.items():
+        lin.append(f"las 20 vistas con glosa\t{nom}\t{x / L:.3f}\t{e}\t{m}\t{100 * e / m:.0f}")
+    print("\n".join(lin))
+    if len(sys.argv) > 2:
+        (Path(ROOT) / "resultados" / sys.argv[2]).write_text("\n".join(lin) + "\n", encoding="utf-8")

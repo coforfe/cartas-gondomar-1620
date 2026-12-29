@@ -1,0 +1,24 @@
+{
+ "prueba": 3,
+ "semilla": 20310003,
+ "fecha": "2026-12-29",
+ "apartadas": [
+  188,
+  83,
+  215,
+  132,
+  108,
+  225,
+  233,
+  241,
+  209,
+  230,
+  203
+ ],
+ "claves_sha256": "0d0a446efb9a211541a03a6564587d1e3ac4f178333087c31d48faabba8e4a96",
+ "P1": "palabras enteras: la clave v3 supera a la combinada en 5 puntos o más, en el conjunto de las vistas apartadas",
+ "P2": "letras recuperadas: la clave v3 supera a la combinada en 0,02 o más",
+ "P3": "signos-palabra de la clave v3: aciertan en la mitad de sus usos o más, y por encima del percentil 99 de 200 repartos al azar",
+ "refuta": "la clave v3 no saca más palabras enteras que la combinada",
+ "exclusion": "una vista se quita solo si su glosa no se puede leer entera, por su aspecto, y se dice cuál y por qué"
+}

@@ -1,0 +1,14 @@
+prueba 3 · calibración con pares gastados: cada archivo, con claves que no lo han visto
+documento	clave	letras	palabras enteras	parte	signos-palabra acertados	parte	azar p99
+pares_v1	sola	0.598	230/517	0.445	17/31	0.548	0.323
+pares_v1	combinada	0.720	291/517	0.563	35/55	0.636	0.218
+pares_v1	v3	0.766	346/517	0.669	38/54	0.704	0.259
+apartadas_v1	sola	0.702	241/400	0.603	25/36	0.694	0.333
+apartadas_v1	combinada	0.805	258/400	0.645	49/76	0.645	0.184
+apartadas_v1	v3	0.845	299/400	0.748	51/75	0.680	0.200
+pares_v2_nuevos	sola	0.747	306/486	0.630	26/41	0.634	0.415
+pares_v2_nuevos	combinada	0.832	331/486	0.681	51/64	0.797	0.281
+pares_v2_nuevos	v3	0.875	371/486	0.763	57/66	0.864	0.273
+apartadas_v2	sola	0.662	154/260	0.592	17/32	0.531	0.281
+apartadas_v2	combinada	0.757	172/260	0.662	31/44	0.705	0.205
+apartadas_v2	v3	0.818	197/260	0.758	38/47	0.809	0.255
