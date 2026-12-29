@@ -2,7 +2,7 @@
 
 **English** · [Español](README.es.md)
 
-**Part of the series [Letters in cipher, 1524-1687](https://github.com/coforfe/cartas-cifradas#carta-1620).**
+**Part of the series [Letters in cipher, 1524-1690](https://github.com/coforfe/cartas-cifradas#carta-1620).**
 
 > **Status:**
 > - **The key of the time has been rebuilt and passed two tests**, with the prediction sealed before looking.
