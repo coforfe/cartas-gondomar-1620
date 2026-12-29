@@ -1,0 +1,91 @@
+Prueba 4, calibración: qué pide la glosa en el sitio de cada «A» (diferencia > 0: pide «de»), sin mirar la forma del signo
+
+83: 238 sitios; > 0: 213 (89.5 %); reparto {-2: 4, -1: 9, 0: 12, 1: 12, 2: 201}
+azar: 576 sitios; > 0: 13 (2.3 %); reparto {-2: 468, -1: 56, 0: 39, 1: 13}
+A: 84 sitios; > 0: 3 (3.6 %); reparto {-2: 64, -1: 12, 0: 5, 1: 1, 2: 2}
+
+tramo	orden	diferencia	antes	después
+apartadas_v2.txt:142a	1	-2	13 TRIUP 24 91	71 3 ge EQ x
+pares_v1.txt:231a	1	-1	18 13 50 24	16 14 v gen t
+pares_v1.txt:231a	2	-1	fin 89 22 v	4t 96 v ser q
+pares_v1.txt:231b	1	0	14 24 zin fen	13 ti+ 70 13 85
+pares_v2_nuevos.txt:216a	1	-1	de 20+	12 77 K fen 83
+pares_v2_nuevos.txt:216a	2	0	zan 72 fen 68_	10 lan 83 v 89
+pares_v2_nuevos.txt:216a	3	-2	zan H sen 22	10 m san 435 fur
+pares_v2_nuevos.txt:216a	4	-2	t 93 y 12	12 co+ 85 zan 72
+pares_v2_nuevos.txt:216b	1	-1	gen y 12 83	y 12 san 89 22
+pares_v2_nuevos.txt:216b	2	-2	fen 177^ zan 427	12 sar y gan 85
+pares_v2_nuevos.txt:216b	3	-2	94 fan v zan	10 82 85 10 435
+pares_v2_nuevos.txt:216b	4	-2	os fur 17 83	12 88 q 91 fan
+pares_v3_nuevos.txt:108a	1	-2	14 123^ y 24	13 70 14 v 446
+pares_v3_nuevos.txt:108a	2	-2	72 ti y 24	13 v 67_ 13 ·A
+pares_v3_nuevos.txt:108a	3	-1	13 v 67_ 13	24 san 50 14 v
+pares_v3_nuevos.txt:108a	4	0	60 san v 12	13 80 14 q os
+pares_v3_nuevos.txt:188a	1	-2	xer sin 13 zin	13 gen is 85 13
+pares_v3_nuevos.txt:188a	2	-1	gen is 85 13	24 san 83 72 fen
+pares_v1.txt:219a	1	-2	zen fun 14 as	71 gan 13 D 24
+pares_v1.txt:219a	2	-2	y sil cor zin	71 gan 13 12 zin=
+pares_v1.txt:219a	3	-2	gan 13 12 zin=	13 67_ y 24 161^
+pares_v1.txt:73a	1	-2	q 82 28 as	24 san 83 426 fen
+pares_v1.txt:73a	2	1	ru 13 4t 123^	71 gan zin 28 16
+pares_v1.txt:73a	3	-2	gin 28 24 zin	13 12 18 19 85
+pares_v1.txt:73a	4	-2	K zin car 12	13 70 14 q y
+pares_v3_nuevos.txt:203a	1	-2	ton 94 4t 12	13 14 4_ 78 13
+pares_v3_nuevos.txt:203b	1	-2	94	13 car 14 89 85
+pares_v3_nuevos.txt:203b	2	-2	91 es 4t ri	71 gan 95 81 14
+pares_v3_nuevos.txt:233a	1	-2	20+ 83 y 10	10 lan ·A 12 t
+pares_v3_nuevos.txt:233a	2	-2	10 ·A 10 lan	12 t 4t_ 17 xar
+pares_v3_nuevos.txt:233a	3	0	85 zan os fen	ge 125^ fon m san
+apartadas_v2.txt:126a	1	-2	12 95 fen 94	12 88 77 sin fin
+apartadas_v2.txt:126a	2	-1	13 14 t 79	14 95 12
+apartadas_v2.txt:126c	1	0	y 12 408 zen	14_ gen is 85 v+
+apartadas_v2.txt:126c	2	-2	as v+ 23_ os	24 y xar san v+
+apartadas_v2.txt:126c	3	-1	1 17 zen fen	26 78 14 sen v+
+apartadas_v2.txt:126c	4	-2	78 14 sen v+	12 88 q 91 t
+pares_v2_nuevos.txt:169a	1	-2	4t 74 50 lon	24 4t x 13 sin
+pares_v2_nuevos.txt:169a	2	-2	x 13 sin 12	13 q gon zin 28
+pares_v2_nuevos.txt:169a	3	2	v 83 ze q_	y ri far 4t 11
+pares_v2_nuevos.txt:169a	4	2	12 gin os 24	11 y xur v 95
+pares_v2_nuevos.txt:169a	5	-2	EQ zin 72 135^	13 70 14 q 4t
+pares_v2_nuevos.txt:169a	6	-2	83 4t 24 zin	ge R 16 ·A 14
+pares_v2_nuevos.txt:169a	7	-2	·A ge R 16	14 D 24 4t x
+pares_v2_nuevos.txt:169a	8	-2	fen 177^ 4t 14	13 143^ 12 85 zin
+pares_v2_nuevos.txt:169a	9	-1	13 80 83 79	14 95 13 lon z
+pares_v2_nuevos.txt:228a	1	-2	85 ge 60 os	12 car 17 89 85
+pares_v2_nuevos.txt:228a	2	-2	v+ 419 zan ce	10 lan car 10 85
+pares_v2_nuevos.txt:228b	1	-2	v 71 83 fun	18 17 q os 91
+pares_v3_nuevos.txt:83a	1	-2	y 24 zin pu	13 70 16 q_ car
+pares_v3_nuevos.txt:83a	2	-2	83 q_ 72 os	13 70 16 v 4_
+apartadas_v1.txt:213b	1	-2	14 4t tis zin	13 70 14 435 83
+apartadas_v1.txt:213b	2	-2	28 14 16 13	24 R 12 124^ 18
+apartadas_v1.txt:240a	1	-1	R y 24 13	24 R 13 os ca
+pares_v2_nuevos.txt:229a	1	-2	158^ 10 4t 22	12 xar t da fun
+pares_v2_nuevos.txt:229a	2	-2	174^ 93 es san	10 da 85 12 88
+agosto:177	1	-2	gan 91 q gen	13 m 4t 24 13
+agosto:177	2	-2	sen 13 zin fen	18 70 19 72 fen
+agosto:177	3	-2	fen cor fen q	14 sen 828 p_ 83
+agosto:177	4	-2	89 13 50 13	24 san ·A 13 v
+agosto:177	5	-2	13 ·A 24 san	13 v 28 14 15
+agosto:177	6	-2	85 4t 72 zin	71 gan 14 v gon
+agosto:177	7	-2	28 sin 13 83	13 70 14 q 91
+agosto:177	8	-2	EQ 18 zin fen	13 90 28 v gan
+agosto:177	9	-1	v gan 85 13	24 san 90 zin fur
+agosto:177	10	-2	v 72 gon fen	13 v p_ 72 fer
+agosto:177	11	-2	18 gan 85 94	13 m 4t 12 son
+agosto:177	12	-2	87 q_ zin 94	18 70 19 14 son
+apartadas_v1.txt:171a	1	-2	85 4t 72 zin	71 gan 14 v gon
+apartadas_v1.txt:171a	2	-2	28 sin 13 83	13 70 14 q 91
+apartadas_v1.txt:171a	3	-2	18_ zin fen 13	90 28 v gan 85
+apartadas_v1.txt:171a	4	-1	v gan 85 13	24 san 50 zin fur
+apartadas_v1.txt:171a	5	-2	v 72 gon fen	13 v p_ 72 fer
+apartadas_v1.txt:171a	6	-2	18 gan 85 94	13 m 4t 12 son
+apartadas_v1.txt:171a	7	-2	87 q_ zin 94	18 70 19 14 son
+pares_v3_nuevos.txt:132a	1	-2	72 gan 13 zin=	13 m 4t 24 13
+pares_v3_nuevos.txt:132a	2	-2	sin 13 zin fen	18 70 19 72 fen
+pares_v3_nuevos.txt:132a	3	-2	fen cor fen q	14 sen 82 p_ 83
+pares_v3_nuevos.txt:215a	1	-2	y 12 189^ zan	12 gon 93 85 for
+pares_v3_nuevos.txt:215a	2	-2	12 y 22 zan	12 TRIUP son 94 gin
+pares_v3_nuevos.txt:215a	3	-2	12 san 123^ zan	12 gen is 85 car
+pares_v3_nuevos.txt:230b	1	-2	3 sen 93 82	73 gon sir 13 sur
+pares_v3_nuevos.txt:230b	2	-2	4t 12 175^ os	13 70 14 12 4t
+pares_v3_nuevos.txt:241a	1	-2	14 40 74 83	13 70 14 R 4t

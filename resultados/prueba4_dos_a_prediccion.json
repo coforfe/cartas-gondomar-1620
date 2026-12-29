@@ -1,0 +1,30 @@
+{
+ "prueba": 4,
+ "fecha": "2026-12-29",
+ "semilla": 20280004,
+ "pregunta": "¿Son dos los signos «A» en todo el tomo: un travesaño = h, dos travesaños = de?",
+ "antes_de_mirar": "Las formas se han visto solo en las cartas de Spínola (10) y de Bucquoy (6). De las 84 «A» de los trozos con glosa no se ha mirado ninguna con esta pregunta; se copiaron todas como «A».",
+ "veredicto_de_la_glosa": "diferencia = coste con nada menos coste con «de» (prueba4_dos_a_calibracion.txt). Diferencia 2 = la glosa pide «de».",
+ "controles_del_veredicto": "83 (= de) reconocido en 213 de 238 sitios; signo inventado al azar, 13 falsos de 576, ninguno con diferencia 2.",
+ "sitios_de": [
+  [
+   "pares_v2_nuevos.txt:169a",
+   3
+  ],
+  [
+   "pares_v2_nuevos.txt:169a",
+   4
+  ]
+ ],
+ "prediccion": [
+  "Las «A» de los dos sitios donde la glosa pide «de» (169a, tercera y cuarta) tienen dos travesaños.",
+  "Casi todas las demás tienen uno. La de 73a, segunda (diferencia 1) va delante de «71 gan», como en «hasta»: se espera un travesaño."
+ ],
+ "lectura_de_formas": "Recortes pequeños de cada «A», barajados y sin contexto, con las 16 de Spínola y Bucquoy mezcladas como control. Dos lectores (modelos de Claude) que no conocen la clave, la glosa ni la pregunta. Responden 1, 2 o ?. Vale la forma en que coinciden.",
+ "se_supera_si": "los dos sitios tienen dos travesaños para los dos lectores y, fuera de ellos, hay como mucho 4 «A» con dos",
+ "la_refutaria": "que alguno de los dos sitios tenga un travesaño, o que más de 4 de las otras 82 tengan dos",
+ "no_evaluable_si": "los lectores aciertan menos de 14 de los 16 controles, o quedan dudosas más de 12 de las 84",
+ "controles_minimo": 14,
+ "dudosas_maximo": 12,
+ "dos_fuera_maximo": 4
+}

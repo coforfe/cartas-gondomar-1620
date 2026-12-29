@@ -8,3 +8,6 @@ prueba	archivo	sha256	fecha	sellado
 3	resultados/prueba3_signos_palabra_prediccion.json	d2844e7a8340d1ac931cdb63c3d5e4c24410dd96487025fd8ddc05ca12af795b	2026-12-29T13:44:29+01:00	commit local propio, antes de comprobar
 3	resultados/prueba3_signos_palabra_al_registrar.py.txt	538b8378a1d96c944a209a4c26c82911fb6b57fc48c6042ad0ac7767f738c43b	2026-12-29T13:44:29+01:00	commit local propio, antes de comprobar
 3	resultados/prueba3_signos_palabra_calibracion.txt	5607f1a698abf8112a6ee285e483989820b2dda26e22d20ffbc03d02ea534e3c	2026-12-29T13:44:29+01:00	commit local propio, antes de comprobar
+4	resultados/prueba4_dos_a_prediccion.json	37bd9775b7b937affaf0b0e3affa51a51a180042e22635ebedf261a8ff387270	2026-12-29T19:29:44+01:00	commit local propio, antes de comprobar
+4	resultados/prueba4_dos_a_al_registrar.py.txt	119aeb9ee1f0a602b0590862100da647b7b49f52a232f5578df10c268e8af080	2026-12-29T19:29:44+01:00	commit local propio, antes de comprobar
+4	resultados/prueba4_dos_a_calibracion.txt	ebc71be0f6e664571adff87168039e23c1901c05b11c07fbee0511e50b75dcf9	2026-12-29T19:29:44+01:00	commit local propio, antes de comprobar
