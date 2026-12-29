@@ -344,3 +344,4 @@ de la vista 152.
 - **Rectificación del inventario.** Las vistas 159 a 161 tienen cuatro trozos sin glosa (carta de Bucquoy), sin leer.
 - **Edición anterior.** Ninguna encontrada en una búsqueda en internet. NO VERIFICADO: A. Retortillo Atienza, «El ejército de Ambrosio Spínola en el Palatinado,
   1620» (la página que lo sirve bloquea el acceso automático). NO VERIFICADO que el ejército llegara a Coblenza el 18 de agosto.
+- **Enviado a Cyphersolver** con permiso: https://github.com/dbourdeau/cyphersolver/issues/4580#issuecomment-8195063082.
