@@ -1,0 +1,26 @@
+# Vista 155 (BNE, MSS/18421), cifra sin glosa. Primera copia (lector 1, Claude), 2026-12-29, hecha antes de probar ninguna clave.
+# Notación: la de las otras copias. TRI = triángulo con la punta abajo (▽). y_ = «y» con un 7 debajo de la cola. ^r, ^s, ^x, ^++ = lo que
+# va escrito encima del número. (…) paréntesis y comas, como en la hoja. <…> = el signo se corta en el margen interior de la foto.
+# 155a: página izquierda, primer bloque (sigue a la vista 154, en claro). 155b: segundo bloque, tras «Dexo considerar a V.S.I.».
+# 155c: página derecha, dentro de una carta en italiano.
+C 155a 79^x 91 t z y 29 16 t 89 12 , ( far 73
+C 155a A 4 sen 29 sen q_ ) 12 y 74 18^s A 13 xo<>
+C 155a q_ gon zen 16 TRI 15 y 426 15 t zen A 1<>
+C 155a 88 96 q_ 92 14 t gan for v+ sin 12 y_ 16
+C 155a xar K 12 y_+ 18 4t 12 54_ 83 75_ , 60 172^r os q_
+C 155a A 12 y_ 10 96 TRI 15 t 72 gon TRI gen K 95
+C 155a os q_ 60 A 91 v+ 89 15 q gon 91 v+ 15 <y>
+C 155a tra 83 76 78 16 san zan 10 y 12 127^r+
+C 155a fan 80 24 t zin cor 12 87 fen A 18 89
+C 155a 15 fen y 12 16 t 4 san 82 15 t 16 y
+C 155a z 12 4t 12 gin as gon D 28_ 18 16 fen
+C 155a 16 y 83 sen V fer K+ 91 t y 74 z so<>
+C 155a gen q_ gan t gen q_ cor A 12 y_ 13
+C 155a 91 t 16 y 18_ zen gin 16 es , 79^x &
+C 155b 26^++ 16 y
+C 155b que 16 t zen os q_ A 12 fur 72 gon 72 ga<>
+C 155b os 29 15 82 v+ 15 t 146^r fen 94 99 12 1<>
+C 155b gen f+ 15 y tra 83 76 78 16 san
+C 155b 87 88 zen da q_ gin san 12 y gos
+C 155c 96^x os t fen 70 12 95 24 x san v+
+C 155c 84 q_ fir 12 88 sen ,

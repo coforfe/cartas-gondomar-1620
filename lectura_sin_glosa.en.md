@@ -13,8 +13,9 @@ Gondomar's secretariat; what is new in 177-178 is mostly the beginning.
   corrected by hand; [·] is a group that has not been read.
 
 **Correction to the inventory.** The inventory marked views 74, 88, 121 and 232 as unglossed, but they do have a marginal gloss. On 28
-December we said that blocks without a gloss were found only on 152 and 177-178. That is not so: view 155 has two more, still unread (seen in
-the photo on 29 December), and there may be others.
+December we said that blocks without a gloss were found only on 152 and 177-178. That is not so (seen in the photos on 29 December). Those on views 155
+and 163 belong to a letter from Spínola, now read: [`lectura_spinola_1620.md`](lectura_spinola_1620.md#in-english). On views 159 to 161 there are four
+more, in the copy of a letter from the Count of Bucquoy, still unread. There may be others.
 
 ## Bedmar's letter to the King, 5 August 1620 (views 177 and 178)
 
@@ -105,7 +106,8 @@ fitting.”
 
 **What it is about.** The Duke of Bavaria has come to terms with the Protestants of Germany, the Union. Rid of Bavaria's forces, which are
 those of the Catholic League, they will be free to go against the King's new army, the one Spínola is to take into the Palatinate. It is the
-Treaty of Ulm, of 3 July 1620. Two other letters in the volume tell the same in clear (view 155, checked in the photo).
+Treaty of Ulm, of 3 July 1620. Two other letters in the volume tell the same in clear (view 155, checked in the photo); one is
+[Spínola's of 22 July](lectura_spinola_1620.md#in-english).
 
 **What changes from the reading of 28 December.**
 - The cipher was not complete: the three lines of view 153, the date and the signature were missing. We had said the writer was unknown.

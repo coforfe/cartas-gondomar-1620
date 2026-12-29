@@ -7,8 +7,9 @@
 > **Estado:**
 > - **La tabla de la época está reconstruida y probada tres veces**, con la predicción sellada antes de mirar.
 > - **La mayoría de las cifras del tomo ya las leyó la secretaría de Gondomar**: su descifrado va escrito al margen.
-> - **Hemos leído dos cartas de Bedmar que no tienen glosa.** De la del 5 de agosto, al Rey, está en el tomo la traducción de la época,
->   que confirma la lectura. De la del 21 de julio, a Gondomar, leemos 98 de sus 100 palabras cifradas; no tiene traducción.
+> - **Hemos leído tres cartas que no tienen glosa.** De la de Bedmar al Rey, del 5 de agosto, está en el tomo la traducción de la época, que
+>   confirma la lectura. De la de Bedmar a Gondomar, del 21 de julio, leemos 98 de sus 100 palabras cifradas. La de Ambrosio Spínola a
+>   Gondomar, del 22 de julio, se lee entera. Estas dos no tienen traducción.
 > - **La clave ya estaba impresa** (Rodríguez Gómez, *Avisos* 98, 2022), sacada de otra carta; la conocimos después de sacar la nuestra. No hemos encontrado ninguna lectura anterior de estas cartas. Avisado en Cyphersolver: [aviso 4580](https://github.com/dbourdeau/cyphersolver/issues/4580); allí tiene ficha, [`bedmar1620`](https://github.com/dbourdeau/cyphersolver/tree/main/targets/bedmar1620).
 >   **Falta** que lo revise una persona experta.
 
@@ -52,9 +53,10 @@ la misma carta en claro. Foto: Biblioteca Nacional de España, MSS/18421, vista 
 - **Los valores de los grupos raros.** De los 378 signos distintos de la tabla v3, 172 son firmes: vistos tres veces o más y con el mismo
   valor en la mitad de los casos al menos.
 - **Dos signos de la carta del 21 de julio:** el 22 subrayado y *sel*. Tenemos una conjetura para cada uno, no una lectura.
-- **Qué dice la cifra sin glosa de la vista 155.** Está sin leer, y puede haber más.
+- **Qué dice la cifra sin glosa de las vistas 159 a 161.** Es la copia de una carta del conde de Bucquoy a Spínola, con cuatro trozos sin leer. Puede
+  haber más cifra sin glosa en el tomo.
 - **Cuánto falla la transcripción.** Casi toda la hizo un solo lector, un modelo de Claude. La carta del 21 de julio tiene dos lectores, los
-  dos modelos de Claude: coinciden en 205 de 207 signos.
+  dos modelos de Claude: coinciden en 205 de 207 signos. La del 22 de julio, también: 330 de 339.
 
 <!-- contexto -->
 ## Contexto histórico y personajes
@@ -72,9 +74,9 @@ la misma carta en claro. Foto: Biblioteca Nacional de España, MSS/18421, vista 
 </tr>
 </table>
 
-- *Escribe:* el **[marqués de Bedmar](https://es.wikipedia.org/wiki/Alonso_II_de_la_Cueva_y_Benavides)**, Alonso de la Cueva, embajador de Felipe III ante los archiduques en Bruselas, y otros corresponsales.
+- *Escribe:* el **[marqués de Bedmar](https://es.wikipedia.org/wiki/Alonso_II_de_la_Cueva_y_Benavides)**, Alonso de la Cueva, embajador de Felipe III ante los archiduques en Bruselas; **[Ambrosio Spínola](https://es.wikipedia.org/wiki/Ambrosio_Sp%C3%ADnola)**, que manda el ejército (la carta del 22 de julio), y otros corresponsales.
 - *Recibe:* el **[conde de Gondomar](https://es.wikipedia.org/wiki/Diego_Sarmiento_de_Acu%C3%B1a)**, Diego Sarmiento de Acuña, embajador en Londres; la copia de la carta del 5 de agosto va dirigida a **[Felipe III](https://es.wikipedia.org/wiki/Felipe_III_de_Espa%C3%B1a)**.
-- *Se menciona a:* **[Jacobo I](https://es.wikipedia.org/wiki/Jacobo_I_de_Inglaterra_y_VI_de_Escocia)** de Inglaterra; su yerno **[Federico V](https://es.wikipedia.org/wiki/Federico_V_del_Palatinado)**, el elector palatino; «Sus Altezas», el **[archiduque Alberto](https://es.wikipedia.org/wiki/Alberto_de_Austria)** e **[Isabel Clara Eugenia](https://es.wikipedia.org/wiki/Isabel_Clara_Eugenia_de_Austria)**; y el marqués **[Ambrosio Spínola](https://es.wikipedia.org/wiki/Ambrosio_Sp%C3%ADnola)**, que manda el ejército.
+- *Se menciona a:* **[Jacobo I](https://es.wikipedia.org/wiki/Jacobo_I_de_Inglaterra_y_VI_de_Escocia)** de Inglaterra; su yerno **[Federico V](https://es.wikipedia.org/wiki/Federico_V_del_Palatinado)**, el elector palatino; «Sus Altezas», el **[archiduque Alberto](https://es.wikipedia.org/wiki/Alberto_de_Austria)** e **[Isabel Clara Eugenia](https://es.wikipedia.org/wiki/Isabel_Clara_Eugenia_de_Austria)**; y el **[duque Maximiliano de Baviera](https://es.wikipedia.org/wiki/Maximiliano_I_de_Baviera)**, jefe de la Liga Católica.
 
 *Cada nombre lleva a su biografía, casi siempre en Wikipedia, y cada retrato, a su original. Los nombres sin enlace son de personas de las que no hemos encontrado una biografía segura.*
 
@@ -121,10 +123,29 @@ Lo cifrado, entero (inferido; entre corchetes, conjeturas; los motivos, en [`lec
 
 - Es la noticia del tratado de Ulm, del 3 de julio de 1620. Sin la amenaza de Baviera, los protestantes alemanes podrán ir contra el
   ejército que Spínola va a llevar al Palatinado.
-- Otras dos cartas del mismo tomo cuentan el acuerdo en claro (vista 155, comprobado en la foto).
+- Otras dos cartas del mismo tomo cuentan el acuerdo en claro (vista 155, comprobado en la foto); una es la de Spínola, aquí debajo.
 
 *In English.* The Duke of Bavaria has made a kind of truce or peace with the German Protestants of the Union (the Treaty of Ulm). Rid of the
 forces of the Catholic League, they will turn against His Majesty's new army, and Spínola's campaign will be much harder than was thought.
+
+### Spínola a Gondomar, Bruselas, 22 de julio de 1620 (vistas 154, 155 y 163)
+
+La carta entera, con lo claro y lo cifrado, está en [`lectura_spinola_1620.md`](lectura_spinola_1620.md). Lo cifrado (inferido; entre corchetes, lo
+corregido):
+
+> [que la gente se halle en] Confluencia (país de Treueres) a los 18 de agosto, que es el tiempo en que hacemos cuenta podría llegar allí la gente
+> de Italia. Y quando nos hallamos en estos términos, y de concierto con el Duque de Babiera que a la misma saçón que por acá se hiciese la entrada
+> en el [P]alatinato, huuiese él de romper con los [p]rotestantes por hallá con el exército que tiene […]
+>
+> [Dexo considerar a V.S.I.] el cuidado en que nos ha puesto esta nouedad en ocasión semeiante. El Duque de Babiera [di]ce que asistirá al Emperador
+> en lo de Bohemia. Veremos lo que será. Y entretanto es cierto que el exército de los protestantes, que tenían contra el Duque de Babiera, se
+> iuntará todo ahora al Palatinato.
+
+- **El plan era atacar a la vez:** Spínola por el Palatinado y Baviera por su lado. El tratado de Ulm lo deshizo.
+- **El punto de reunión era Coblenza,** el 18 de agosto, con la gente que venía de Italia.
+
+*In English.* Spínola tells Gondomar that his men were to gather at Koblenz by 18 August, and that the Duke of Bavaria had agreed to attack the
+Protestants at the same time. Bavaria has now made peace with them, so their whole army will gather in the Palatinate, against him.
 
 <!-- clave -->
 ## La clave y el sistema de cifrado
@@ -157,7 +178,8 @@ palabras que la nuestra solo tenía a trozos. No reproducimos su tabla; la citam
 - **Números subrayados**, también para palabras: 13 = España, 16 = estado, 17 = execución, 18 = exército, 23 = Francia, 36 = forma,
   71 = hereges.
 - **Grupos de letras que valen una palabra:** tra = duque, mu = Baviera, sul = embaxador, sil = effecto, sal = enemigos, zu = católico.
-- **Una raya o cruz** cambia a veces el valor: 4 con raya = l; q con raya debajo = s.
+- **Una raya o cruz** cambia a veces el valor: 4 con raya = l; q con raya debajo = s; «A» con un travesaño = h, con dos = de; y con un 7 debajo = ll.
+- **Números con una «x» o varias cruces encima** (76, 79, 96): no valen nada; marcan el principio o el fin de un trozo en cifra.
 
 **Los grupos más frecuentes**:
 
@@ -174,6 +196,25 @@ se copia. Las versiones anteriores ([v1](resultados/tabla_gondomar_v1.tsv), [v2]
 <!-- /clave -->
 
 ## Cambios recientes y conclusiones
+
+### Una carta de Spínola, entera, y partida en dos en el tomo · 29 de diciembre de 2026, noche
+
+![Arriba, el último renglón de una hoja y los primeros de otra, con su lectura en rojo; en medio, dos renglones cifrados dentro de una carta en italiano; abajo, cinco signos «A» ampliados](docs/img/carta_spinola_1620.jpg)
+
+*La frase que pasa de una hoja a la otra, los dos renglones en italiano y los dos signos «A». Foto: Biblioteca Nacional de España, MSS/18421,
+vistas 155 y 163, CC BY 4.0; recortada y anotada.*
+
+- **Los dos bloques de la vista 155 son de una carta de Ambrosio Spínola,** del 22 de julio de 1620. Su segunda hoja está en la vista 163, con ocho
+  hojas en medio. La frase cortada sigue allí.
+- **Se lee entera** ([`lectura_spinola_1620.md`](lectura_spinola_1620.md)). De sus 127 palabras cifradas, 124 salen letra por letra; con 1000 claves
+  barajadas, 53 como mucho. En las otras tres hemos corregido un signo.
+- **Qué cuenta.** Spínola y el duque de Baviera iban a atacar a la vez. Baviera ha hecho las paces con los protestantes, y Spínola teme que todas sus
+  tropas se junten en el Palatinado.
+- **La misma clave da italiano.** En la copia de una carta del archiduque Leopoldo, dos renglones dicen «non se[n]za mio gran dispiacere».
+- **Un error nuestro.** La «A» son dos signos: con un travesaño vale *h*; con dos, *de*. Los copiábamos igual en todo el tomo. Falta repasar las demás
+  cartas.
+- **Sin leer:** cuatro trozos de la copia de una carta del conde de Bucquoy (vistas 159 a 161).
+- **No hemos encontrado ninguna edición ni lectura anterior** ([límites](lectura_spinola_1620.md#límites)).
 
 ### La carta del 21 de julio, casi entera: 98 de 100 palabras · 29 de diciembre de 2026
 
@@ -266,7 +307,7 @@ Detalle, predicciones selladas y límites en [`informe_gondomar.md`](informe_gon
   no conocían la clave ni la predicción. Pueden compartir errores. En dos vistas se vieron de refilón palabras sueltas de la
   glosa antes de acabar de copiar la cifra; está anotado.
 - **La medida es parcial.** Cuenta las letras de la glosa que salen en orden en la lectura; no dice que la lectura sea limpia.
-- **La lectura de la carta del 21 de julio es edición:** no tiene glosa ni traducción con que cotejarse.
+- **Las lecturas de las cartas del 21 y del 22 de julio son edición:** no tienen glosa ni traducción con que cotejarse.
 - **La lectura comentada casa con la clave.** De las letras que van sin corchetes, el 96 % (177-178) y el 100 % (152-153) están en la
   salida literal con que se leyó cada bloque.
 - **Búsqueda de lecturas anteriores.** La clave de esta *cifra general* la publicó Rodríguez Gómez (2022), a partir de una carta del conde de Oñate; nos la señalaron los responsables de Cyphersolver el 28 de diciembre de 2026. El tomo no está en el catálogo de Cyphersolver (comprobado el 27 de diciembre de 2026). No
@@ -293,6 +334,7 @@ python3 -I analisis/cotejar_rodriguez2022.py .
 python3 -I analisis/clave_combinada.py . v2
 python3 -I analisis/prueba_signos_palabra.py . comprobar
 python3 -I analisis/tabla_gondomar_v3.py .
+python3 -I analisis/leer_carta_spinola_1620.py .
 ```
 
 ## Licencia y créditos

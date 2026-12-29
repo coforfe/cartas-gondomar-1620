@@ -1,0 +1,46 @@
+carta de Spínola a Gondomar, Bruselas, 22 de julio de 1620 (vistas 154-155 y 163), y dos renglones de la copia de la carta del archiduque Leopoldo (155c) · tabla v3 (6698 signos de entrenamiento) · edición
+(P) nuestros pares; (A) nomenclátor de Rodríguez Gómez; (PA) los dos; (V) leído aparte, con su motivo; · = sin leer
+
+155a:  79^x=∅(V)  91=co(PA)  t=n(PA)  z=f(PA)  y=l(PA)  29=u(PA)  16=e(PA)  t=n(PA)  89=ci(PA)  12=a(PA)  far=pa(PA)  73=is(PA)  A==de(V)  4=t(P)  sen=re(PA)  29=u(PA)  sen=re(PA)  q_=s(PA)  12=a(PA)  y=l(PA)  74=os(PA)  18^s=18(V)  A==de(V)  13=a(PA)  xo<r>=go(PA)  q_=s(PA)  gon=to(PA)  zen=que(PA)  16=e(PA)  TRI=s(P)  15=e(PA)  y=l(PA)  426=tiempo(PA)  15=e(PA)  t=n(PA)  zen=que(PA)  A=∅(A)  1<2>=a(PA)  88=ce(PA)  96=mo(PA)  q_=s(PA)  92=cu(PA)  14=e(PA)  t=n(PA)  gan=ta(PA)  for=po(PA)  θ=d(V)  sin=ri(PA)  12=a(PA)  y_=ll(V)  16=e(PA)  xar=ga(PA)  K=r(PA)  12=a(PA)  y_=ll(V)  18=i(PA)  4t=l(PA)  12=a(PA)  54_=gente(PA)  83=de(PA)  75_=italia(P)  60=i(PA)  172^=quando(PA)  os=no(PA)  q_=s(PA)  A=∅(A)  12=a(PA)  y_=ll(V)  10=a(PA)  96=mo(PA)  TRI=s(P)  15=e(PA)  t=n(PA)  72=es(PA)  gon=to(PA)  TRI=s(P)  gen=te(PA)  K=r(PA)  95=mi(PA)  os=no(PA)  q_=s(PA)  60=i(PA)  A==de(V)  91=co(PA)  v=n(PA)  89=ci(PA)  15=e(PA)  q=r(PA)  gon=to(PA)  91=co(PA)  v=n(PA)  15=e(PA)  <y>=l(PA)  tra=duque(PA)  83=de(PA)  76=ba(PA)  78=bi(PA)  16=e(PA)  san=ra(PA)  zan=que(PA)  10=a(PA)  y=l(PA)  12=a(PA)  127+^=mismas(PA)  fan=sa(PA)  80=c(PA)  24=o(P)  t=n(PA)  zin=que(P)  cor=por(PA)  12=a(PA)  87=ca(PA)  fen=se(PA)  A=∅(A)  18=i(PA)  89=ci(PA)  15=e(PA)  fen=se(PA)  y=l(PA)  12=a(PA)  16=e(PA)  t=n(PA)  4=t(P)  san=ra(PA)  82=da(PA)  15=e(PA)  t=n(PA)  16=e(PA)  y=l(PA)  z=f(PA)  12=a(PA)  4t=l(PA)  12=a(PA)  gin=ti(PA)  as=na(PA)  gon=to(PA)  D=∅(A)  28_=uu(V)  18=i(PA)  16=e(PA)  fen=se(PA)  16=e(PA)  y=l(PA)  83=de(PA)  son=ro(P)  V=m(P)  fer=pe(PA)  K=r(PA)  91=co(PA)  t=n(PA)  y=l(PA)  74=os(PA)  z=f(PA)  so<n>=ro(P)  gen=te(PA)  q_=s(PA)  gan=ta(PA)  t=n(PA)  gen=te(PA)  q_=s(PA)  cor=por(PA)  A=∅(A)  12=a(PA)  y_=ll(V)  13=a(PA)  91=co(PA)  t=n(PA)  16=e(PA)  y=l(PA)  18_=exercito(P)  zen=que(PA)  gin=ti(PA)  16=e(PA)  es=ne(PA)  79^x=∅(V)
+
+155b:  76^++=∅(V)  16=e(PA)  y=l(PA)  que=cuidado(PA)  16=e(PA)  t=n(PA)  zen=que(PA)  os=no(PA)  q_=s(PA)  A=∅(A)  12=a(PA)  fur=pu(PA)  72=es(PA)  gon=to(PA)  72=es(PA)  ga<n>=ta(PA)  os=no(PA)  29=u(PA)  15=e(PA)  82=da(PA)  θ=d(V)  15=e(PA)  t=n(PA)  146^=ocasion(PA)  fen=se(PA)  94=me(PA)  99=i(P)  12=a(PA)  <t>=n(PA)  gen=te(PA)  [rasgo]=∅(V)  15=e(PA)  y=l(PA)  tra=duque(PA)  83=de(PA)  76=ba(PA)  78=bi(PA)  16=e(PA)  san=ra(PA)  87=ca(PA)  88=ce(PA)  zen=que(PA)  da=asi(PA)  q_=s(PA)  gin=ti(PA)  san=ra(PA)  12=a(PA)  y=l(PA)  gos=emperador(PA)
+
+163a:  16=e(PA)  t=n(PA)  y=l(PA)  24=o(P)  A==de(V)  79=bo(P)  D=∅(A)  15=e(PA)  95=mi(PA)  12=a(PA)  29=u(PA)  16=e(PA)  sen=re(PA)  96=mo(PA)  q_=s(PA)  y=l(PA)  25=o(PA)  zen=que(PA)  fen=se(PA)  san=ra(PA)  60=i(PA)  16=e(PA)  t=n(PA)  4=t(P)  sen=re(PA)  gan=ta(PA)  t=n(PA)  gon=to(PA)  72=es(PA)  89=ci(PA)  16=e(PA)  q=r(PA)  gon=to(PA)  zen=que(PA)  16=e(PA)  y=l(PA)  18_=exercito(P)  83=de(PA)  y=l(PA)  74=os(PA)  f=p(PA)  son=ro(P)  gen=te(PA)  q_=s(PA)  gan=ta(PA)  t=n(PA)  gen=te(PA)  TRI=s(P)  zen=que(PA)  gen=te(PA)  is=ni(PA)  12=a(PA)  t=n(PA)  91=co(PA)  t=n(PA)  3=t(PA)  san=ra(PA)  16=e(PA)  y=l(PA)  tra=duque(PA)  83=de(PA)  76=ba(PA)  78=bi(PA)  16=e(PA)  san=ra(PA)  fen=se(PA)  99=i(P)  29=u(PA)  t=n(PA)  gan=ta(PA)  san=ra(PA)  gon=to(PA)  85=do(PA)  12=a(PA)  24=o(P)  san=ra(PA)  12=a(PA)  y=l(PA)  f=p(PA)  12=a(PA)  y=l(PA)  13=a(PA)  gin=ti(PA)  as=na(PA)  gon=to(PA)
+
+163b:  76^+++=∅(V)  15=e(PA)  y=l(PA)  tra=duque(PA)  A==de(V)  76=ba(PA)  78=bi(PA)  16=e(PA)  san=ra(PA)  91=co(PA)  t=n(PA)  fun=su(PA)  54_=gente(PA)
+
+155c:  96^x=∅(V)  os=no(PA)  t=n(PA)  fen=se(PA)  70=z(PA)  12=a(PA)  95=mi(PA)  24=o(P)  x=g(PA)  san=ra(PA)  v=n(PA)  84=di(PA)  q_=s(PA)  fir=pi(PA)  12=a(PA)  88=ce(PA)  sen=re(PA)
+
+signos 339: P 22, A 7, PA 291, V 19, · 0
+
+corrida:
+  155a: confluenciapaisdetreuresalos18deagostoqueeseltiempoenqueacemoscuentapodriallegarallilagentedeitaliaiquandonosallamosenestosterminosideconciertoconelduquedebabieraquealamismassaconqueporacaseicieselaentradaenelfalatinatouuieseelderomperconlosfrotestantesporallaconelexercitoquetiene
+  155b: elcuidadoenquenosapuestoestanouedadenocasionsemeianteelduquedebabieracacequeasistiraalemperador
+  163a: enlodeboemiaueremosloqueseraientretantoesciertoqueelexercitodelosprotestantesqueteniancontraelduquedebabieraseiuntaratodoaoraalpalatinato
+  163b: elduquedebabieraconsugente
+  155c: nonsezamiograndispiacere
+
+palabras que salen letra por letra de la clave, en orden (con los signos leídos aparte / solo con la tabla); entre corchetes, la cuenta de contar_palabras_lib.enteras, que es la usada en las otras cartas y se queda algo corta:
+  155a: 68 palabras; 66 / 56 [65 / 55]; no salen: palatinato, protestantes / de, 18, de, podria, llegar, alli, allamos, de, palatinato, uuiese, protestantes, alla
+  155b: 21 palabras; 20 / 20 [20 / 19]; no salen: dice / dice
+  163a: 31 palabras; 31 / 30 [31 / 30]; no salen: ninguna / de
+  163b: 7 palabras; 7 / 6 [7 / 5]; no salen: ninguna / de
+  155c: 5 palabras; 4 / 4 [4 / 4]; no salen: senza / senza
+  carta de Spínola (sin 155c): 127 palabras; 124 (97.6 %) / 112 (88.2 %) [123 / 109]
+  1000 claves barajadas, misma cuenta: mediana 35, p99 47, máximo 53 de 127
+
+acuerdo entre las dos copias (sin puntuación ni «?»; A y A=, v y v+ y θ, TRI y v^ y v- cuentan como el mismo signo, porque ningún lector los separó):
+  vista 155: 234 iguales de 241; distintos (lector 1 / lector 2): 91 / 92; y_+ / y_; sen / son; K+ / K; 26^++ / 76^++; 1 / t; f+ / t
+  vista 163: 96 iguales de 98; distintos (lector 1 / lector 2): v^ / v; 91 / 91^
+
+leídos aparte:
+  A= = de · dos travesaños; «A», con uno, es «h». «el duque A= Babiera», «en lo A= Bohemia», «país A= Treueres»
+  θ = d · «novedad» = os 29 15 82 θ; «podría» = for θ sin 12. El artículo da el mismo valor
+  y_ = ll · «y» es l. «llegar», «allí», «hallamos», «allá»: las cuatro veces
+  28_ = uu · «28» es u. Una sola vez: D 28_ 18 16 fen = «huuiese»
+  18^s = 18 · número que vale por sí mismo: «a los 18 de agosto». Una sola vez (inferido)
+  79^x = nada · marca de principio y de fin de la cifra
+  96^x = nada · marca de principio
+  76^++ = nada · marca de principio
+  76^+++ = nada · marca de principio
+  [rasgo] = nada · rasgo curvo sin valor seguro; quizá cierre de frase

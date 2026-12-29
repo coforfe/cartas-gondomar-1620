@@ -1,0 +1,44 @@
+# vista 155. Tres bloques sin glosa. Segundo lector. Copia hecha solo con la foto, sin ver otras lecturas.
+# v+ = v u ovalo atravesado por una raya larga; v^ = v con la raya encima; TRI no lo he usado (ver nota de a6).
+# 155a, pagina izquierda, arriba: 14 renglones.
+C 155a 79^x 92 t z y 29 16 t 89 12 , ( far 73
+C 155a A 4 sen 29 sen q_ ) 12 y 74 18^s? A 13 xo<>
+C 155a q_ gon zen 16 v^ 15 y 426 15 t zen A 1<>
+C 155a 88 96 q_ 92 14 t gan for v+ sin 12 y_ 16
+C 155a xar K 12 y_ 18 4t 12 54_ 83 75_ (? 60 172^r os q_
+C 155a A 12 y_ 10 96 v^ 15 t 72 gon v^ gen K 95
+C 155a os q_ 60 A 91 v+ 89 15 q? gon 91 v+ 15 y<>
+C 155a tra 83 76 78 16 san zan 10 y 12 127^r+?
+C 155a fan 80 24? t zin cor 12 87 fen A 18 89
+C 155a 15 fen y 12 16 t 4 san 82 15 t 16 y
+C 155a z 12 4t 12 gin as gon D 28_ 18 16 fen
+C 155a 16 y 83 son v fer K 91 t y 74 z so<>
+C 155a gen q_ gan t gen q_ cor A 12 y_ 13
+C 155a 91 t 16 y 18_ zen gin 16 es , 79^x
+# a2: lo que va sobre el 18 es una s larga con lazo (o una f pequena); no es la r de 172^r. Tras xo se corta el papel.
+# a3: del ultimo grupo se ve el 1 y el comienzo del trazo alto de otra cifra (2, 3, 5 o 7).
+# a4: v+ es aqui un ovalo cerrado atravesado (como una theta); igual en b3. En a7 y c1 es una v con lazos atravesada.
+# a4, a5, a6, a13: el rasgo de y_ es un 7 con una rayita, debajo de la cola de la y. a11: 28_ es el mismo 7 con rayita, debajo del 28.
+# a5: 54_, 75_ y (a14) 18_ llevan raya recta debajo, no un 7. Tras 75_ hay un trazo curvo medio tapado por un borron: pie de "(" o coma (o un 1).
+# a5: la y_ tras 12 esta repasada y manchada por la tinta del otro lado; el 7 de debajo se ve bien.
+# a6: en el primer v^ (tras 96) el trazo derecho casi toca la raya: podria ser TRI. En el segundo y en a3 no la toca.
+# a7: la q tras 15 no lleva el 7 atravesado; la cola acaba en un rasgo hacia la derecha. Al final solo se ven la cola y el comienzo de una y.
+# a8: la cruz va pegada al 127, a la altura de la linea, y su raya llega al borde del papel: podria ser otro grupo cortado (4, 4t o t).
+# a9: 24 escrito con mucha tinta, parece corregido encima de otra cifra (quiza un 9 o un 3).
+# a12: v grande con lazos y sin raya. Tras "so" se ve el comienzo de otra letra (n o r).
+# a13: el 3 final esta roto por el borde, pero se lee.
+# a14: tras 79^x hay un rasgo de pluma en forma de lazo, tomado como cierre; no copiado.
+# 155b, pagina izquierda, abajo: 5 renglones. El primero empieza tras "que Leopoldo. dexo considerar a V.S.I.," en letra corriente.
+C 155b 76^++? 16 y
+C 155b que? 16 t zen os q_ A 12 fur 72 gon 72 ga<>
+C 155b os 29 15 82 v+ 15 t 146^r fen 94 99 12 t?<>
+C 155b gen t? 15 y tra 83 76? 78? 16 san
+C 155b 87 88 zen da q_ gin san 12 y gos
+# b1: encima del numero hay dos cruces (o dos t) unidas por una sola raya. La primera cifra tiene un pie corto: 7 (como en 72 y 78) o 2.
+# b2: "que" esta escrito igual que en el texto corriente: puede ser palabra corriente o signo. Al final, ga y el papel cortado.
+# b3: 146 con el 6 emborronado. Del ultimo grupo solo se ve un trazo con pie a la derecha: t, 1 o i.
+# b4: el signo tras gen es un trazo oblicuo con un rasgo largo arqueado a la derecha; no es igual que las otras t (podria ser r o x).
+# b4: 76 y 78 tienen la primera cifra con pie corto, como el 78 de a8 y el 72 de b2; la alternativa es 26 y 28.
+# 155c, pagina derecha, dos renglones dentro de la carta en italiano: tras "mentre" y hasta "la varieta et mutatione".
+C 155c 96^x os t fen 70 12 95 24 x san v+
+C 155c 84 q_ fir 12 88 sen ,

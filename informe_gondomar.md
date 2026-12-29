@@ -321,3 +321,26 @@ de la vista 152.
   *Correspondencia oficial de don Diego Sarmiento de Acuña* (ed. A. Ballesteros, 1936-1945) o en A. J. Loomie, *Spain and the Jacobean Catholics*, II.
 - **Rectificación del inventario.** Dijimos que solo había cifra sin glosa en la 152 y en la 177-178. La vista 155 tiene dos bloques más, sin leer.
 - **Respuesta en Cyphersolver** con permiso: https://github.com/dbourdeau/cyphersolver/issues/4580#issuecomment-8194392079.
+
+## La carta de Spínola del 22 de julio de 1620 (2026-12-29; edición, no prueba)
+
+**De dónde sale.** De leer los dos bloques sin glosa de la vista 155. Página para el lector: [`lectura_spinola_1620.md`](lectura_spinola_1620.md).
+
+- **Son de una carta de Ambrosio Spínola a Gondomar,** partida en el tomo: f. 151 (vistas 154-155) y f. 160 (vista 163). En medio están las copias que iban
+  con ella: una carta del archiduque Leopoldo (ff. 152-153), las condiciones de Baviera con la Unión (ff. 154-155) y una carta del conde de Bucquoy
+  (ff. 156-159). Remitente comprobado en el sobrescrito («El Marq.s Esp.la», vista 164) y en el título de la primera copia.
+- **Copias.** Dos lectores por vista; el segundo, a ciegas (sin clave ni lectura). Iguales 234 de 241 signos (155) y 96 de 98 (163). La primera copia de
+  la 163 se hizo después de probar la tabla en la 155. Consenso y motivos, en `resultados/sin_glosa_155_163_consenso.txt`.
+- **Lectura** (`analisis/leer_carta_spinola_1620.py`, semilla 20319155 → `resultados/lectura_155_163_v1.txt`; repetida, sale igual). Tabla v3 sin cambios. De 339
+  signos, 313 con valor visto en nuestros pares, 7 solo en el artículo y 19 leídos aparte, con su motivo.
+- **Medida.** 124 de 127 palabras letra por letra y en orden (112 sin los leídos aparte); 1000 claves barajadas: mediana 35, p99 47, máximo 53. Esta cuenta es
+  más generosa que la de las otras cartas (`contar_palabras_lib.enteras`), que aquí da 123 y 109. La lectura se propuso mirando la salida de la clave, así que
+  la medida dice que la lectura sigue a la clave, no que sea una prueba sellada.
+- **Apoyos independientes:** el texto en claro repite «el dicho Duque» y «los dichos protestantes»; una frase cifrada sigue ocho hojas después; dos renglones dan
+  italiano («non se[n]za mio gran dispiacere») dentro de una carta en italiano.
+- **Hallazgo sobre la clave:** «A» son dos signos, con un travesaño (*h*) y con dos (*de*); 10 de 10 en esta carta. Se vio primero por el sentido y después en la
+  foto. En las copias anteriores del tomo están mezclados: la tabla v3 los tiene juntos como «A», nulo. Pendiente de repasar.
+- **Correcciones del secretario** (inferido): *f* por *p* en *Palatinato* y *protestantes*; 87 por 84 en *dice*.
+- **Rectificación del inventario.** Las vistas 159 a 161 tienen cuatro trozos sin glosa (carta de Bucquoy), sin leer.
+- **Edición anterior.** Ninguna encontrada en una búsqueda en internet. NO VERIFICADO: A. Retortillo Atienza, «El ejército de Ambrosio Spínola en el Palatinado,
+  1620» (la página que lo sirve bloquea el acceso automático). NO VERIFICADO que el ejército llegara a Coblenza el 18 de agosto.

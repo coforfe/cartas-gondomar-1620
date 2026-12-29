@@ -7,8 +7,9 @@
 > **Status:**
 > - **The key of the time has been rebuilt and passed three tests**, with the prediction sealed before looking.
 > - **Most of the ciphers in the volume were already read by Gondomar's secretariat**: their decipherment is written in the margin.
-> - **We have read two letters from Bedmar that have no gloss.** For the one of 5 August, to the King, the volume holds the translation of
->   the time, which confirms the reading. Of the one of 21 July, to Gondomar, we read 98 of its 100 ciphered words; it has no translation.
+> - **We have read three letters that have no gloss.** For Bedmar's to the King, of 5 August, the volume holds the translation of the time, which
+>   confirms the reading. Of Bedmar's to Gondomar, of 21 July, we read 98 of its 100 ciphered words. Ambrogio Spínola's to Gondomar, of 22
+>   July, can be read whole. These two have no translation.
 > - **The key was already in print** (Rodríguez Gómez, *Avisos* 98, 2022), rebuilt from another letter; we found it after our own. We have found no earlier reading of these letters. Reported to Cyphersolver: [notice 4580](https://github.com/dbourdeau/cyphersolver/issues/4580); it has an entry there, [`bedmar1620`](https://github.com/dbourdeau/cyphersolver/tree/main/targets/bedmar1620).
 >   **Still to come:** review by an expert.
 
@@ -53,9 +54,10 @@ in clear. Photo: Biblioteca Nacional de España, MSS/18421, view 178, CC BY 4.0;
 - **The values of rare groups.** Of the 378 different signs in table v3, 172 are firm: seen three times or more, with the same value in at
   least half of the cases.
 - **Two signs in the letter of 21 July:** underlined 22 and *sel*. We have a conjecture for each, not a reading.
-- **What the unglossed cipher on view 155 says.** It is still unread, and there may be more.
+- **What the unglossed cipher on views 159 to 161 says.** It is the copy of a letter from the Count of Bucquoy to Spínola, with four stretches still
+  unread. There may be more unglossed cipher in the volume.
 - **How much the transcription errs.** Nearly all of it was made by a single reader, a Claude model. The letter of 21 July has two readers,
-  both Claude models: they agree on 205 of 207 signs.
+  both Claude models: they agree on 205 of 207 signs. So does the one of 22 July: 330 of 339.
 
 <!-- contexto -->
 ## Historical context and people
@@ -73,9 +75,9 @@ in clear. Photo: Biblioteca Nacional de España, MSS/18421, view 178, CC BY 4.0;
 </tr>
 </table>
 
-- *Writer:* the **[Marquis of Bedmar](https://en.wikipedia.org/wiki/Alfonso_de_la_Cueva,_1st_Marquess_of_Bedmar)**, Alonso de la Cueva, Philip III's ambassador to the Archdukes in Brussels, and other correspondents.
+- *Writer:* the **[Marquis of Bedmar](https://en.wikipedia.org/wiki/Alfonso_de_la_Cueva,_1st_Marquess_of_Bedmar)**, Alonso de la Cueva, Philip III's ambassador to the Archdukes in Brussels; **[Ambrogio Spinola](https://en.wikipedia.org/wiki/Ambrogio_Spinola)**, who commands the army (the letter of 22 July), and other correspondents.
 - *Recipient:* the **[Count of Gondomar](https://en.wikipedia.org/wiki/Diego_Sarmiento_de_Acu%C3%B1a,_1st_Count_of_Gondomar)**, Diego Sarmiento de Acuña, ambassador in London; the copy of the letter of 5 August is addressed to **[Philip III](https://en.wikipedia.org/wiki/Philip_III_of_Spain)**.
-- *Mentioned:* **[James I](https://en.wikipedia.org/wiki/James_VI_and_I)** of England; his son-in-law **[Frederick V](https://en.wikipedia.org/wiki/Frederick_V_of_the_Palatinate)**, the Elector Palatine; “Their Highnesses”, **[Archduke Albert](https://en.wikipedia.org/wiki/Albert_VII_of_Austria)** and **[Isabella Clara Eugenia](https://en.wikipedia.org/wiki/Isabella_Clara_Eugenia)**; and the Marquis **[Ambrogio Spinola](https://en.wikipedia.org/wiki/Ambrogio_Spinola)**, who commands the army.
+- *Mentioned:* **[James I](https://en.wikipedia.org/wiki/James_VI_and_I)** of England; his son-in-law **[Frederick V](https://en.wikipedia.org/wiki/Frederick_V_of_the_Palatinate)**, the Elector Palatine; “Their Highnesses”, **[Archduke Albert](https://en.wikipedia.org/wiki/Albert_VII_of_Austria)** and **[Isabella Clara Eugenia](https://en.wikipedia.org/wiki/Isabella_Clara_Eugenia)**; and **[Maximilian of Bavaria](https://en.wikipedia.org/wiki/Maximilian_I,_Elector_of_Bavaria)**, head of the Catholic League.
 
 *Each name leads to a biography, almost always on Wikipedia, and each portrait to its original. Names without a link are people for whom we have not found a biography we can be sure of.*
 
@@ -121,11 +123,30 @@ The ciphered part, whole (inferred; brackets hold conjectures; the reasons are i
 
 - It is the news of the Treaty of Ulm, of 3 July 1620. No longer threatened by Bavaria, the German Protestants will be free to go against the
   army Spínola is to take into the Palatinate.
-- Two other letters in the same volume tell of the agreement in clear (view 155, checked in the photo).
+- Two other letters in the same volume tell of the agreement in clear (view 155, checked in the photo); one is Spínola's, just below.
 
 *En español.* El duque de Baviera ha hecho «una forma de tregua o paz» con los protestantes alemanes de la Unión (el tratado de Ulm). Libres de
 las fuerzas de la Liga Católica, irán contra el nuevo ejército de Su Majestad, y la campaña de Spínola será mucho más difícil de lo que se
 pensaba.
+
+### Spínola to Gondomar, Brussels, 22 July 1620 (views 154, 155 and 163)
+
+The whole letter, clear and ciphered, is in [`lectura_spinola_1620.md`](lectura_spinola_1620.md#in-english). The ciphered part (inferred; brackets hold
+corrections):
+
+> “[that the men be in] Koblenz (the country of Trier) by 18 August, which is when we reckon the troops from Italy could arrive there. And when we stand
+> at this point, and agreed with the Duke of Bavaria that at the same time as the entry into the Palatinate was made from here, he was to break with the
+> Protestants over there with the army he has […]
+>
+> [I leave Your Lordship to consider] the anxiety into which this news has put us at such a moment. The Duke of Bavaria [says] that he will assist the
+> Emperor in the matter of Bohemia. We shall see what comes of it. And meanwhile it is certain that the army the Protestants had against the Duke of
+> Bavaria will now all gather in the Palatinate.”
+
+- **The plan was to attack at the same time:** Spínola in the Palatinate and Bavaria on his side. The Treaty of Ulm undid it.
+- **The meeting point was Koblenz,** on 18 August, with the troops coming from Italy.
+
+*En español.* Spínola cuenta a Gondomar que su gente se iba a reunir en Coblenza el 18 de agosto, y que el duque de Baviera había concertado atacar a los
+protestantes a la vez. Baviera acaba de hacer las paces con ellos, así que todo su ejército se juntará en el Palatinado, contra él.
 
 <!-- clave -->
 ## The key and the cipher system
@@ -160,7 +181,9 @@ fragments. We do not reproduce his table; we cite it. Details in [`informe_gondo
   23 = Francia (France), 36 = forma (form), 71 = hereges (heretics).
 - **Groups of letters that stand for a word:** tra = duque (duke), mu = Baviera (Bavaria), sul = embaxador (ambassador), sil = effecto (effect),
   sal = enemigos (enemies), zu = católico (Catholic).
-- **A stroke or cross** sometimes changes the value: 4 with a stroke = l; q with a stroke below = s.
+- **A stroke or cross** sometimes changes the value: 4 with a stroke = l; q with a stroke below = s; “A” with one crossbar = h, with two = de; y with a 7
+  below = ll.
+- **Numbers with an “x” or several crosses above** (76, 79, 96) stand for nothing; they mark the beginning or the end of a ciphered stretch.
 
 **The most frequent groups**:
 
@@ -177,6 +200,26 @@ does not copy it. The earlier versions ([v1](resultados/tabla_gondomar_v1.tsv), 
 <!-- /clave -->
 
 ## Recent changes and conclusions
+
+### A letter from Spínola, whole, and split in two in the volume · 29 December 2026, night
+
+![Above, the last line of one leaf and the first lines of another, with their reading in red; in the middle, two ciphered lines inside a letter in Italian; below, five enlarged “A” signs](docs/img/carta_spinola_1620.jpg)
+
+*The sentence that runs from one leaf to the other, the two lines in Italian and the two “A” signs. Photo: Biblioteca Nacional de España, MSS/18421,
+views 155 and 163, CC BY 4.0; cropped and annotated.*
+
+- **The two blocks on view 155 belong to a letter from Ambrogio Spínola,** of 22 July 1620. Its second leaf is on view 163, with eight leaves in between.
+  The broken sentence goes on there.
+- **It can be read whole** ([`lectura_spinola_1620.md`](lectura_spinola_1620.md#in-english)). Of its 127 ciphered words, 124 come out letter for letter; with
+  1000 shuffled keys, 53 at most. In the other three we have corrected one sign.
+- **What it tells.** Spínola and the Duke of Bavaria were going to attack at the same time. Bavaria has made peace with the Protestants, and Spínola fears
+  that all their troops will gather in the Palatinate.
+- **The same key gives Italian.** In the copy of a letter from the Archduke Leopold, two lines say “non se[n]za mio gran dispiacere” (not without great
+  displeasure of mine).
+- **A mistake of ours.** The “A” is two signs: with one crossbar it is *h*; with two, *de*. We had copied them alike throughout the volume. The other letters
+  still have to be gone over.
+- **Still unread:** four stretches of the copy of a letter from the Count of Bucquoy (views 159 to 161).
+- **We have found no earlier edition or reading** ([limits](lectura_spinola_1620.md#limits)).
 
 ### The letter of 21 July, almost whole: 98 of 100 words · 29 December 2026
 
@@ -268,7 +311,7 @@ Details, sealed predictions and limits in [`informe_gondomar.md`](informe_gondom
   knew neither the key nor the prediction. They may share errors. On two views a few words of the gloss were glimpsed before
   the cipher was fully copied; this is recorded.
 - **The measure is partial.** It counts the gloss letters that appear in order in the reading; it does not say the reading is clean.
-- **The reading of the letter of 21 July is editorial:** it has no gloss or translation to check it against.
+- **The readings of the letters of 21 and 22 July are editorial:** they have no gloss or translation to check them against.
 - **The commented reading matches the key.** Of the letters outside brackets, 96% (177-178) and 100% (152-153) are in the literal output
   each block was read from.
 - **Search for earlier readings.** The key of this *cifra general* was published by Rodríguez Gómez (2022), from a letter of the Count of Oñate; we learnt of it from the Cyphersolver maintainers on 28 December 2026. The volume is not in the Cyphersolver catalogue (checked on 27 December 2026). We have found no
@@ -295,6 +338,7 @@ python3 -I analisis/cotejar_rodriguez2022.py .
 python3 -I analisis/clave_combinada.py . v2
 python3 -I analisis/prueba_signos_palabra.py . comprobar
 python3 -I analisis/tabla_gondomar_v3.py .
+python3 -I analisis/leer_carta_spinola_1620.py .
 ```
 
 ## Licence and credits

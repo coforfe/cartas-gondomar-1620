@@ -1,0 +1,27 @@
+# vista 163, página derecha. Dos bloques de signos, sin glosa al margen (no hay líneas G). Los signos van sin puntos de separación.
+# 163a: ocho renglones con que empieza la página.
+C 163a 16 t y 24 A 79 D 15? 95 12 , 29 16
+C 163a sen 96 q_ y 25 zen fen san , 60
+C 163a 16 t 4 sen gan<> t gon 72 89 16 q gon
+C 163a zen 16 y 18_ 83 y 74 f son gen q_
+C 163a gan t gen v? zen gen is 12 t 91^? t
+C 163a 3 san 16 y tra 83 76 78 16 san
+C 163a fen 99 29 t gan san gon 85 12
+C 163a 24 san 12 y f 12 y 13 gin as gon ,
+# 163b: empieza tras «aguardamos auiso de lo que haze» y acaba antes de «y despues».
+C 163b 76^+++ 15 y tra A 76 78 16 san 91 t
+C 163b fun 54_
+# Notas (renglones de 163a numerados del 1 al 8):
+# r1 «15?»: la primera cifra tiene un trazo de entrada arriba y pie abajo, igual que el 1 de «91» en 163b; podría ser 25 (el 2 claro de r2 «25» es más ancho y ondulado).
+# r1 «95»: 9 y 5 algo separados (podrían ser 9 5). «D»: una sola letra grande de lazo, como la d uncial mayúscula.
+# r3 «gan<>»: mancha parda sobre la g; el grupo se lee entero.
+# r3 «q»: simple, con un piececillo a la derecha al final de la cola; no la cruza ninguna raya como en los q_ de r2 y r4.
+# r2 y r4 «q_»: raya que cruza la cola, y la cola acaba en trazo grueso; no se ve un 7 suelto debajo.
+# r5 «v?»: triángulo pequeño, macizo abajo, con la raya de arriba salida por la izquierda; es la forma copiada como v en la vista 228. Alternativas: TRI, v^.
+# r5 «is»: el punto de la i es un trazo oblicuo que toca la s.
+# r5 «91^?»: 9, luego un trazo como i o 1 con pie, y una rayita encima, corrida a la derecha (hacia la t). La misma rayita hace de punto de la i en «gin» (r8). Alternativas: 91, 9i, gi.
+# r8 «,» final: raya oblicua larga y gruesa bajo el final de «gon»; parece signo de fin de párrafo (igual tras «escriuiere», en el texto corriente).
+# r6 y 163b «78»: el 7 lleva un piececillo a la derecha; alternativa 28.
+# 163b «76^+++»: encima, una raya horizontal cruzada por tres trazos oblicuos (los dos primeros unidos por abajo). El 6 tiene el lazo repasado y unas rayitas en el asta.
+# 163b «54_»: raya larga, suelta, bajo el número. Encima de «fun» hay tinta calcada de otra hoja, en espejo; no se copia.
+# En ningún grupo hay un 7 debajo de la cola de la «y» ni de un número.

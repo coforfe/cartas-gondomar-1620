@@ -1,0 +1,14 @@
+# Vista 163, página derecha (f. 160r), cifra sin glosa: segunda hoja de la carta que empieza en la vista 154 (nota moderna a lápiz:
+# «Corresponde a la carta 73»). Primera copia (lector 1, Claude), 2026-12-29. Copiada después de haber probado la tabla en la vista 155.
+# Notación: la de sin_glosa_155_lector1.txt. 163a: los ocho renglones de arriba. 163b: tras «Del Conde de Oñate aguardamos auiso de lo
+# que haze».
+C 163a 16 t y 24 A 79 D 15 95 12 , 29 16
+C 163a sen 96 q_ y 25 zen fen san , 60
+C 163a 16 t 4 sen gan t gon 72 89 16 q gon
+C 163a zen 16 y 18_ 83 y 74 f son gen q_
+C 163a gan t gen TRI zen gen is 12 t 91 t
+C 163a 3 san 16 y tra 83 76 78 16 san
+C 163a fen 99 29 t gan san gon 85 12
+C 163a 24 san 12 y f 12 y 13 gin as gon ,
+C 163b 76^+++ 15 y tra A 76 78 16 san 91 t
+C 163b fun 54_

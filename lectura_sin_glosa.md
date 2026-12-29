@@ -14,8 +14,9 @@ Gondomar; lo nuevo de 177-178 es sobre todo el principio.
   completa o se corrige a mano; [·] es un grupo que no se ha leído.
 
 **Corrección al inventario.** El inventario marcaba sin glosa las vistas 74, 88, 121 y 232, pero sí tienen glosa al margen. El 28 de
-diciembre dijimos que solo había bloques sin glosa en la 152 y en la 177-178. No es así: la vista 155 tiene otros dos, sin leer todavía
-(visto en la foto el 29 de diciembre), y puede haber más.
+diciembre dijimos que solo había bloques sin glosa en la 152 y en la 177-178. No es así (visto en las fotos el 29 de diciembre). Los de las vistas
+155 y 163 son de una carta de Spínola, ya leída: [`lectura_spinola_1620.md`](lectura_spinola_1620.md). En las vistas 159 a 161 hay otros cuatro, en la
+copia de una carta del conde de Bucquoy, sin leer. Puede haber más.
 
 ## Carta de Bedmar al Rey, 5 de agosto de 1620 (vistas 177 y 178)
 
@@ -90,7 +91,8 @@ oconmuchaatencionpararesoluerloquemasconuenga
 
 **De qué trata.** El duque de Baviera ha pactado con los protestantes de Alemania, la Unión. Libres de las fuerzas de Baviera, que son las de
 la Liga Católica, podrán ir contra el nuevo ejército del Rey, el que Spínola va a llevar al Palatinado. Es el tratado de Ulm, del 3 de
-julio de 1620. Otras dos cartas del tomo cuentan lo mismo en claro (vista 155, comprobado en la foto).
+julio de 1620. Otras dos cartas del tomo cuentan lo mismo en claro (vista 155, comprobado en la foto); una es la
+de [Spínola del 22 de julio](lectura_spinola_1620.md).
 
 **Qué cambia respecto a la lectura del 28 de diciembre.**
 - La cifra no estaba entera: faltaban los tres renglones de la vista 153, la fecha y la firma. Decíamos que no se sabía quién la escribió.

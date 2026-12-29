@@ -1,0 +1,45 @@
+# Carta de Ambrosio Spínola a Gondomar, Bruselas, 22 de julio de 1620 (vistas 154-155 y 163; ff. 151 y 160), y dos renglones cifrados de
+# la copia de la carta del archiduque Leopoldo que la acompaña (vista 155, página derecha, f. 152r). Consenso, 2026-12-29.
+# Sale de sin_glosa_155_lector1.txt, sin_glosa_155_lector2.txt, sin_glosa_163_lector1.txt y sin_glosa_163_lector2.txt, que no se corrigen.
+# Decisiones, vistas de nuevo en la foto ampliada:
+# - «A» y «A=» son dos signos: «A» tiene un travesaño; «A=», dos. Ningún lector los había separado. En las diez veces que salen, la forma
+#   coincide con el valor (cinco «h» con uno, cinco «de» con dos).
+# - «v» es la v con lazos y una raya corta que la cruza (la «v» de siempre, vista 152). «θ» es un óvalo cruzado por una raya larga: los
+#   lectores copiaron los dos como «v+».
+# - «TRI»: triángulo pequeño con la punta abajo (▽). El lector 2 lo copia «v^» y avisa de que puede ser TRI.
+# - 155a, renglón 12: «son» y «K», como el lector 2 (el lector 1 puso «sen» y «K+»). Renglón 1: «91», no «92»: el 1 lleva un pie pequeño.
+# - 155b, renglón 1: «76^++», como el lector 2; en 163b hay «76^+++». Renglón 4: tras «gen» hay un rasgo curvo que no es ningún signo
+#   seguro: va como «[rasgo]».
+# - <…> = letra o cifra tapada por el margen interior y repuesta: xo<r>, 1<2>, <y>, so<n>, ga<n>, <t>.
+# - y_ y 28_ llevan debajo un 7 con una rayita. Los paréntesis, las comas y el rasgo final (&) no se copian aquí.
+C 155a 79^x 91 t z y 29 16 t 89 12 far 73
+C 155a A= 4 sen 29 sen q_ 12 y 74 18^s A= 13 xo<r>
+C 155a q_ gon zen 16 TRI 15 y 426 15 t zen A 1<2>
+C 155a 88 96 q_ 92 14 t gan for θ sin 12 y_ 16
+C 155a xar K 12 y_ 18 4t 12 54_ 83 75_ 60 172^ os q_
+C 155a A 12 y_ 10 96 TRI 15 t 72 gon TRI gen K 95
+C 155a os q_ 60 A= 91 v 89 15 q gon 91 v 15 <y>
+C 155a tra 83 76 78 16 san zan 10 y 12 127+^
+C 155a fan 80 24 t zin cor 12 87 fen A 18 89
+C 155a 15 fen y 12 16 t 4 san 82 15 t 16 y
+C 155a z 12 4t 12 gin as gon D 28_ 18 16 fen
+C 155a 16 y 83 son V fer K 91 t y 74 z so<n>
+C 155a gen q_ gan t gen q_ cor A 12 y_ 13
+C 155a 91 t 16 y 18_ zen gin 16 es 79^x
+C 155b 76^++ 16 y
+C 155b que 16 t zen os q_ A 12 fur 72 gon 72 ga<n>
+C 155b os 29 15 82 θ 15 t 146^ fen 94 99 12 <t>
+C 155b gen [rasgo] 15 y tra 83 76 78 16 san
+C 155b 87 88 zen da q_ gin san 12 y gos
+C 163a 16 t y 24 A= 79 D 15 95 12 29 16
+C 163a sen 96 q_ y 25 zen fen san 60
+C 163a 16 t 4 sen gan t gon 72 89 16 q gon
+C 163a zen 16 y 18_ 83 y 74 f son gen q_
+C 163a gan t gen TRI zen gen is 12 t 91 t
+C 163a 3 san 16 y tra 83 76 78 16 san
+C 163a fen 99 29 t gan san gon 85 12
+C 163a 24 san 12 y f 12 y 13 gin as gon
+C 163b 76^+++ 15 y tra A= 76 78 16 san 91 t
+C 163b fun 54_
+C 155c 96^x os t fen 70 12 95 24 x san v
+C 155c 84 q_ fir 12 88 sen
