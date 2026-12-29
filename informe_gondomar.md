@@ -366,3 +366,4 @@ de la vista 152.
 - **Dudas:** «otros no echan a esto su dilación»; la marca pegada a 178 (*reino*); en claro, «an dado por [·]» y «desuir».
 - **Edición anterior.** Ninguna encontrada en dos búsquedas en internet. NO VERIFICADO: A. Retortillo Atienza (véase el apartado anterior).
 - **Rectificación del inventario.** Ya no conocemos ningún trozo sin glosa por leer. No se han copiado todas las vistas.
+- **Enviado a Cyphersolver** con permiso: https://github.com/dbourdeau/cyphersolver/issues/4580#issuecomment-8195595203.
