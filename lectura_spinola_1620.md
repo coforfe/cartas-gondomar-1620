@@ -50,7 +50,8 @@ En **negrita**, lo que está en cifra. Entre corchetes, lo que se repone o se co
 > Dios a V.S.I. muchos años. De Bruselas, 22 de julio 1620.
 
 **Quién es quién** (inferido salvo indicación): *Confluencia* es Coblenza, que era del arzobispo elector de Tréveris. *Don Antonio* parece un hijo de
-Gondomar («tal hijo, y de tal padre»). El *conde de Oñate* era el embajador ante el Emperador; el *conde de Busquoy* (Bucquoy), el general de este.
+Gondomar («tal hijo, y de tal padre»). El *conde de Oñate* era el embajador ante el Emperador; el *conde de Busquoy* (Bucquoy), el general de este; la
+copia de su carta está [leída aparte](lectura_bucquoy_1620.md).
 
 ## Dos renglones en italiano
 
@@ -156,6 +157,8 @@ In **bold**, what is in cipher. Brackets hold what is supplied or corrected. The
 **Two lines in Italian.** The copy of the Archduke Leopold's letter (Rouffach, 14 July 1620; view 155, right-hand page, and 156) is in plain Italian, with
 two lines ciphered in the same key: “Ma vedendo io in questo mentre, **non se[n]za mio gran dispiacere**, la varietà et mutatione de consigli…” (“but seeing
 meanwhile, not without great displeasure of mine, the variety and change of counsels…”).
+
+**The copy of the Count of Bucquoy's letter** is [read separately](lectura_bucquoy_1620.md#in-english).
 
 ## Why we think the reading is sound
 

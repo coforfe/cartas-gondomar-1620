@@ -7,9 +7,9 @@
 > **Estado:**
 > - **La tabla de la época está reconstruida y probada tres veces**, con la predicción sellada antes de mirar.
 > - **La mayoría de las cifras del tomo ya las leyó la secretaría de Gondomar**: su descifrado va escrito al margen.
-> - **Hemos leído tres cartas que no tienen glosa.** De la de Bedmar al Rey, del 5 de agosto, está en el tomo la traducción de la época, que
+> - **Hemos leído cuatro cartas que no tienen glosa.** De la de Bedmar al Rey, del 5 de agosto, está en el tomo la traducción de la época, que
 >   confirma la lectura. De la de Bedmar a Gondomar, del 21 de julio, leemos 98 de sus 100 palabras cifradas. La de Ambrosio Spínola a
->   Gondomar, del 22 de julio, se lee entera. Estas dos no tienen traducción.
+>   Gondomar, del 22 de julio, y la del conde de Bucquoy a Spínola, del 8 de julio, se leen enteras. Estas tres no tienen traducción.
 > - **La clave ya estaba impresa** (Rodríguez Gómez, *Avisos* 98, 2022), sacada de otra carta; la conocimos después de sacar la nuestra. No hemos encontrado ninguna lectura anterior de estas cartas. Avisado en Cyphersolver: [aviso 4580](https://github.com/dbourdeau/cyphersolver/issues/4580); allí tiene ficha, [`bedmar1620`](https://github.com/dbourdeau/cyphersolver/tree/main/targets/bedmar1620).
 >   **Falta** que lo revise una persona experta.
 
@@ -53,10 +53,10 @@ la misma carta en claro. Foto: Biblioteca Nacional de España, MSS/18421, vista 
 - **Los valores de los grupos raros.** De los 378 signos distintos de la tabla v3, 172 son firmes: vistos tres veces o más y con el mismo
   valor en la mitad de los casos al menos.
 - **Dos signos de la carta del 21 de julio:** el 22 subrayado y *sel*. Tenemos una conjetura para cada uno, no una lectura.
-- **Qué dice la cifra sin glosa de las vistas 159 a 161.** Es la copia de una carta del conde de Bucquoy a Spínola, con cuatro trozos sin leer. Puede
-  haber más cifra sin glosa en el tomo.
+- **Si queda más cifra sin glosa en el tomo.** De la que conocemos no queda ningún trozo por leer, pero no hemos copiado todas las vistas.
 - **Cuánto falla la transcripción.** Casi toda la hizo un solo lector, un modelo de Claude. La carta del 21 de julio tiene dos lectores, los
-  dos modelos de Claude: coinciden en 205 de 207 signos. La del 22 de julio, también: 330 de 339.
+  dos modelos de Claude: coinciden en 205 de 207 signos. También la del 22 de julio, 330 de 339, y la del 8 de julio, 332 de
+  336.
 
 <!-- contexto -->
 ## Contexto histórico y personajes
@@ -74,7 +74,7 @@ la misma carta en claro. Foto: Biblioteca Nacional de España, MSS/18421, vista 
 </tr>
 </table>
 
-- *Escribe:* el **[marqués de Bedmar](https://es.wikipedia.org/wiki/Alonso_II_de_la_Cueva_y_Benavides)**, Alonso de la Cueva, embajador de Felipe III ante los archiduques en Bruselas; **[Ambrosio Spínola](https://es.wikipedia.org/wiki/Ambrosio_Sp%C3%ADnola)**, que manda el ejército (la carta del 22 de julio), y otros corresponsales.
+- *Escribe:* el **[marqués de Bedmar](https://es.wikipedia.org/wiki/Alonso_II_de_la_Cueva_y_Benavides)**, Alonso de la Cueva, embajador de Felipe III ante los archiduques en Bruselas; **[Ambrosio Spínola](https://es.wikipedia.org/wiki/Ambrosio_Sp%C3%ADnola)**, que manda el ejército (la carta del 22 de julio); el **[conde de Bucquoy](https://es.wikipedia.org/wiki/Carlos_Buenaventura_de_Longueval)**, que manda el del Emperador en Austria (la del 8 de julio, a Spínola), y otros corresponsales.
 - *Recibe:* el **[conde de Gondomar](https://es.wikipedia.org/wiki/Diego_Sarmiento_de_Acu%C3%B1a)**, Diego Sarmiento de Acuña, embajador en Londres; la copia de la carta del 5 de agosto va dirigida a **[Felipe III](https://es.wikipedia.org/wiki/Felipe_III_de_Espa%C3%B1a)**.
 - *Se menciona a:* **[Jacobo I](https://es.wikipedia.org/wiki/Jacobo_I_de_Inglaterra_y_VI_de_Escocia)** de Inglaterra; su yerno **[Federico V](https://es.wikipedia.org/wiki/Federico_V_del_Palatinado)**, el elector palatino; «Sus Altezas», el **[archiduque Alberto](https://es.wikipedia.org/wiki/Alberto_de_Austria)** e **[Isabel Clara Eugenia](https://es.wikipedia.org/wiki/Isabel_Clara_Eugenia_de_Austria)**; y el **[duque Maximiliano de Baviera](https://es.wikipedia.org/wiki/Maximiliano_I_de_Baviera)**, jefe de la Liga Católica.
 
@@ -147,6 +147,30 @@ corregido):
 *In English.* Spínola tells Gondomar that his men were to gather at Koblenz by 18 August, and that the Duke of Bavaria had agreed to attack the
 Protestants at the same time. Bavaria has now made peace with them, so their whole army will gather in the Palatinate, against him.
 
+### El conde de Bucquoy a Spínola, 8 de julio de 1620 (vistas 159 a 161)
+
+Spínola mandó a Gondomar una copia con su carta. Entera, con lo claro y lo cifrado, está en [`lectura_bucquoy_1620.md`](lectura_bucquoy_1620.md). Lo cifrado
+(inferido; entre corchetes, lo que está en claro, lo repuesto y lo corregido):
+
+> [El Duque de Babiera es príncipe tan puntual] que nunca a[ca]ua de componer y aiustar sus disinios. Otros no echan a esto su dilación, aunque [Su]
+> Magestad Cesaria de palabra, pero por persona mui confidente, me manda esté seguro que todo irá bien; pero desto aún no veo effecto.
+>
+> [El mayor mal que nos puede venir es] de esa parte de Ungría. Y mientras los de aquel reino están en su dieta, si uiesen prosperar las armas de [Su]
+> Magestad Cesárea, pienso andarían con la brida en la mano. Y los socorros que prometen tan a priesa ahora se encaminarían con más tardança. Pero a todo
+> [da]mos lugar con la nuestra, y plegue a Dios que no sea con mucho interés y daño.
+>
+> [En fin, no faltan] por acá traidores, pero el castigo que merecen.
+>
+> [Dame cuydado] la uilla de Crems (que es nuestro paso del Danuuio). [Su] Magestad Cesaria quiere que tenga el ojo a Uiena hasta que las cosas tengan
+> meior encaminamiento.
+
+- **Bucquoy manda el ejército del Emperador en Austria** y espera una ayuda que no llega. Baviera acababa de firmar el tratado de Ulm, y él aún no lo
+  sabía: lo cuenta como un «disparate» del enemigo.
+- **Krems** es una villa a orillas del Danubio, aguas arriba de Viena.
+
+*In English.* Bucquoy, who commands the Emperor's army in Austria, complains to Spínola that Bavaria never settles his plans. He fears an attack from
+Hungary, says there are traitors who go unpunished, and is anxious about Krems, his crossing of the Danube, while the Emperor wants him to watch Vienna.
+
 <!-- clave -->
 ## La clave y el sistema de cifrado
 
@@ -179,7 +203,9 @@ palabras que la nuestra solo tenía a trozos. No reproducimos su tabla; la citam
   71 = hereges.
 - **Grupos de letras que valen una palabra:** tra = duque, mu = Baviera, sul = embaxador, sil = effecto, sal = enemigos, zu = católico.
 - **Una raya o cruz** cambia a veces el valor: 4 con raya = l; q con raya debajo = s; «A» con un travesaño = h, con dos = de; y con un 7 debajo = ll.
-- **Números con una «x» o varias cruces encima** (76, 79, 96): no valen nada; marcan el principio o el fin de un trozo en cifra.
+- **Una cruz detrás de un signo-palabra** le pone el final en *-a*: *otro* y *otra*, *camino* y *camina*, *imperio* e *imperia-l* (inferido; encaja en 22 de los
+  25 signos-palabra con cruz, [lista](resultados/cruz_forma_en_a_v1.txt)).
+- **Números con una «x» o varias cruces encima** (76, 77, 79, 96): no valen nada; marcan el principio o el fin de un trozo en cifra.
 
 **Los grupos más frecuentes**:
 
@@ -196,6 +222,20 @@ se copia. Las versiones anteriores ([v1](resultados/tabla_gondomar_v1.tsv), [v2]
 <!-- /clave -->
 
 ## Cambios recientes y conclusiones
+
+### La carta del conde de Bucquoy, entera, y lo que hace la cruz · 29 de diciembre de 2026, noche
+
+![Tres renglones en cifra con su lectura en rojo, «la villa de Crems (que es nuestro paso del Danuvio)»; otros dos, «por acá traidores, pero el castigo que»; y tres signos ampliados con una cruz detrás](docs/img/carta_bucquoy_1620.jpg)
+
+*Lo que preocupa a Bucquoy, los traidores y tres palabras con una cruz detrás. Foto: Biblioteca Nacional de España, MSS/18421, vistas 159, 160 y 161,
+CC BY 4.0; recortada y anotada.*
+
+- **Los cuatro trozos que quedaban sin glosa se leen enteros** ([`lectura_bucquoy_1620.md`](lectura_bucquoy_1620.md)). Son de la copia de una carta del conde de
+  Bucquoy a Spínola, del 8 de julio de 1620. De sus 139 palabras cifradas, 137 salen letra por letra; con 1000 claves barajadas, 44 como mucho.
+- **Qué cuenta.** Baviera no acaba de decidirse, el peligro viene de Hungría, hay traidores sin castigo y Krems está en riesgo.
+- **La cruz pone la palabra en *-a*.** *Otro* pasa a *otra*, *camino* a *camina* e *imperio* a *imperia-l*. Encaja en 22 de los 25 signos-palabra con cruz.
+- **Las dos «A», confirmadas.** Los lectores separaron las dos formas antes de leer: aciertan seis de seis.
+- **Es edición, no una prueba sellada.** No hemos encontrado ninguna edición ni lectura anterior ([límites](lectura_bucquoy_1620.md#límites)).
 
 ### Una carta de Spínola, entera, y partida en dos en el tomo · 29 de diciembre de 2026, noche
 
@@ -307,7 +347,7 @@ Detalle, predicciones selladas y límites en [`informe_gondomar.md`](informe_gon
   no conocían la clave ni la predicción. Pueden compartir errores. En dos vistas se vieron de refilón palabras sueltas de la
   glosa antes de acabar de copiar la cifra; está anotado.
 - **La medida es parcial.** Cuenta las letras de la glosa que salen en orden en la lectura; no dice que la lectura sea limpia.
-- **Las lecturas de las cartas del 21 y del 22 de julio son edición:** no tienen glosa ni traducción con que cotejarse.
+- **Las lecturas de las cartas del 8, el 21 y el 22 de julio son edición:** no tienen glosa ni traducción con que cotejarse.
 - **La lectura comentada casa con la clave.** De las letras que van sin corchetes, el 96 % (177-178) y el 100 % (152-153) están en la
   salida literal con que se leyó cada bloque.
 - **Búsqueda de lecturas anteriores.** La clave de esta *cifra general* la publicó Rodríguez Gómez (2022), a partir de una carta del conde de Oñate; nos la señalaron los responsables de Cyphersolver el 28 de diciembre de 2026. El tomo no está en el catálogo de Cyphersolver (comprobado el 27 de diciembre de 2026). No
@@ -335,6 +375,8 @@ python3 -I analisis/clave_combinada.py . v2
 python3 -I analisis/prueba_signos_palabra.py . comprobar
 python3 -I analisis/tabla_gondomar_v3.py .
 python3 -I analisis/leer_carta_spinola_1620.py .
+python3 -I analisis/leer_carta_bucquoy_1620.py .
+python3 -I analisis/cruz_forma_en_a.py .
 ```
 
 ## Licencia y créditos

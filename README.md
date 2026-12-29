@@ -7,9 +7,9 @@
 > **Status:**
 > - **The key of the time has been rebuilt and passed three tests**, with the prediction sealed before looking.
 > - **Most of the ciphers in the volume were already read by Gondomar's secretariat**: their decipherment is written in the margin.
-> - **We have read three letters that have no gloss.** For Bedmar's to the King, of 5 August, the volume holds the translation of the time, which
+> - **We have read four letters that have no gloss.** For Bedmar's to the King, of 5 August, the volume holds the translation of the time, which
 >   confirms the reading. Of Bedmar's to Gondomar, of 21 July, we read 98 of its 100 ciphered words. Ambrogio Spínola's to Gondomar, of 22
->   July, can be read whole. These two have no translation.
+>   July, and the Count of Bucquoy's to Spínola, of 8 July, can be read whole. These three have no translation.
 > - **The key was already in print** (Rodríguez Gómez, *Avisos* 98, 2022), rebuilt from another letter; we found it after our own. We have found no earlier reading of these letters. Reported to Cyphersolver: [notice 4580](https://github.com/dbourdeau/cyphersolver/issues/4580); it has an entry there, [`bedmar1620`](https://github.com/dbourdeau/cyphersolver/tree/main/targets/bedmar1620).
 >   **Still to come:** review by an expert.
 
@@ -54,10 +54,10 @@ in clear. Photo: Biblioteca Nacional de España, MSS/18421, view 178, CC BY 4.0;
 - **The values of rare groups.** Of the 378 different signs in table v3, 172 are firm: seen three times or more, with the same value in at
   least half of the cases.
 - **Two signs in the letter of 21 July:** underlined 22 and *sel*. We have a conjecture for each, not a reading.
-- **What the unglossed cipher on views 159 to 161 says.** It is the copy of a letter from the Count of Bucquoy to Spínola, with four stretches still
-  unread. There may be more unglossed cipher in the volume.
+- **Whether there is more unglossed cipher in the volume.** Of what we know of, no stretch is left unread, but we have not copied every view.
 - **How much the transcription errs.** Nearly all of it was made by a single reader, a Claude model. The letter of 21 July has two readers,
-  both Claude models: they agree on 205 of 207 signs. So does the one of 22 July: 330 of 339.
+  both Claude models: they agree on 205 of 207 signs. So do the one of 22 July, 330 of 339, and the
+  one of 8 July, 332 of 336.
 
 <!-- contexto -->
 ## Historical context and people
@@ -75,7 +75,7 @@ in clear. Photo: Biblioteca Nacional de España, MSS/18421, view 178, CC BY 4.0;
 </tr>
 </table>
 
-- *Writer:* the **[Marquis of Bedmar](https://en.wikipedia.org/wiki/Alfonso_de_la_Cueva,_1st_Marquess_of_Bedmar)**, Alonso de la Cueva, Philip III's ambassador to the Archdukes in Brussels; **[Ambrogio Spinola](https://en.wikipedia.org/wiki/Ambrogio_Spinola)**, who commands the army (the letter of 22 July), and other correspondents.
+- *Writer:* the **[Marquis of Bedmar](https://en.wikipedia.org/wiki/Alfonso_de_la_Cueva,_1st_Marquess_of_Bedmar)**, Alonso de la Cueva, Philip III's ambassador to the Archdukes in Brussels; **[Ambrogio Spinola](https://en.wikipedia.org/wiki/Ambrogio_Spinola)**, who commands the army (the letter of 22 July); the **[Count of Bucquoy](https://en.wikipedia.org/wiki/Charles_Bonaventure_de_Longueval,_2nd_Count_of_Bucquoy)**, who commands the Emperor's in Austria (the one of 8 July, to Spinola), and other correspondents.
 - *Recipient:* the **[Count of Gondomar](https://en.wikipedia.org/wiki/Diego_Sarmiento_de_Acu%C3%B1a,_1st_Count_of_Gondomar)**, Diego Sarmiento de Acuña, ambassador in London; the copy of the letter of 5 August is addressed to **[Philip III](https://en.wikipedia.org/wiki/Philip_III_of_Spain)**.
 - *Mentioned:* **[James I](https://en.wikipedia.org/wiki/James_VI_and_I)** of England; his son-in-law **[Frederick V](https://en.wikipedia.org/wiki/Frederick_V_of_the_Palatinate)**, the Elector Palatine; “Their Highnesses”, **[Archduke Albert](https://en.wikipedia.org/wiki/Albert_VII_of_Austria)** and **[Isabella Clara Eugenia](https://en.wikipedia.org/wiki/Isabella_Clara_Eugenia)**; and **[Maximilian of Bavaria](https://en.wikipedia.org/wiki/Maximilian_I,_Elector_of_Bavaria)**, head of the Catholic League.
 
@@ -148,6 +148,31 @@ corrections):
 *En español.* Spínola cuenta a Gondomar que su gente se iba a reunir en Coblenza el 18 de agosto, y que el duque de Baviera había concertado atacar a los
 protestantes a la vez. Baviera acaba de hacer las paces con ellos, así que todo su ejército se juntará en el Palatinado, contra él.
 
+### The Count of Bucquoy to Spínola, 8 July 1620 (views 159 to 161)
+
+Spínola sent Gondomar a copy with his own letter. The whole of it, clear and ciphered, is in
+[`lectura_bucquoy_1620.md`](lectura_bucquoy_1620.md#in-english). The ciphered part (inferred; brackets hold what is in clear, supplied or corrected):
+
+> “[The Duke of Bavaria is so punctual a prince] that he never fini[sh]es composing and adjusting his designs. Others do not put their delay down to this,
+> although [His] Imperial Majesty, by word of mouth, but through a very trusted person, tells me to be sure that all will go well; but of this I still see
+> no effect.
+>
+> [The greatest harm that can come to us is] from that side, from Hungary. And while the people of that kingdom are at their Diet, if they saw the arms of
+> [His] Imperial Majesty prosper, I think they would go with the bridle in their hand. And the help they so hastily promise now would set out more slowly.
+> But we [gi]ve room for everything with our own slowness, and please God it may not be at great cost and harm.
+>
+> [In short, there is no lack] of traitors here, only of the punishment they deserve.
+>
+> [I am anxious about] the town of Krems (which is our crossing of the Danube). [His] Imperial Majesty wants me to keep an eye on Vienna until things are
+> better set on their way.”
+
+- **Bucquoy commands the Emperor's army in Austria** and is waiting for help that does not come. Bavaria had just signed the Treaty of Ulm, and he did not
+  know it yet: he reports it as “nonsense” spread by the enemy.
+- **Krems** is a town on the Danube, upstream from Vienna.
+
+*En español.* Bucquoy, que manda el ejército del Emperador en Austria, se queja a Spínola de que Baviera nunca acaba de fijar sus planes. Teme un ataque
+desde Hungría, dice que hay traidores sin castigo y le preocupa Krems, su paso del Danubio, mientras el Emperador quiere que vigile Viena.
+
 <!-- clave -->
 ## The key and the cipher system
 
@@ -183,7 +208,9 @@ fragments. We do not reproduce his table; we cite it. Details in [`informe_gondo
   sal = enemigos (enemies), zu = católico (Catholic).
 - **A stroke or cross** sometimes changes the value: 4 with a stroke = l; q with a stroke below = s; “A” with one crossbar = h, with two = de; y with a 7
   below = ll.
-- **Numbers with an “x” or several crosses above** (76, 79, 96) stand for nothing; they mark the beginning or the end of a ciphered stretch.
+- **A cross after a word sign** gives it the ending *-a*: *otro* and *otra* (other), *camino* (road) and *camina* (walks), *imperio* (empire) and *imperia-l*
+  (inferred; it fits 22 of the 25 word signs with a cross, [list](resultados/cruz_forma_en_a_v1.txt)).
+- **Numbers with an “x” or several crosses above** (76, 77, 79, 96) stand for nothing; they mark the beginning or the end of a ciphered stretch.
 
 **The most frequent groups**:
 
@@ -200,6 +227,22 @@ does not copy it. The earlier versions ([v1](resultados/tabla_gondomar_v1.tsv), 
 <!-- /clave -->
 
 ## Recent changes and conclusions
+
+### The Count of Bucquoy's letter, whole, and what the cross does · 29 December 2026, night
+
+![Three lines in cipher with their reading in red, “la villa de Crems (que es nuestro paso del Danuvio)”; two more, “por acá traidores, pero el castigo que”; and three enlarged signs with a cross after them](docs/img/carta_bucquoy_1620.jpg)
+
+*What worries Bucquoy, the traitors, and three words with a cross after them. Photo: Biblioteca Nacional de España, MSS/18421, views 159, 160 and 161,
+CC BY 4.0; cropped and annotated.*
+
+- **The four stretches still without a gloss can be read whole** ([`lectura_bucquoy_1620.md`](lectura_bucquoy_1620.md#in-english)). They belong to the copy of
+  a letter from the Count of Bucquoy to Spínola, of 8 July 1620. Of its 139 ciphered words, 137 come out letter for letter; with 1000 shuffled keys, 44 at
+  most.
+- **What it says.** Bavaria never makes up his mind, the danger comes from Hungary, there are traitors unpunished, and Krems is at risk.
+- **The cross puts the word in *-a*.** *Otro* becomes *otra*, *camino* becomes *camina*, and *imperio*, *imperia-l*. It fits 22 of the 25 word signs with a
+  cross.
+- **The two “A”s, confirmed.** The readers told the two shapes apart before anything was read: six out of six are right.
+- **This is editing, not a sealed test.** We have found no earlier edition or reading ([limits](lectura_bucquoy_1620.md#limits)).
 
 ### A letter from Spínola, whole, and split in two in the volume · 29 December 2026, night
 
@@ -311,7 +354,7 @@ Details, sealed predictions and limits in [`informe_gondomar.md`](informe_gondom
   knew neither the key nor the prediction. They may share errors. On two views a few words of the gloss were glimpsed before
   the cipher was fully copied; this is recorded.
 - **The measure is partial.** It counts the gloss letters that appear in order in the reading; it does not say the reading is clean.
-- **The readings of the letters of 21 and 22 July are editorial:** they have no gloss or translation to check them against.
+- **The readings of the letters of 8, 21 and 22 July are editorial:** they have no gloss or translation to check them against.
 - **The commented reading matches the key.** Of the letters outside brackets, 96% (177-178) and 100% (152-153) are in the literal output
   each block was read from.
 - **Search for earlier readings.** The key of this *cifra general* was published by Rodríguez Gómez (2022), from a letter of the Count of Oñate; we learnt of it from the Cyphersolver maintainers on 28 December 2026. The volume is not in the Cyphersolver catalogue (checked on 27 December 2026). We have found no
@@ -339,6 +382,8 @@ python3 -I analisis/clave_combinada.py . v2
 python3 -I analisis/prueba_signos_palabra.py . comprobar
 python3 -I analisis/tabla_gondomar_v3.py .
 python3 -I analisis/leer_carta_spinola_1620.py .
+python3 -I analisis/leer_carta_bucquoy_1620.py .
+python3 -I analisis/cruz_forma_en_a.py .
 ```
 
 ## Licence and credits

@@ -345,3 +345,24 @@ de la vista 152.
 - **Edición anterior.** Ninguna encontrada en una búsqueda en internet. NO VERIFICADO: A. Retortillo Atienza, «El ejército de Ambrosio Spínola en el Palatinado,
   1620» (la página que lo sirve bloquea el acceso automático). NO VERIFICADO que el ejército llegara a Coblenza el 18 de agosto.
 - **Enviado a Cyphersolver** con permiso: https://github.com/dbourdeau/cyphersolver/issues/4580#issuecomment-8195063082.
+
+## La carta del conde de Bucquoy del 8 de julio de 1620 (2026-12-29; edición, no prueba)
+
+**De dónde sale.** De los cuatro trozos sin glosa de las vistas 159 a 161. Página para el lector: [`lectura_bucquoy_1620.md`](lectura_bucquoy_1620.md).
+
+- **Qué es** (comprobado): copia de una carta del conde de Bucquoy a Ambrosio Spínola, «Graueneck», 8 de julio de 1620; ff. 156r-158r, con el título al dorso
+  (vista 163). Iba con la carta de Spínola a Gondomar del 22 de julio.
+- **Copias.** Dos lectores; la primera se guardó antes de probar la clave y la segunda es a ciegas. Iguales 332 de 336 signos. Consenso y motivos en
+  `resultados/sin_glosa_159_161_consenso.txt`. Un signo (*ja*, no *za*) se decidió en la foto después de probar la tabla; queda dicho.
+- **Lectura** (`analisis/leer_carta_bucquoy_1620.py`, semilla 20319159 → `resultados/lectura_159_161_v1.txt`; repetida, sale igual). Tabla v3 sin cambios. De 334
+  signos, 301 con valor visto en nuestros pares (270 también en el artículo), 9 solo en el artículo y 24 leídos aparte, con su motivo.
+- **Medida.** 137 de 139 palabras letra por letra y en orden (123 sin los leídos aparte); 1000 claves barajadas: mediana 32, p99 41, máximo 44. La lectura se
+  propuso mirando la salida de la clave: la medida dice que la sigue, no que sea una prueba sellada.
+- **Las dos «A»:** 6 de 6, con las formas copiadas antes de leer. Con la carta de Spínola, 16 de 16. Las demás cartas del tomo siguen sin repasar.
+- **La cruz detrás de un signo-palabra** (`analisis/cruz_forma_en_a.py` → `resultados/cruz_forma_en_a_v1.txt`): da la forma en *-a* en 22 de 25 signos, 45 de 47
+  veces con la palabra en la glosa de su trozo. No encajan *quir* (conformidad) ni *ti* (comen-); *da* está sin decidir. Es una observación sobre los pares ya
+  vistos (inferido). Una prueba de verdad pediría vistas con glosa sin copiar.
+- **Errores del secretario** (inferido): 82 por 87 en *acaua* y 87 por 82 en *damos*. Los números están claros en la foto.
+- **Dudas:** «otros no echan a esto su dilación»; la marca pegada a 178 (*reino*); en claro, «an dado por [·]» y «desuir».
+- **Edición anterior.** Ninguna encontrada en dos búsquedas en internet. NO VERIFICADO: A. Retortillo Atienza (véase el apartado anterior).
+- **Rectificación del inventario.** Ya no conocemos ningún trozo sin glosa por leer. No se han copiado todas las vistas.

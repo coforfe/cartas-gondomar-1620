@@ -1,0 +1,41 @@
+# Vistas 159, 160 y 161 (ff. 156r, 156v y 157v). Copia de la carta del conde de Bucquoy a Ambrosio Spínola, Graveneck, 8 de julio de 1620.
+# Primer lector. Copiado de la foto ampliada antes de probar la clave en estos renglones. No se corrige; las decisiones van en el consenso.
+# A = un travesaño; A= = dos. v = v con lazos cruzada por una raya. V = v redonda sin raya. TRI = triángulo con la punta abajo; TRIUP, arriba.
+# ^ = rasgo encima parecido a una r o v pequeña; ^x = una x; ^+++ = raya con tres trazos. zin= : la raya va encima. y_ : un 7 debajo.
+C 159a 77^x zen us t 9^x 87 10 82 29 12 A= 91 V
+C 159a for es q 60 13 99 75 gan q fun q_ 91^+++ fan^x TRI^x
+C 159a 84 fin is 74 142^ q_ os 67_+ t 10 72 gon fun
+C 159a cos ce 401 88 fan sin 13 A= far y 10 m san
+C 159a cer 24 {cor} 169^ 125^ 91 t sir 83 t gen 94 128^ 72 gen
+C 159a fen xur son zen gon 85 60 san za cer 24 83 q_
+C 159a gon 10 29 t os 29 15 24 sil ,
+C 159b A= 16 fan car gen 83 441 60
+C 159b 95 15 t 3 san q_ y 74 A= 12 zen y 178^t 72
+C 159b gan t 15 t fun 84 16 gan fin 29 18 16 fen t
+C 159b f san q_ cer 12 q y 71 13 q 93 TRI 83 401 88
+C 159b fan sen 13 fir 16 t fon 12 t 82 sin 13 v
+C 159b 91 t y 12 m sin 82 16 t 4t 12 93 os , 60
+C 160a y 74 410 q_ zen f son 94 gen t
+C 160a gan v 10 TRIUP sin 16 fan 10 A 24 san
+C 160a fen 16 t za+ sin 12 t 91 t 93 q_ gan K
+C 160a 82 t 80 12 cer 24 12 gon 85 87 96 q_
+C 160a 109^ 91 t y 12 130^+ 60 f y 16 xur 16 12
+C 160a PHI zen os fen 10 91 t 124^ 99 t gen sen q_
+C 160a 60 cis , 79^x ,
+C 160b 76^ cor 12 87
+C 160b 4 san 60 85 sen q_ , cer 24 16 y no zen
+C 160b 94 sen 88 t , &
+C 161a 79^x y 12 29 18 y_ 12 A= H sen V TRI
+C 161a ( zen 72 130^ far fon 83 y 82 us
+C 161a 28 18 24 401 88 fan sin 12 zin= : 16 se<n>
+C 161a zen gen t xar 15 y 24 99 25 13 29 18
+C 161a 16 as D 71 gan zin y 71 91 fan q_
+C 161a gen t xar t 94 90 24 q 16 t za+ 95
+C 161a 16 t gon , 96^x &
+# 159a, renglón 1: el 9 con la x encima va solo, separado del 87. Renglón 2: la última es un triángulo con la punta abajo y una x encima.
+# 159a, renglón 5: «cor» está escrito encima, con una llamada (^) tras el 24.
+# 159b, renglón 1: 441, con los dos cuatros y el 1 cruzados por la misma raya. Renglón 2: tras 178^ hay una t pequeña pegada, o una cruz.
+# 159b, renglón 4: «san», con la a abierta por arriba; podría ser «son».
+# 160a, renglón 6: círculo cruzado por una cruz, con un palo hacia abajo. El 124 lleva el rasgo pegado al 2.
+# 160b: «no» parece la palabra corriente.
+# 161a, renglón 2: paréntesis que se abre y no se cierra. Renglón 3: tras zin= hay dos puntos.

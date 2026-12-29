@@ -1,0 +1,70 @@
+# BNE MSS/18421, vistas 159 (pag. derecha), 160 (pag. izquierda) y 161 (pag. izquierda). Copia de los renglones en cifra.
+# SEGUNDO LECTOR, a ciegas. Hecho solo con las tres fotos y recortes ampliados de ellas; sin mirar otra lectura, tabla ni clave.
+# Recortes propios, sacados de las tres fotos. En la carpeta bucquoy habia ademas seis recortes det_*.png que no estaban en el encargo: se vio su nombre al listarla, no se abrieron.
+# Un renglon del manuscrito = un renglon C. Numeracion de las notas: trozo.renglon (159a.1 = primer renglon del trozo 159a).
+# SIG = signo de rasgo largo que no encaja en las convenciones (ver notas 160b.3 y 161a.7).
+C 159a 77^x zen us t 9^x 87 10 82 29 12 A= 91 v
+C 159a for es q 60 13 99 75 gan q fun q_ 91^+++ fan^x TRI^x
+C 159a 84 fin is 74 142^r q_ os 67_+ t 10 72 gon fun
+C 159a cos ce 401 88 fan sin 13 A= far y 10 m san
+C 159a cer 24 {cor} 169^r 125^r 91 t sir 83 t gen 94 128^r 72 gen
+C 159a fen xur son zen gon 85 60 san za cer 24 83 q_
+C 159a gon 10 29 t os 29 15 24 sil? ,
+C 159b A= 16 fan car gen 83 441 60
+C 159b 95 15 t 3 san q_ y 74 A= 12 zen y 178^r+? 72
+C 159b gan t 15 t fun 84 16 gan fin 29 18 16 fen t
+C 159b f son? q_ cer 12 q y 71 13 q 93 TRI 83 401 88
+C 159b fan sen 13 fir 16 t fon 12 t 82 sin 13 v+
+C 159b 91 t y 12 m sin 82 16 t 4t 12 93 os , 60
+C 160a y 74 410 q_ zen f son 94 gen t
+C 160a gan v+ 10 TRIUP sin 16 fan 10 A 24 san
+C 160a fen 16 t za+ sin 12 t 91 t 93 q_ gan K
+C 160a 82 t 80 12 cer 24 12 gon 85 87 96? q_
+C 160a 109^r 91 t y 12 130^r+ 60 f y 16 xur 16 12
+C 160a PHI zen os fen 10 91 t 124^r 99 t gen sen q_
+C 160a 60 cis , 79^x ,
+C 160b 76^r cor 12 87
+C 160b 4 san 60 85 sen q_ , cer 24 16 y no zen
+C 160b 94 sen 88 t , SIG?
+C 161a 79^x y 12 29 18 y_ 12 A= H sen v TRI
+C 161a ( zen 72 130^r far fon 83 y 82 us
+C 161a 28 18 24 401 88 fan sin 12 zin : 16 sen?
+C 161a zen gen t xar 15 y 24 99 25 13 29 18
+C 161a 16 as D 71 gan zin y 71 91 fan q_
+C 161a gen t xar t 94 90 24 q 16 t za+ 95
+C 161a 16 t gon , 96^x SIG?
+# NOTAS
+# General: 159a ocupa 7 renglones (el primero empieza tras «tan puntual», el ultimo acaba en la coma antes de «Vanse nos»).
+# General: q simple lleva casi siempre un remate corto al final de la cola, solo hacia la derecha; no cruza la cola. q_ tiene una raya larga que cruza la cola a media altura. Se distinguen bien.
+# General: el 4 suele tener el pie curvado a la derecha; no se ha contado como rasgo añadido. El unico 4t es el de 159b.6.
+# General: la i de sin, fir, zin lleva a veces una rayita en vez de punto (159b.5 fir y sin; 160a.2 sin; 161a.3 sin y zin; 161a.5 zin). Se toma por el punto de la i, no por marca de cifra.
+# General: el rasgo ^r es como una r o v pequeña con el brazo izquierdo largo; siempre la misma forma.
+# 159a.1: 77^x: x sobre los dos sietes, con el brazo izquierdo alargado. 9^x: la x es mas pequeña y gruesa; el signo de abajo es un 9 (alternativa menos probable: q). A= con dos travesaños. v = U o v grande, abierta, sin lazo a la izquierda.
+# 159a.2: tras «es» y antes de q hay dos o tres puntitos, parecen salpicaduras. 91^+++: raya cruzada por tres trazos. fan^x: la x empieza con un lazo que se enreda con la punta de la f. TRI^x: v cerrada arriba por una raya que sobresale a la derecha (triangulo con la punta abajo) y encima una x; alternativa: v^ con x. La mancha bajo 60 es tinta caida, no un signo.
+# 159a.3: 67_+: raya recta debajo de 67 y cruz + detras, al pie del 7. La n final de fun esta empastada.
+# 159a.4: A= con dos travesaños, el inferior y el superior muy juntos. m: tres palos y rasgo final (alternativa: in, ni).
+# 159a.5: {cor} esta escrito entre renglones, sobre el 24, con una llamada (^) al pie, detras del 24 y antes de 169. Hay una mancha encima del 4 de 24. La raya parda que sale del 9 de 169 es del otro lado del papel. sir: la ultima letra es r o v, no n.
+# 159a.6: el remate largo del 6 de 60 acaba en dos trazos cortos sobre el 0 y hay puntitos: parece la pluma abierta, no una marca. za: la z hace un lazo abajo, distinta de la z de zen, sin cruz + detras.
+# 159a.7: la t tras 29 es mas alta y gruesa que otras. sil?: s, un palo corto sin punto (i; quiza r) y una l alta con gancho arriba a la izquierda (quiza una z sin lazo o una t). Sigue una coma.
+# 159b.1: A= con dos travesaños. 441: los tres numeros van unidos por una raya; el segundo 4 y el 1 son mas gruesos, quiza repasados.
+# 159b.2: 3 suelto. Mancha delante de 74 (no signo). A= con dos travesaños. 178^r+?: pegado al 8 hay un palo fino cruzado por DOS rayas horizontales, parecido a una t con doble travesaño; alternativas: 178^r t, o 178^r con un signo propio de doble cruz. No es igual que la + de 67_+ y 130^r+.
+# 159b.4: son?: o abierta arriba y ligada a la n (alternativa: san). TRI: triangulo pequeño cerrado, punta abajo, con la raya de arriba alargada a los dos lados; sin marca encima.
+# 159b.5: fon: o ligada por arriba a la n (alternativa poco probable: fan). v+: v con dos lazos altos cruzada por una raya horizontal.
+# 159b.6: 4t: 4 con un segundo palo de pie curvo, los dos cruzados por la misma raya. Acaba la pagina en 60.
+# 160a.1: la t final tiene un trazo de entrada a la izquierda y raya larga; parece t. La e de zen esta empastada.
+# 160a.2: v+: v con dos lazos cruzada por una raya. TRIUP: triangulo cerrado, punta arriba, trazo grueso abajo y a la derecha. A con UN solo travesaño, a diferencia de todas las demas.
+# 160a.3: za+: cruz + detras de la a, al pie. K: palo con dos brazos; el de arriba lo cruza (K o k).
+# 160a.4: 96?: el 6 esta reescrito con tinta muy gruesa sobre otro numero que no se distingue; lo que queda a la vista es un 6.
+# 160a.5: el primer 1 de 109 es muy grueso. 130^r+: + detras del 0.
+# 160a.6: PHI: ovalo cruzado por un palo vertical que baja y acaba en una base corta; dentro tiene ademas una raya horizontal (cruz dentro del circulo). 124^r: la r toca el 2, que queda empastado; 2 casi seguro. La q_ final llega al margen interior, pero se ve entera.
+# 160a.7: 79^x: x con el brazo izquierdo largo; el primer numero es un 7 (sin base, no 2). El ultimo trazo es una raya inclinada gruesa, algo mas alta que una coma normal: coma o punto y raya de final; alternativa menos probable: un 1 (791^x).
+# 160b.1: empieza tras «en fin no faltan,»; esa coma es del texto corriente y no se copia. 76^r: el 7 cruza sobre tinta traspasada del otro lado.
+# 160b.2: no: n y o, sin marca; copiado tal cual. La coma tras q_ es clara.
+# 160b.3: SIG?: trazo fino que baja desde arriba a la derecha, hace un lazo alargado a la izquierda, vuelve a la derecha y baja con un trazo muy grueso acabado en gancho. Alternativas: q grande, h, o un rasgo de cierre. Muy parecido al de 161a.7.
+# 161a.1: y_: debajo de la y hay un 7 pequeño cruzado por una raya (7 con travesaño), en lugar de raya recta. A= con dos travesaños. H: trazo curvo grande a la izquierda, unido por una raya a una c o e a la derecha, con punta gruesa (alternativas: He, ze, x grande). v con un lazo o gancho a la izquierda, no cruzada. TRI: triangulo pequeño, punta abajo, raya superior alargada; sin marca encima.
+# 161a.2: parentesis de abrir grande antes de zen; no se ve el de cerrar. 72: el 7 es muy grueso y con pie corto (alternativa poco probable: 22).
+# 161a.3: : son dos puntos claros tras zin. sen?: el margen interior corta el ultimo trazo de la n.
+# 161a.4: 25: la cola de la z de zin, del renglon de arriba, toca el 2; con base clara, 25 y no 75. El 8 de 18 roza el margen interior, pero se lee.
+# 161a.5: D: circulo grande con un trazo diagonal dentro (D de lazo; alternativa: O u 0 cruzado por una diagonal). Los dos 71 tienen un 1 pequeño con pie, no 2.
+# 161a.6: la mancha entre q y 16 es tinta caida, no un signo. za+: cruz + pegada a la a, al pie.
+# 161a.7: 96^x: la marca es una x achatada con la raya de arriba muy larga (alternativa: ^ con raya encima). Hay una mancha pegada al 6. SIG?: lazo fino a la izquierda y palo grueso con gancho abajo a la derecha, como una h o una q abierta; mismo tipo que el de 160b.3; puede ser un rasgo de cierre.

@@ -16,7 +16,7 @@ Gondomar; lo nuevo de 177-178 es sobre todo el principio.
 **Corrección al inventario.** El inventario marcaba sin glosa las vistas 74, 88, 121 y 232, pero sí tienen glosa al margen. El 28 de
 diciembre dijimos que solo había bloques sin glosa en la 152 y en la 177-178. No es así (visto en las fotos el 29 de diciembre). Los de las vistas
 155 y 163 son de una carta de Spínola, ya leída: [`lectura_spinola_1620.md`](lectura_spinola_1620.md). En las vistas 159 a 161 hay otros cuatro, en la
-copia de una carta del conde de Bucquoy, sin leer. Puede haber más.
+copia de una carta del conde de Bucquoy, también leídos: [`lectura_bucquoy_1620.md`](lectura_bucquoy_1620.md). Puede haber más.
 
 ## Carta de Bedmar al Rey, 5 de agosto de 1620 (vistas 177 y 178)
 
