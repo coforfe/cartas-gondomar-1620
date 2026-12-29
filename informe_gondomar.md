@@ -320,3 +320,4 @@ de la vista 152.
 - **Edición anterior.** No hemos encontrado ninguna, ni de la carta ni del tomo, en cuatro búsquedas en internet. NO VERIFICADO si está en la
   *Correspondencia oficial de don Diego Sarmiento de Acuña* (ed. A. Ballesteros, 1936-1945) o en A. J. Loomie, *Spain and the Jacobean Catholics*, II.
 - **Rectificación del inventario.** Dijimos que solo había cifra sin glosa en la 152 y en la 177-178. La vista 155 tiene dos bloques más, sin leer.
+- **Respuesta en Cyphersolver** con permiso: https://github.com/dbourdeau/cyphersolver/issues/4580#issuecomment-8194392079.
