@@ -5,10 +5,10 @@
 **Part of the series [Letters in cipher, 1523-1690](https://github.com/coforfe/cartas-cifradas#carta-1620).**
 
 > **Status:**
-> - **The key of the time has been rebuilt and passed two tests**, with the prediction sealed before looking.
+> - **The key of the time has been rebuilt and passed three tests**, with the prediction sealed before looking.
 > - **Most of the ciphers in the volume were already read by Gondomar's secretariat**: their decipherment is written in the margin.
-> - **We have read two blocks that have no gloss.** One is a letter from Bedmar to the King whose period translation is in the same
->   volume and confirms the reading; the other cannot be checked.
+> - **We have read two letters from Bedmar that have no gloss.** For the one of 5 August, to the King, the volume holds the translation of
+>   the time, which confirms the reading. Of the one of 21 July, to Gondomar, we read 98 of its 100 ciphered words; it has no translation.
 > - **The key was already in print** (Rodríguez Gómez, *Avisos* 98, 2022), rebuilt from another letter; we found it after our own. We have found no earlier reading of these letters. Reported to Cyphersolver: [notice 4580](https://github.com/dbourdeau/cyphersolver/issues/4580); it has an entry there, [`bedmar1620`](https://github.com/dbourdeau/cyphersolver/tree/main/targets/bedmar1620).
 >   **Still to come:** review by an expert.
 
@@ -18,7 +18,7 @@
 
 ## Executive summary
 
-*Last updated: 28 December 2026.*
+*Last updated: 29 December 2026.*
 
 Diego Sarmiento de Acuña, **Count of Gondomar**, was Philip III's ambassador in London. In 1620 he received many letters from
 Brussels, nearly all from the **Marquis of Bedmar**, the king's ambassador to the Archdukes Albert and Isabella. The Biblioteca
@@ -42,16 +42,20 @@ in clear. Photo: Biblioteca Nacional de España, MSS/18421, view 178, CC BY 4.0;
   keys, 20% at most (p99).
 - **Test 2** (sealed): with more pairs, and reading each group with its most frequent value, it recovers 65% on five other set-aside
   views. Shuffled keys stay at 24%.
+- **Test 3** (sealed): with the pairs aligned again, and the printed key as a guide, 80% of the words come out whole on eleven set-aside
+  views. With the previous key, 71% did.
 - **Check against a translation of the time.** A letter from Bedmar to the King is entirely in cipher with no gloss, and its
   translation is two pages later. The key recovers 70% of its letters without having seen that text; shuffled keys, 19%.
 
 ### What we do not know
 
 - **Whether there is more than one key in the volume.** Bedmar's letters read worse than the King's.
-- **The values of rare groups.** Only 98 of the 301 groups in the key are firm. Whole words seen once or twice often fail: “Francia”
-  comes out as “uno”.
-- **Who wrote the block on view 152.** A marginal note seems to say “El Conde de Añober” (NOT VERIFIED).
-- **How much the transcription errs.** It was made by a single reader, a Claude model.
+- **The values of rare groups.** Of the 378 different signs in table v3, 172 are firm: seen three times or more, with the same value in at
+  least half of the cases.
+- **Two signs in the letter of 21 July:** underlined 22 and *sel*. We have a conjecture for each, not a reading.
+- **What the unglossed cipher on view 155 says.** It is still unread, and there may be more.
+- **How much the transcription errs.** Nearly all of it was made by a single reader, a Claude model. The letter of 21 July has two readers,
+  both Claude models: they agree on 205 of 207 signs.
 
 <!-- contexto -->
 ## Historical context and people
@@ -105,15 +109,23 @@ Full commented reading: [in English](lectura_sin_glosa.en.md) · [en español](l
 nuevo ejército no fuera contra el Palatinado. Él respondió que el Palatino se había rebelado sin causa contra el Emperador, y notó que
 los ingleses llamaban a Federico «el yerno del Rey», un término medio para no ofender al Emperador.
 
-### The foot of the letter on view 152 (summer 1620)
+### Bedmar to Gondomar, Brussels, 21 July 1620 (views 152 and 153)
 
-- **What the cipher says** (inferred; read with the printed key and ours, see [`lectura_152_v3.md`](lectura_152_v3.md)): the Duke
-  of Bavaria has made a peace with the heretics of Germany, the Union. Freed from Bavaria's forces, “which are all those of the
-  [League?]”, the Union's troops “will hasten to resist those of His Majesty, whereby the … will be much hindered”.
-- The clear text of the same letter speaks of “His Majesty's new army, which the Marquis Spínola is to take into the field”.
+The ciphered part, whole (inferred; brackets hold conjectures; the reasons are in [`lectura_152_v4.md`](lectura_152_v4.md#in-english)):
 
-*En español.* El duque de Baviera ha hecho una paz con los herejes de Alemania, la Unión; libres de las fuerzas de Baviera, las de la
-Unión «acudirán a resistir a las de Su Majestad», el nuevo ejército de Spínola. Esta lectura no se puede cotejar.
+> “Your Lordship will have understood how the Duke of Bavaria has made a kind of truce or peace with the heretics of Germany whom they call
+> ‘of the Union’, which will be a great [hindrance?] to the entry that His Majesty's new army was to make; because, being rid of the forces
+> of the Duke of Bavaria, which are all those of the Catholic League, they will hasten to resist those of His Majesty, whereby the
+> [undertaking?] will become much harder than was thought; and so it is already being looked into with great attention, to decide what is
+> most fitting.”
+
+- It is the news of the Treaty of Ulm, of 3 July 1620. No longer threatened by Bavaria, the German Protestants will be free to go against the
+  army Spínola is to take into the Palatinate.
+- Two other letters in the same volume tell of the agreement in clear (view 155, checked in the photo).
+
+*En español.* El duque de Baviera ha hecho «una forma de tregua o paz» con los protestantes alemanes de la Unión (el tratado de Ulm). Libres de
+las fuerzas de la Liga Católica, irán contra el nuevo ejército de Su Majestad, y la campaña de Spínola será mucho más difícil de lo que se
+pensaba.
 
 <!-- clave -->
 ## The key and the cipher system
@@ -142,7 +154,12 @@ fragments. We do not reproduce his table; we cite it. Details in [`informe_gondo
 - **One- and two-digit numbers** for letters and syllables, several for the same one: 10, 12 and 13 = a; 14, 16 and 17 = e; 22 and
   24 = o; 83 = de, 85 = do, 91 = co, 87 = ca, 72 = es, 71 = as, 74 = os.
 - **Three-digit numbers**, nearly always with a mark above, for words: 446 = venecianos (Venetians), 177 = rey (king), 188 = respuesta
-  (answer), 419 = Saboya (Savoy), 175 = qual (which), 171 = particularmente (particularly).
+  (answer), 419 = Saboya (Savoy), 175 = qual (which), 171 = particularmente (particularly), 420 = tregua (truce), 105 = liga (league),
+  170 = paz (peace), 435 = V.S. (Your Lordship), 401 = Su Majestad (His Majesty).
+- **Underlined numbers**, also for words: 13 = España (Spain), 16 = estado (state), 17 = execución (execution), 18 = exército (army),
+  23 = Francia (France), 36 = forma (form), 71 = hereges (heretics).
+- **Groups of letters that stand for a word:** tra = duque (duke), mu = Baviera (Bavaria), sul = embaxador (ambassador), sil = effecto (effect),
+  sal = enemigos (enemies), zu = católico (Catholic).
 - **A stroke or cross** sometimes changes the value: 4 with a stroke = l; q with a stroke below = s.
 
 **The most frequent groups**:
@@ -154,11 +171,32 @@ fragments. We do not reproduce his table; we cite it. Details in [`informe_gondo
 | zin | que | fen | se | 85 | do |
 | 24 | o | 91 | co | san | ra |
 
-The full key, with how often each group occurs and how reliable its value is, is in
-[`resultados/tabla_gondomar_v1.tsv`](resultados/tabla_gondomar_v1.tsv).
+The full key, with how often each sign occurs in our pairs and how many times with that value, is in
+[`resultados/tabla_gondomar_v3.tsv`](resultados/tabla_gondomar_v3.tsv). Where only the article gives the value, the table says “(artículo)” and
+does not copy it. The earlier versions ([v1](resultados/tabla_gondomar_v1.tsv), [v2](resultados/tabla_gondomar_v2.tsv)) are kept.
 <!-- /clave -->
 
 ## Recent changes and conclusions
+
+### The letter of 21 July, almost whole: 98 of 100 words · 29 December 2026
+
+![The last three lines of cipher in the letter, with their reading in red below, and the date and signature: “De Brusselas 21 de Julio 1620. El Marqués de Bedmar”](docs/img/carta_153_final.jpg)
+
+*The three lines on view 153 that we had missed, with their reading below, and the date and signature. Photo: Biblioteca Nacional de
+España, MSS/18421, view 153, CC BY 4.0; cropped and annotated.*
+
+- **The letter went on overleaf.** We thought the cipher ended on view 152. It has three more lines, the date and the signature: it is from the
+  Marquis of Bedmar, Brussels, 21 July 1620.
+- **The signs that stand for words, aligned again.** Cyphersolver asked for it. An underlined number or a group of letters may now stand for a
+  whole word, and Rodríguez Gómez's article serves as a guide.
+- **Test 3, sealed and passed.** On eleven views nobody had copied, the words that come out whole go from 71% to 80% (674 of 838). The
+  word signs are right 76% of the time; dealt out at random, 17% at most (p99).
+- **“Truce” was in another letter.** Sign 420, which we could not read, occurs on view 233 with its gloss: “la continuación de la tregua”.
+- **Two mistakes of ours, corrected.** We had read a group that is struck out, and copied two different triangles as one sign.
+- **Two signs remain unread.** We give a conjecture for each, marked as such.
+- **We have found no earlier edition or reading of the letter.** We could not look inside two printed collections that might include it
+  ([details](lectura_152_v4.md#in-english)).
+- **Another correction.** We said there were only two unglossed blocks. View 155 has two more, still unread.
 
 ### Three signs on view 152, corrected from the photo · 28 December 2026, night
 
@@ -217,6 +255,7 @@ España, MSS/18421, view 152, CC BY 4.0; cropped.*
 |:---:|:---|:---:|:---:|:---:|
 | 1 | Does the key from the glosses read five set-aside views? | Passed | 51% of the gloss; shuffled p99 20% | > shuffled p99 and ≥ 39% |
 | 2 | Does the enlarged key, read without nulls, read five other set-aside views better? | Passed | 65% against 48% for the test-1 key; shuffled p99 24% | > p99 and at least 5 points more |
+| 3 | Does the key with the word signs aligned again read eleven set-aside views better? | Passed | 80.4% of the words whole against 70.5% with the previous key; letters, 0.872 against 0.826; word signs, 76% (random p99 17%) | ≥ 5 points more; ≥ 0.02 more; ≥ 50% and > p99 |
 | — | Check of the 177-178 letter against its translation, key without view 171 (not sealed) | Matches | 70.2% of the translation; shuffled p99 18.7% | — |
 | — | The same letter with the printed key of Rodríguez Gómez (2022) where it gives a value, ours elsewhere (not sealed) | Matches | 81.3%; 213 of 342 words whole; shuffled p99 25.3% | — |
 
@@ -225,11 +264,12 @@ Details, sealed predictions and limits in [`informe_gondomar.md`](informe_gondom
 
 ## Limits
 
-- **A single reader.** All the transcription was made by a Claude model. On two views a few words of the gloss were glimpsed before
+- **Readers that are the same model.** All the transcription was made by Claude: nearly always a single reader and, in test 3, three readers who
+  knew neither the key nor the prediction. They may share errors. On two views a few words of the gloss were glimpsed before
   the cipher was fully copied; this is recorded.
 - **The measure is partial.** It counts the gloss letters that appear in order in the reading; it does not say the reading is clean.
-- **The reading of view 152 is editorial:** there is nothing to check it against.
-- **The commented reading matches the key.** Of the letters outside brackets, 96% (177-178) and 98% (152) are in the literal output
+- **The reading of the letter of 21 July is editorial:** it has no gloss or translation to check it against.
+- **The commented reading matches the key.** Of the letters outside brackets, 96% (177-178) and 100% (152-153) are in the literal output
   each block was read from.
 - **Search for earlier readings.** The key of this *cifra general* was published by Rodríguez Gómez (2022), from a letter of the Count of Oñate; we learnt of it from the Cyphersolver maintainers on 28 December 2026. The volume is not in the Cyphersolver catalogue (checked on 27 December 2026). We have found no
   earlier reading.
@@ -245,13 +285,16 @@ python3 -I analisis/prueba_tabla_glosas.py . comprobar
 python3 -I analisis/prueba_tabla_ampliada.py . comprobar
 python3 -I analisis/leer_sin_glosa.py . resultados/sin_glosa_v1.txt
 python3 -I analisis/cotejar_traduccion_sin171.py .
-python3 -I analisis/cotejo_lectura_gondomar_v2.py . lectura_sin_glosa.md v2
+python3 -I analisis/cotejo_lectura_gondomar_v2.py . lectura_sin_glosa.md v3
+python3 -I analisis/contar_carta_152_153.py .
 python3 -I analisis/tabla_gondomar.py .
 python3 -I analisis/tabla_gondomar_v2.py .
 python3 -I analisis/contar_palabras.py .
-# these two need a local copy of the printed key (not in this repository):
+# these need a local copy of the printed key (not in this repository):
 python3 -I analisis/cotejar_rodriguez2022.py .
 python3 -I analisis/clave_combinada.py . v2
+python3 -I analisis/prueba_signos_palabra.py . comprobar
+python3 -I analisis/tabla_gondomar_v3.py .
 ```
 
 ## Licence and credits

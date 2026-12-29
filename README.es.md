@@ -5,10 +5,10 @@
 **Parte de la serie [Cartas en clave, 1523-1690](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md#carta-1620).**
 
 > **Estado:**
-> - **La tabla de la época está reconstruida y probada dos veces**, con la predicción sellada antes de mirar.
+> - **La tabla de la época está reconstruida y probada tres veces**, con la predicción sellada antes de mirar.
 > - **La mayoría de las cifras del tomo ya las leyó la secretaría de Gondomar**: su descifrado va escrito al margen.
-> - **Hemos leído dos bloques que no tienen glosa.** Uno es una carta de Bedmar al Rey, cuya traducción de la época está en el mismo
->   tomo y confirma la lectura; el otro no tiene con qué cotejarse.
+> - **Hemos leído dos cartas de Bedmar que no tienen glosa.** De la del 5 de agosto, al Rey, está en el tomo la traducción de la época,
+>   que confirma la lectura. De la del 21 de julio, a Gondomar, leemos 98 de sus 100 palabras cifradas; no tiene traducción.
 > - **La clave ya estaba impresa** (Rodríguez Gómez, *Avisos* 98, 2022), sacada de otra carta; la conocimos después de sacar la nuestra. No hemos encontrado ninguna lectura anterior de estas cartas. Avisado en Cyphersolver: [aviso 4580](https://github.com/dbourdeau/cyphersolver/issues/4580); allí tiene ficha, [`bedmar1620`](https://github.com/dbourdeau/cyphersolver/tree/main/targets/bedmar1620).
 >   **Falta** que lo revise una persona experta.
 
@@ -18,7 +18,7 @@
 
 ## Resumen ejecutivo
 
-*Última actualización: 28 de diciembre de 2026.*
+*Última actualización: 29 de diciembre de 2026.*
 
 Diego Sarmiento de Acuña, **conde de Gondomar**, era el embajador de Felipe III en Londres. En 1620 recibió muchas cartas de Bruselas,
 casi todas del **marqués de Bedmar**, embajador del rey ante los archiduques Alberto e Isabel. La Biblioteca Nacional de España las
@@ -41,16 +41,20 @@ la misma carta en claro. Foto: Biblioteca Nacional de España, MSS/18421, vista 
   200 tablas barajadas, el 20 % como mucho (p99).
 - **Prueba 2** (sellada): con más pares, y leyendo cada grupo con su valor más frecuente, recupera el 65 % en otras cinco vistas
   apartadas. Las barajadas se quedan en el 24 %.
+- **Prueba 3** (sellada): con los pares alineados de nuevo, y la clave impresa como guía, salen enteras el 80 % de las palabras en once
+  vistas apartadas. Con la clave anterior salían el 71 %.
 - **Cotejo con una traducción de la época.** Una carta de Bedmar al Rey va entera en cifra y sin glosa, y su traducción está dos
   páginas después. La tabla recupera el 70 % de sus letras sin haber visto ese texto; las barajadas, el 19 %.
 
 ### Lo que no sabemos
 
 - **Si hay más de una tabla en el tomo.** Las cartas de Bedmar se leen peor que la del Rey.
-- **Los valores de los grupos raros.** Solo 98 de los 301 grupos de la tabla son firmes. Las palabras enteras vistas una o dos veces
-  fallan a menudo: «Francia» sale como «uno».
-- **Quién escribió el bloque de la vista 152.** Una nota al margen parece decir «El Conde de Añober» (NO VERIFICADO).
-- **Cuánto falla la transcripción.** La hizo un solo lector, un modelo de Claude.
+- **Los valores de los grupos raros.** De los 378 signos distintos de la tabla v3, 172 son firmes: vistos tres veces o más y con el mismo
+  valor en la mitad de los casos al menos.
+- **Dos signos de la carta del 21 de julio:** el 22 subrayado y *sel*. Tenemos una conjetura para cada uno, no una lectura.
+- **Qué dice la cifra sin glosa de la vista 155.** Está sin leer, y puede haber más.
+- **Cuánto falla la transcripción.** Casi toda la hizo un solo lector, un modelo de Claude. La carta del 21 de julio tiene dos lectores, los
+  dos modelos de Claude: coinciden en 205 de 207 signos.
 
 <!-- contexto -->
 ## Contexto histórico y personajes
@@ -105,15 +109,22 @@ Lectura comentada completa: [en español](lectura_sin_glosa.md) · [in English](
 against the Palatinate. He answered that the Elector Palatine had rebelled against the Emperor without cause, and noticed that the
 English called Frederick “the King's son-in-law”, a middle term so as not to offend the Emperor.
 
-### El pie de la carta de la vista 152 (verano de 1620)
+### Bedmar a Gondomar, Bruselas, 21 de julio de 1620 (vistas 152 y 153)
 
-- **Lo que dice la cifra** (inferido; leída con la clave impresa y la nuestra, ver [`lectura_152_v3.md`](lectura_152_v3.md)): el
-  duque de Baviera ha hecho una paz con los herejes de Alemania, la Unión. Libres de las fuerzas de Baviera, «que son todas las de la
-  [¿Liga?]», las tropas de la Unión «acudirán a resistir a las de Su Majestad, con que se dificultará la … mucho».
-- El texto en claro de la misma carta habla del «nuevo exército de Su Magestad, que ha de sacar en campaña el señor marqués Spínola».
+Lo cifrado, entero (inferido; entre corchetes, conjeturas; los motivos, en [`lectura_152_v4.md`](lectura_152_v4.md)):
 
-*In English.* The Duke of Bavaria has made a peace with the heretics of Germany, the Union; freed from Bavaria's forces, the Union's
-troops “will hasten to resist those of His Majesty”, Spínola's new army. This reading cannot be checked.
+> V.S. aurá entendido cómo el duque de Bauiera ha hecho una forma de tregua o paz con los hereges de Alemania que llaman de la Unión,
+> que será de harto [¿estorbo?] para la entrada que auía de hazer el nueuo exército de Su Magestad; porque, quedando desembarazados de
+> las fuerzas del de Bauiera, que son todas las de la Liga Católica, acudirán a resistir a las de Su Magestad, con que se difficultará
+> la [¿empresa?] mucho más de lo que se pensaua; y así se ua mirando en ello desde luego con mucha atención para resoluer lo que más
+> conuenga.
+
+- Es la noticia del tratado de Ulm, del 3 de julio de 1620. Sin la amenaza de Baviera, los protestantes alemanes podrán ir contra el
+  ejército que Spínola va a llevar al Palatinado.
+- Otras dos cartas del mismo tomo cuentan el acuerdo en claro (vista 155, comprobado en la foto).
+
+*In English.* The Duke of Bavaria has made a kind of truce or peace with the German Protestants of the Union (the Treaty of Ulm). Rid of the
+forces of the Catholic League, they will turn against His Majesty's new army, and Spínola's campaign will be much harder than was thought.
 
 <!-- clave -->
 ## La clave y el sistema de cifrado
@@ -142,7 +153,10 @@ palabras que la nuestra solo tenía a trozos. No reproducimos su tabla; la citam
 - **Números de una o dos cifras** para letras y sílabas, con varios para la misma: 10, 12 y 13 = a; 14, 16 y 17 = e; 22 y 24 = o;
   83 = de, 85 = do, 91 = co, 87 = ca, 72 = es, 71 = as, 74 = os.
 - **Números de tres cifras**, casi siempre con una marca encima, para palabras: 446 = venecianos, 177 = rey, 188 = respuesta,
-  419 = Saboya, 175 = qual, 171 = particularmente.
+  419 = Saboya, 175 = qual, 171 = particularmente, 420 = tregua, 105 = liga, 170 = paz, 435 = V.S., 401 = Su Majestad.
+- **Números subrayados**, también para palabras: 13 = España, 16 = estado, 17 = execución, 18 = exército, 23 = Francia, 36 = forma,
+  71 = hereges.
+- **Grupos de letras que valen una palabra:** tra = duque, mu = Baviera, sul = embaxador, sil = effecto, sal = enemigos, zu = católico.
 - **Una raya o cruz** cambia a veces el valor: 4 con raya = l; q con raya debajo = s.
 
 **Los grupos más frecuentes**:
@@ -154,11 +168,32 @@ palabras que la nuestra solo tenía a trozos. No reproducimos su tabla; la citam
 | zin | que | fen | se | 85 | do |
 | 24 | o | 91 | co | san | ra |
 
-La tabla completa, con las veces que sale cada grupo y cuánto se fía su valor, está en
-[`resultados/tabla_gondomar_v1.tsv`](resultados/tabla_gondomar_v1.tsv).
+La tabla completa, con las veces que sale cada signo en nuestros pares y cuántas tiene ese valor, está en
+[`resultados/tabla_gondomar_v3.tsv`](resultados/tabla_gondomar_v3.tsv). Donde el valor solo lo da el artículo, se dice «(artículo)» y no
+se copia. Las versiones anteriores ([v1](resultados/tabla_gondomar_v1.tsv), [v2](resultados/tabla_gondomar_v2.tsv)) se conservan.
 <!-- /clave -->
 
 ## Cambios recientes y conclusiones
+
+### La carta del 21 de julio, casi entera: 98 de 100 palabras · 29 de diciembre de 2026
+
+![Los tres últimos renglones de cifra de la carta, con su lectura en rojo debajo, y la fecha y la firma: «De Brusselas 21 de Julio 1620. El Marqués de Bedmar»](docs/img/carta_153_final.jpg)
+
+*Los tres renglones de la vista 153 que nos habíamos dejado, con su lectura debajo, y la fecha y la firma. Foto: Biblioteca Nacional de
+España, MSS/18421, vista 153, CC BY 4.0; recortada y anotada.*
+
+- **La carta seguía en la página siguiente.** Creíamos que la cifra acababa en la vista 152. Tiene tres renglones más, la fecha y la firma: es
+  del marqués de Bedmar, Bruselas, 21 de julio de 1620.
+- **Los signos que valen palabras, alineados de nuevo.** Nos lo pidió Cyphersolver. Ahora un número subrayado o un grupo de letras puede valer
+  una palabra entera, y el artículo de Rodríguez Gómez sirve de guía.
+- **Prueba 3, sellada y superada.** En once vistas que nadie había copiado, las palabras que salen enteras pasan del 71 % al 80 % (674 de
+  838). Los signos-palabra aciertan el 76 % de las veces; repartidos al azar, el 17 % como mucho (p99).
+- **«Tregua» estaba en otra carta.** El signo 420, que no sabíamos leer, sale en la vista 233 con su glosa: «la continuación de la tregua».
+- **Dos errores nuestros, corregidos.** Habíamos leído un grupo que está tachado y copiado como uno solo dos triángulos distintos.
+- **Quedan dos signos sin leer.** Damos una conjetura para cada uno, marcada.
+- **No hemos encontrado ninguna edición ni lectura anterior de la carta.** No hemos podido mirar por dentro dos colecciones impresas que
+  podrían traerla ([detalle](lectura_152_v4.md#límites)).
+- **Otra rectificación.** Dijimos que solo había dos bloques sin glosa. La vista 155 tiene otros dos, sin leer.
 
 ### Tres signos de la vista 152, corregidos en la foto · 28 de diciembre de 2026, noche
 
@@ -218,6 +253,7 @@ España, MSS/18421, vista 152, CC BY 4.0; recortada.*
 |:---:|:---|:---:|:---:|:---:|
 | 1 | ¿Lee la tabla de las glosas cinco vistas apartadas? | Superada | 51 % de la glosa; barajadas p99 20 % | > p99 de las barajadas y ≥ 39 % |
 | 2 | ¿Lee mejor la tabla ampliada, sin nulos, otras cinco vistas apartadas? | Superada | 65 % frente a 48 % de la tabla de la prueba 1; barajadas p99 24 % | > p99 y al menos 5 puntos más |
+| 3 | ¿Lee mejor la tabla con los signos-palabra alineados de nuevo, en once vistas apartadas? | Superada | 80,4 % de las palabras enteras frente a 70,5 % con la clave anterior; letras, 0,872 frente a 0,826; signos-palabra, 76 % (azar p99 17 %) | ≥ 5 puntos más; ≥ 0,02 más; ≥ 50 % y > p99 |
 | — | Cotejo de la carta de 177-178 con su traducción, tabla sin la vista 171 (sin sellar) | Coincide | 70,2 % de la traducción; barajadas p99 18,7 % | — |
 | — | La misma carta con la clave impresa de Rodríguez Gómez (2022) donde da valor, la nuestra donde no (sin sellar) | Casa | 81,3 %; 213 de 342 palabras enteras; barajadas p99 25,3 % | — |
 
@@ -226,11 +262,12 @@ Detalle, predicciones selladas y límites en [`informe_gondomar.md`](informe_gon
 
 ## Límites
 
-- **Un solo lector.** Toda la transcripción la hizo un modelo de Claude. En dos vistas se vieron de refilón palabras sueltas de la
+- **Lectores que son el mismo modelo.** Toda la transcripción la hizo Claude: casi siempre un solo lector, y en la prueba 3, tres lectores que
+  no conocían la clave ni la predicción. Pueden compartir errores. En dos vistas se vieron de refilón palabras sueltas de la
   glosa antes de acabar de copiar la cifra; está anotado.
 - **La medida es parcial.** Cuenta las letras de la glosa que salen en orden en la lectura; no dice que la lectura sea limpia.
-- **La lectura de la 152 es edición:** no tiene con qué cotejarse.
-- **La lectura comentada casa con la clave.** De las letras que van sin corchetes, el 96 % (177-178) y el 98 % (152) están en la
+- **La lectura de la carta del 21 de julio es edición:** no tiene glosa ni traducción con que cotejarse.
+- **La lectura comentada casa con la clave.** De las letras que van sin corchetes, el 96 % (177-178) y el 100 % (152-153) están en la
   salida literal con que se leyó cada bloque.
 - **Búsqueda de lecturas anteriores.** La clave de esta *cifra general* la publicó Rodríguez Gómez (2022), a partir de una carta del conde de Oñate; nos la señalaron los responsables de Cyphersolver el 28 de diciembre de 2026. El tomo no está en el catálogo de Cyphersolver (comprobado el 27 de diciembre de 2026). No
   hemos encontrado ninguna lectura anterior.
@@ -246,13 +283,16 @@ python3 -I analisis/prueba_tabla_glosas.py . comprobar
 python3 -I analisis/prueba_tabla_ampliada.py . comprobar
 python3 -I analisis/leer_sin_glosa.py . resultados/sin_glosa_v1.txt
 python3 -I analisis/cotejar_traduccion_sin171.py .
-python3 -I analisis/cotejo_lectura_gondomar_v2.py . lectura_sin_glosa.md v2
+python3 -I analisis/cotejo_lectura_gondomar_v2.py . lectura_sin_glosa.md v3
+python3 -I analisis/contar_carta_152_153.py .
 python3 -I analisis/tabla_gondomar.py .
 python3 -I analisis/tabla_gondomar_v2.py .
 python3 -I analisis/contar_palabras.py .
-# estos dos necesitan una copia local de la clave impresa (no está en este repositorio):
+# estos necesitan una copia local de la clave impresa (no está en este repositorio):
 python3 -I analisis/cotejar_rodriguez2022.py .
 python3 -I analisis/clave_combinada.py . v2
+python3 -I analisis/prueba_signos_palabra.py . comprobar
+python3 -I analisis/tabla_gondomar_v3.py .
 ```
 
 ## Licencia y créditos

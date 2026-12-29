@@ -1,0 +1,6 @@
+carta del 21 de julio de 1620 (vistas 152-153): 100 palabras cifradas
+salen enteras de la clave: 98 (98.0 %)
+solo con la tabla, sin los signos leídos aparte: 91 (91.0 %)
+sin leer: 2 (22 subrayado, sel)
+leídas, pero con alguna letra corregida: 0
+corrida: usauraentendidocomoelduquedebauieraaechounaformadetreguaopazconloseregessdealemaniaquellamandelaunionqueseradearto·paralaentradaqueauiadeazerelnueuoexercitodesumagestadporquequedandodesembarazadosdelasfuerzasdeldebauieraquesontodaslasdelaligacatolicaacudiranaresistiralasdesumagestadconquesedifficultarala·muchomasdeloquesepensauaiasiseuamirandoenellodesdeluegoconmuchaatencionpararesoluerloquemasconuenga

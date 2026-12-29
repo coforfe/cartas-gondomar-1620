@@ -1,0 +1,20 @@
+# Versión 3 (2026-12-29): la carta de Bedmar del 21 de julio de 1620, entera. Sustituye, para esta carta, a sin_glosa_v2.txt, que no se
+# corrige. Copiada de las fotos ampliadas por un lector (Claude); segunda copia, a ciegas, en resultados/sin_glosa_152_lector2.txt.
+# Qué cambia:
+# - La cifra sigue en la vista 153, página izquierda: tres renglones que no se habían copiado. Allí acaba la carta: «De Brusselas 21 de
+#   Julio 1620», firma «El Marqués de Bedmar».
+# - «▽» es un triángulo con la punta abajo; no es la «v». TRI= : dos rayas encima. TRI=+ : lo mismo con una cruz detrás. TRI' : una
+#   rayita encima. Antes se copiaban todos como «v+».
+# - «≡» va pegado al 137 (137^≡); antes se copió suelto, «EQ».
+# - El grupo «85?» del renglón 4 está tachado por quien escribió: no se lee.
+# - «Z» es la «z» de esta mano.
+C 152a 435 13 28 san 14 v gen v 84 85 ti 14 4t tra 83 mu A 13 67_ 28 as 36_
+C 152a 83 420 24 170^ 91 v 4t 74 71_ q_ 83 go 18 13 8 27 TRI=+ 93 v 83 y 12 28
+C 152a v 19 23 t zin q_ AST 83 A 13 q gon 22_ car 13 4t 13 16 v 4 san 82 zin
+C 152a 13 28 18 12 83 A 13 70 16 sen 4t 137^≡ [tachado] 18_ 83 401 cor zin zan 82
+C 152a v 85 83 fen 4_ 76 san 70 13 p_ 74 83 4t 71 33_ q_ 83 4t TRI' mu zin fon
+C 152a v gon p_ 71 4t 71 83 y 13 105^ zu+ 13 92 84 san as sen q_ 73 gin san
+C 152a 4t 71 83 401 91 v zin fen 84 z sir 92 4t gan san 4t 13 sel 124^
+C 153a 4_ 71 83 4t 24 zin fen fer v fan 28 13 50 da fen 28 13 95
+C 153a san v 85 14 v TRI= 83 q_ TRI' 110^ 91 v 124^+ 13 gen <v> 89 24 v car
+C 153a 12 sen fon 4t 28 14 q 4t 24 zin 4_ 71 91 v 28 14 t x 12

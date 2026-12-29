@@ -148,6 +148,47 @@ sale «aenca»). Los grupos de palabra entera vistos pocas veces son los que má
 del conde de Oñate, que «es de creer que se mudara esta cifra en breue», y que alguien, por habilidad, «todas las cifras pondra en claro».
 Las cartas posteriores podrían usar otra tabla (inferido; NO VERIFICADO).
 
+## Prueba 3 · ¿leen mejor los signos-palabra alineados de nuevo? (preparada y hecha 2026-12-29)
+
+- Scripts: `analisis/alinear_pares_v3.py`, `analisis/alinear_rapido.py`, `analisis/calibrar_signos_palabra.py`, `analisis/prueba_signos_palabra.py`
+- Semilla: 20310003
+- Orden: `python3 -I analisis/prueba_signos_palabra.py . calibrar`, después `... registrar` y `... comprobar`
+- Resultados: `resultados/calibracion_signos_palabra.txt`, `resultados/pares_v3_nuevos.txt`,
+  `resultados/prueba3_signos_palabra_calibracion.txt`, `resultados/prueba3_signos_palabra_resultado.txt`
+- Predicción sellada: commit local da30514, antes de copiar las vistas apartadas; las copias, en el commit 01cd48b, antes de medir
+
+**De dónde sale.** Cyphersolver (issue 4580, 29 de diciembre) señaló que los signos que valen palabras se podían alinear otra vez con el
+artículo de Rodríguez Gómez delante.
+
+**Antes de mirar.**
+- Qué cambia en el alineador. Pueden valer una palabra entera, además de los números de tres cifras, los números subrayados y los grupos de
+  letras que el artículo no da como sílaba. El valor del artículo empieza con ventaja, pero si nuestros pares dicen otra cosa ganan los
+  pares. «A» y «D» empiezan valiendo nada (la h). «V.S.» cuenta como una palabra.
+- Apartadas: las once vistas de reserva del sorteo de la prueba 2, que nadie había copiado: 188, 83, 215, 132, 108, 225, 233, 241, 209, 230 y 203.
+- Calibración con pares ya gastados, cada archivo leído con claves que no lo han visto: 74 % de palabras enteras en las 20 vistas con glosa
+  (63 % con la clave combinada de antes; 54 % con nuestra tabla sola) y 71 % en la carta del 5 de agosto (62 % y 57 %).
+- Predicción: P1, 5 puntos más de palabras enteras que la clave combinada; P2, 0,02 más de letras; P3, los signos-palabra aciertan en la mitad de
+  sus usos o más y por encima del azar. Lo refuta no sacar más palabras enteras que la combinada.
+- Las claves cerradas llevan valores del artículo, que es de su autor: no se publican. Se selló su huella (SHA-256).
+
+**Resultado (comprobado).** Se cumplen las tres predicciones. Once vistas, 15 tramos, 2002 signos; ninguna vista excluida.
+
+| Clave | Letras | Palabras enteras | Signos-palabra acertados | Azar (p99) |
+|:---:|:---:|:---:|:---:|:---:|
+| Nuestra tabla sola (v2) | 0,773 | 577 de 838 (68,9 %) | 46 de 91 (51 %) | 21 % |
+| Combinada (artículo y tabla v2) | 0,826 | 591 de 838 (70,5 %) | 82 de 127 (65 %) | 17 % |
+| **v3** | **0,872** | **674 de 838 (80,4 %)** | **100 de 132 (76 %)** | 17 % |
+
+- La v3 saca más palabras enteras que la combinada en las once vistas, una por una: de 73 % (vista 241) a 89 % (vista 132).
+- En la vista 233 sale el signo 420 con su glosa: «la continuación de la tregua».
+
+**Límite.**
+- Tres lectores independientes, modelos de Claude, copiaron la cifra antes que la glosa. En las vistas reducidas del principio se leía ya parte de la
+  glosa; lo dicen ellos mismos. No conocían ni las claves ni la predicción.
+- Los lectores no escriben igual algunos signos (formas de la v, la x pequeña sobre el 88). No se unificó: un signo que la clave no conoce cuenta
+  como no leído para las tres claves.
+- La glosa de la 132 sigue en la 133, y la cifra de la 230 sigue en otra hoja: ahí faltan palabras para todas las claves.
+
 ## Estado en Cyphersolver
 
 El tomo MSS/18421 no está en su catálogo (comprobado el 2026-12-27). No hemos encontrado ninguna lectura anterior de estas cartas.
@@ -260,3 +301,22 @@ carta del 5 de agosto sube del 70 % al 81 % de las letras de su traducción. La 
   la 152 y el 81,3 % no dependen de ese orden. Ahora se recorre con `sorted(...)`; la v2 se ejecutó dos veces por separado y salió
   idéntica (p99 0,241). La salida v1 publicada se conserva; repetida, iría a `clave_combinada_v1_ordenada.txt`.
 - **Respuesta en Cyphersolver** con permiso: https://github.com/dbourdeau/cyphersolver/issues/4580#issuecomment-8164818962.
+
+## Tercera petición de Cyphersolver: la carta del 21 de julio, entera (2026-12-29; edición)
+
+**Lo que pidieron.** Dos cosas: alinear otra vez los signos-palabra con el artículo como guía (hecho, prueba 3) y buscar si hay una edición de la carta
+de la vista 152.
+
+- **La carta seguía en la vista 153** (comprobado en la foto): tres renglones más de cifra, la fecha («De Brusselas 21 de Julio 1620») y la firma
+  («El Marqués de Bedmar»). Lo que pusimos de «El Conde de Añober» como posible remitente no vale.
+- **Transcripción v3** (`resultados/sin_glosa_v3.txt`) y segunda copia a ciegas (`resultados/sin_glosa_152_lector2.txt`): 205 de 207 signos iguales.
+- **Tabla v3** (`analisis/tabla_gondomar_v3.py`, `resultados/tabla_gondomar_v3.tsv`): todos los pares, con los once de la prueba 3 ya gastados; unos
+  6700 signos. Tiene 378 signos distintos, 172 firmes (tres usos o más y la mitad con el mismo valor). Los valores que solo da el artículo no se copian.
+- **Lectura** (`resultados/lectura_152_153_v4.txt`, `lectura_152_v4.md`): 98 de 100 palabras; 91 solo con la tabla, sin los 12 signos leídos
+  aparte. La carta no entra en el entrenamiento.
+- **Dos signos abiertos:** 22 subrayado (¿estorbo?) y *sel* (¿empresa?). Conjeturas por el sentido y por el sitio que ocupan en la tabla.
+- **Asunto comprobado en el mismo tomo** (vista 155, foto): dos cartas cuentan en claro el acuerdo entre el duque de Baviera y la Unión. Es el tratado de
+  Ulm, 3 de julio de 1620.
+- **Edición anterior.** No hemos encontrado ninguna, ni de la carta ni del tomo, en cuatro búsquedas en internet. NO VERIFICADO si está en la
+  *Correspondencia oficial de don Diego Sarmiento de Acuña* (ed. A. Ballesteros, 1936-1945) o en A. J. Loomie, *Spain and the Jacobean Catholics*, II.
+- **Rectificación del inventario.** Dijimos que solo había cifra sin glosa en la 152 y en la 177-178. La vista 155 tiene dos bloques más, sin leer.

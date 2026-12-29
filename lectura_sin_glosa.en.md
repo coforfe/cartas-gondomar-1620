@@ -2,7 +2,7 @@
 
 **What this is.** The key from tests 1 and 2, trained on all the cipher-and-gloss pairs (3876 groups), was applied to three stretches
 that have no gloss in the margin. This is an edition, not a test. Literal output in `resultados/lectura_sin_glosa_v1.txt`; cipher in
-`resultados/sin_glosa_v1.txt`. View 152 is now read with another key, the combined one; its section explains it. The quotations stay in the Spanish of 1620; an English summary follows each one.
+`resultados/sin_glosa_v1.txt`. The letter on views 152-153 is now read with another key, table v3; its section explains it. The quotations stay in the Spanish of 1620; an English summary follows each one.
 
 **Note:** view 171, which has a gloss, is another copy of the second half of the letter on 177-178. That part had already been read by
 Gondomar's secretariat; what is new in 177-178 is mostly the beginning.
@@ -12,8 +12,9 @@ Gondomar's secretariat; what is new in 177-178 is mostly the beginning.
 - *Proposed reading* (inferred): the output with regularised spelling and split into words. Brackets hold what is filled in or
   corrected by hand; [·] is a group that has not been read.
 
-**Correction to the inventory.** The inventory marked views 74, 88, 121 and 232 as unglossed, but they do have a marginal gloss. Blocks
-without a gloss were found only on 152 and 177-178.
+**Correction to the inventory.** The inventory marked views 74, 88, 121 and 232 as unglossed, but they do have a marginal gloss. On 28
+December we said that blocks without a gloss were found only on 152 and 177-178. That is not so: view 155 has two more, still unread (seen in
+the photo on 29 December), and there may be others.
 
 ## Bedmar's letter to the King, 5 August 1620 (views 177 and 178)
 
@@ -69,58 +70,59 @@ Brussels and two special ambassadors asked the Archdukes not to attack. Bedmar t
 the English called Frederick “the King's son-in-law”, without giving him the title of King of Bohemia (checked in the translation;
 the context is well known, NOT VERIFIED here against another source).
 
-## The foot of a letter on view 152, summer 1620
+## Bedmar's letter to Gondomar, 21 July 1620 (views 152 and 153)
 
-It has no gloss and no translation has been found. The clear part of the letter speaks of Don Antonio and of “His Majesty's new army,
-which the Marquis Spínola is to take into the field”. Who signed it has not been checked: a marginal note on the view seems to say
-“El Conde de Añober” (NOT VERIFIED).
+The cipher starts at the foot of view 152 and ends at the top of 153. It has no gloss and no translation has been found. Below it, in clear,
+come the date and the signature: “De Brusselas 21 de Julio 1620. El Marqués de Bedmar”.
 
-**Which key is used.** Since the afternoon of 28 December 2026, the combined key: the printed nomenclator of José Luis Rodríguez Gómez
-(*Avisos. Noticias de la Real Biblioteca* 28, no. 98, 2022, pp. 6-8) where it gives a value, and our table v2 where it does not. Of the 151
-groups, 129 take the article's value; 17, that of our table (4 of them doubtful), and 5 have never been seen. View 152 was not used to
-build either of them.
+**Which key is used.** Since 29 December 2026, our table v3: this volume's cipher-and-gloss pairs, aligned again with the printed
+nomenclator of José Luis Rodríguez Gómez (*Avisos. Noticias de la Real Biblioteca* 28, no. 98, 2022, pp. 6-8) as a guide. It never saw this
+letter.
 
-**Output of the key** (checked, `resultados/clave_combinada_v2.txt`):
+**Output of the key** (checked, `resultados/lectura_152_153_v4.txt`; 12 of the 207 signs were read separately, with the reason given):
 
 ```text
-uuestraseñoriaauraentendidocomoelduquedebauieraaechounaformade·opazconlosereiesdealemaniadeedemandelaunionquisradearto·p
-aralaenoradaquiauiadeazerelnueuaedoeiercitodesumaiestadporquiquedandodesembarazadosdelasfuerzasdeldebauieraquisontodasla
-sdelaconuiniente·acudiranaresistiralasdesumaiestadconquisedi·ficultarala·mucho
+usauraentendidocomoelduquedebauieraaechounaformadetreguaopazconloseregessdealemaniaquellamandelaunionqueseradearto·paral
+aentradaqueauiadeazerelnueuoexercitodesumagestadporquequedandodesembarazadosdelasfuerzasdeldebauieraquesontodaslasdelali
+gacatolicaacudiranaresistiralasdesumagestadconquesedifficultarala·muchomasdeloquesepensauaiasiseuamirandoenellodesdelueg
+oconmuchaatencionpararesoluerloquemasconuenga
 ```
 
-**Proposed reading (inferred, more doubtful than the previous one).** The notes on each doubt are in
-[`lectura_152_v3.md`](lectura_152_v3.md) (in Spanish).
+**Proposed reading (inferred).** 98 of its 100 words are read. What is in brackets is conjecture. The reasons are in
+[`lectura_152_v4.md`](lectura_152_v4.md#in-english).
 
-> Vuestra Señoría aurá entendido cómo el duque de Baviera ha hecho una forma de [·] o [paz] con los herejes de Alemania, [de e de
-> man] de la Unión, que [se]rá de harto [·] para la en[t]rada que auía de hazer el nueuo [e] [·] exército de Su Majestad; porque,
-> quedando desembaraçados de las fuerzas del de Baviera, que son todas las de la [¿Liga?] [·], acudirán a resistir a las de Su
-> Majestad, con que se di[·]ficultará la [·] mucho.
+> V.S. aurá entendido cómo el duque de Bauiera ha hecho una forma de tregua o paz con los hereges de Alemania que llaman de la Unión,
+> que será de harto [¿estorbo?] para la entrada que auía de hazer el nueuo exército de Su Magestad; porque, quedando desembarazados de
+> las fuerzas del de Bauiera, que son todas las de la Liga Católica, acudirán a resistir a las de Su Magestad, con que se difficultará
+> la [¿empresa?] mucho más de lo que se pensaua; y así se ua mirando en ello desde luego con mucha atención para resoluer lo que más
+> conuenga.
 
-*In English.* “Your Lordship will have understood how the Duke of Bavaria has made a kind of [·] or [peace] with the heretics of Germany,
-[…] of the Union, which will be of much [·] for the entry that His Majesty's new army was to make; because, being rid of the forces of
-the one of Bavaria, which are all those of the [League?] [·], they will hasten to resist those of His Majesty, whereby the [·] will be much
-hindered.”
+*In English.* “Your Lordship will have understood how the Duke of Bavaria has made a kind of truce or peace with the heretics of Germany whom
+they call ‘of the Union’, which will be a great [hindrance?] to the entry that His Majesty's new army was to make; because, being rid of the
+forces of the Duke of Bavaria, which are all those of the Catholic League, they will hasten to resist those of His Majesty, whereby the
+[undertaking?] will become much harder than was thought; and so it is already being looked into with great attention, to decide what is most
+fitting.”
 
-**What it is about (inferred).** Bavaria has made a peace or truce with the Protestants of Germany, the Union. Freed from Bavaria's
-forces, those of the Union will be able to go and resist His Majesty's new army, the one Spínola is to take into the Palatinate. It fits
-the treaty of Ulm, of July 1620, between the Catholic League and the Union (well-known context; NOT VERIFIED here against another source).
+**What it is about.** The Duke of Bavaria has come to terms with the Protestants of Germany, the Union. Rid of Bavaria's forces, which are
+those of the Catholic League, they will be free to go against the King's new army, the one Spínola is to take into the Palatinate. It is the
+Treaty of Ulm, of 3 July 1620. Two other letters in the volume tell the same in clear (view 155, checked in the photo).
 
-**Three miscopied signs (28 December 2026, night).** Cyphersolver asked us to look at the «4» of *los*, *entrada*, *del* and
-*dificultará* in the photo. In *los*, *del* and *dificultará* it has the stroke of «4t», which stands for «l»; in *entrada* it is a plain 4
-(checked, one reader; figure in [`docs/img/vista152_cuatros.jpg`](docs/img/vista152_cuatros.jpg)). The corrected transcription is
-`resultados/sin_glosa_v2.txt`, and with it those three words come whole from the key.
+**What changes from the reading of 28 December.**
+- The cipher was not complete: the three lines of view 153, the date and the signature were missing. We had said the writer was unknown.
+- “el nueuo [e] [·] exército” was “el nueuo exército”: the group is struck out in the letter.
+- “[de e de man] de la Unión” was “que llaman de la Unión”: we had copied two different triangles as the same sign.
+- 420 = *tregua* (truce), 105 = *liga* (league) and zu = *católico* (Catholic) now come from glosses on other letters of the volume.
+- The earlier versions are kept, in Spanish: [`lectura_152_v2.md`](lectura_152_v2.md) and [`lectura_152_v3.md`](lectura_152_v3.md).
 
-**Correction (28 December 2026).** The first reading, made with our table alone, said “acudirán a resistir a las de Bohemia” (they will
-hasten to resist those of Bohemia), and we took it to be about the army's effect on the war in Bohemia. That was a mistake. Group 401 turns
-up only three times in our glosses and the table gave it as “Bohemia” with little support (0.33); in the printed key it is “Su Majestad” (His Majesty).
-The sentence changes meaning: the army they will resist is the Spanish one. The output of the first reading is still in
-`resultados/lectura_sin_glosa_v1.txt`.
+**Correction (28 December 2026).** The first reading, made only with our table from tests 1 and 2, said “acudirán a resistir a las de
+Bohemia” (they will hasten to resist those of Bohemia). That was a mistake: group 401 is “Su Majestad” (His Majesty), so the army they will
+resist is the Spanish one. The output of that reading is still in `resultados/lectura_sin_glosa_v1.txt`.
 
 ## Limits
 
 - With the key from tests 1 and 2, in the three stretches, between 56% and 63% of the groups have a firm value: seen 3 times or more and supported by at least half
   their uses. The rest are doubtful or have never been seen.
-- The reading of view 152 has nothing to be checked against.
+- The reading of views 152-153 has no gloss or translation to be checked against.
 - The translation of 177-178 was seen after the cipher was read, but before the comparison was computed; it is not a sealed test.
 - What is outside brackets in both readings is, in order, in the literal output each was read from: 96.1% of the letters in 177-178 and
-  97.9% in 152 (`analisis/cotejo_lectura_gondomar_v2.py`).
+  100% in 152-153 (`analisis/cotejo_lectura_gondomar_v2.py . lectura_sin_glosa.md v3`).

@@ -1,0 +1,74 @@
+prueba 3 · comprobar · 15 tramos, 2002 grupos
+documento	clave	letras	palabras enteras	parte	signos-palabra acertados	parte	azar p99
+vista 83	sola	0.722	85/116	0.733	2/7	0.286	0.714
+vista 83	combinada	0.779	79/116	0.681	6/12	0.500	0.583
+vista 83	v3	0.801	94/116	0.810	9/12	0.750	0.500
+vista 108	sola	0.836	50/65	0.769	4/10	0.400	0.400
+vista 108	combinada	0.846	51/65	0.785	7/15	0.467	0.267
+vista 108	v3	0.913	56/65	0.862	10/16	0.625	0.375
+vista 132	sola	0.854	57/71	0.803	3/11	0.273	0.455
+vista 132	combinada	0.866	53/71	0.746	5/13	0.385	0.308
+vista 132	v3	0.907	63/71	0.887	6/13	0.462	0.308
+vista 188	sola	0.895	18/25	0.720	5/5	1.000	0.400
+vista 188	combinada	0.905	18/25	0.720	5/5	1.000	0.400
+vista 188	v3	0.952	21/25	0.840	5/5	1.000	0.400
+vista 203	sola	0.782	47/66	0.712	5/7	0.714	0.571
+vista 203	combinada	0.872	52/66	0.788	8/10	0.800	0.300
+vista 203	v3	0.906	58/66	0.879	9/10	0.900	0.300
+vista 209	sola	0.705	28/48	0.583	4/7	0.571	0.571
+vista 209	combinada	0.811	31/48	0.646	7/9	0.778	0.444
+vista 209	v3	0.894	38/48	0.792	10/11	0.909	0.364
+vista 215	sola	0.861	70/93	0.753	5/8	0.625	0.500
+vista 215	combinada	0.891	73/93	0.785	7/9	0.778	0.333
+vista 215	v3	0.912	77/93	0.828	7/9	0.778	0.444
+vista 225	sola	0.806	44/65	0.677	4/6	0.667	0.500
+vista 225	combinada	0.837	44/65	0.677	7/7	1.000	0.571
+vista 225	v3	0.901	52/65	0.800	8/9	0.889	0.444
+vista 230	sola	0.731	61/99	0.616	3/11	0.273	0.273
+vista 230	combinada	0.802	67/99	0.677	7/16	0.438	0.250
+vista 230	v3	0.854	75/99	0.758	9/15	0.600	0.267
+vista 233	sola	0.710	51/86	0.593	4/8	0.500	0.375
+vista 233	combinada	0.820	58/86	0.674	11/15	0.733	0.267
+vista 233	v3	0.891	64/86	0.744	13/16	0.812	0.312
+vista 241	sola	0.733	66/104	0.635	7/11	0.636	0.545
+vista 241	combinada	0.766	65/104	0.625	12/16	0.750	0.375
+vista 241	v3	0.803	76/104	0.731	14/16	0.875	0.375
+todas	sola	0.773	577/838	0.689	46/91	0.505	0.209
+todas	combinada	0.826	591/838	0.705	82/127	0.646	0.173
+todas	v3	0.872	674/838	0.804	100/132	0.758	0.167
+P1 (palabras enteras, v3 - combinada = +9.9 puntos; hacían falta +5): se cumple
+P2 (letras, v3 - combinada = +0.046; hacía falta +0,02): se cumple
+P3 (signos-palabra, 0.758; hacía falta 0,5 y más que 0.167): se cumple
+refuta (v3 no saca más palabras enteras que la combinada): no
+
+lecturas con la clave v3 (salida literal) y glosa:
+  108a: ··different·ementeloazenuenecianosnosisuembaxadorensunombreiesdenotarlaimpiedadidesuerguenzadeaquellasqueentiempode·afliciondelaiglesiaestenasistiendoalosenemigossde·ienparticularmenteconfedrandoseconlosolandesescomoloanechoaoraienfinseueequedetalesarbolesnosepuedeesprarotrosfrut·odelaembaiadadefranciaaalemaniasientolomismoqueusqueiranaacernosmasdañoqueprouechoiquirarquenoseng·mos
+        biendiferentementeloazenuenecianosisuembaxorensunombreiesdenotarlaimpiedadidesuerguenzadeaquellarepublicaqueentiempodetantaafliciondelaiglesiaestenasistiendoalosenemigosdellaienparticularconfederandoseconlosolandesescomoloanechoahoraienfinseueequedetalesarbolesnosepuedeesperarotrofruto
+  132a: ·esqueelresidenteinglesqueestaaquiabloaadeesteasusaltezasdepartedesureidiziendoquelafamadequeelexercitoqueseuaiuntandoaquiesparainuadirelpalatinatoiasiponeen·lomuchoquesentiriaqueseiziesseporsereredaddesusnietosiseguridaddeladotedesu·idiounmemorialolseñor·pidiendorespuestaporessritoaqueselerespondioluegocombuenaspalabrasgeneralesesisra·lomismoenlasegundarespuesta
+        iesqueelresidenteinglesqueestaaquiabloadesteasusaltezasdepartedesureidiziendoquelafamadequeelexercitoqueseuaiuntandoaquiesparaimbadirelpalatinatoiasiponeenconsideracionlomuchoquesentiriaqueseizieseporsereredaddesusnietosiseguridaddeladotedesuiiaidiounmemorialoitambien
+  188a: elcondedeargailessriueausunamensageriaqueatenidoaoradeesserei
+        elcondedeargaileescriueausunamensageriaqueatenidoagoradeeserei
+  188b: tengoalcondepormuiuenemeritodeserfauorecido
+        tengoalcondepormuibenemeritodeserfauorecido
+  203a: elpliegoenqueuinieronestasdoscartasdeusloabriomisecretarioen·idioalcondedearguillaqueuinoparaelperodespuesmelaaembiadoelmismocondeiaunquepormuchosrespestos
+        elpliegoenqueuinieronestasdoscartasdeusloauriomisecretarioenbruselasidioalcondedearguillaqueuinoparaelperodespuesmelaaembiadoelmismocondeiaunquepormuchosrespectos
+  203b: meaparecidodilatarelainiustasrloconelcondeastamibueltaa·queplaziendoa·sradentrodetresoquatrodias
+        meaparecidodilatarelaiustarloconelcondeastamibueltaabruselasqueplaciendoadiosseradentrodetresoquatrodias
+  209a: enquantoalosparticularmenteesdelcondedearguillmeremitoaloqueessnriueausañadirdiendosolamentequeespersonaquemerecemui·qualquieraasistenciai·ilodeladistribuciondedineroparlossacerdotescatolicosqueandanenescocia
+        enquantoalosparticularesdelcondedearguilmeremitoaloqueescriueausañadiendosolamentequeespersonaquemerezemuibienqualquieraasistenciaimrdilodeladistribuciondedineroparalossacerdotescatolicosqueandanenescociaprocurareetca
+  215a: nuetodauiasuencargaausagaconti·asintanciasconessereienapatarledelaresolucionqueatomadoponderandoleenbuenaocasion·nmalpaeceraenelmundoquenocumplaloqueaprometidoiasegurado·uecesiquecontal·daraaentenderclaramentequeatenidoparteenlosexcesosdelpalatinoiaunsidoauto·rde·silasdemarazonesesqueconsuprudencialesabraapuntarparaqueporlomenosnoembaraceelbuenefectodeloquesetraentremanosnue
+        todauiasuaencargaausagacontinuasinstanciasconesereienapartarledelaresolucionqueatomadoponderandoleenbuenaocasionquanmalpareceraenelmundoquenocumplaloqueaprometidoiaseguradotantasuezesiquecontaldemostraciondaraaentenderclaramentequeatenidoparteenlosexcesosdelpalatinoiaunsidoautordeellosilasdemasrazonesqueconsuprudencialesabraapuntarparaqueporlomenosnoembaraceelbueneffectodeloquesetraeentremanos
+  225a: ant·oniodonat·oelqualnosreoqueauraidoaolandaporque·noestariaseguroporlaligai·deaquellosrebeldesconuenecianosnosimandandomeusauisosrdeloquesefuere·ndoconeliredandomiparecerenloqueconuengaporlaplaticainoticiaquetengodelassosasquesedesseansauerdelsobredicho·
+        conelantoniodonatoelqualnocreoqueauraidoaolandaporqueallinoestariaseguroporlaligaiamistaddeaquellosrebeldesconuenecianosimandandomeusauisardeloquesefueretratandoconeliredandomiparecerenloqueconuengaporlaplaticainoticiaquetengodelascosasqsedeseansaberdelpobredicho
+  230a: ·asidograncosaelaueressereidadoausporescritosuforma·claracionparaladefensadelpalatinatoporlasrazonesqueusapuntaipor·s·squeaiparadeipresupuestolosobredichoparecequesepodriaesprarquemediantela·prudenciadeusfuesessenmenoreslosefectosdeestadeslaracimen
+        asidograncosaelaueresereidadoausporescritosuformadedeclaracionparaladefensadelpalatinatoporlasrazonesqueusapuntaiporotrasmuchasqueaiparaelloipresupuestolosobredichoparecequesepodriaesperarquemediantelamuchaprudenciadeusfuesenmenoresloseffectosdestadeclaracion
+  230b: estremadaistofiafuelaque··usconesseembaxadordesaboiasobrelassosasdelaualt·nalaqualnoazealg·alportenerelelp·defuradeitaliaparasiporsustierrasiasiuieneasersolalacausadeuenecianosnosquepormalditarazonesdeestadoquie
+        estremadaistoriafuelaquepasousconeseembaxordesauoiasobrelascosasdelaualtolinalaqualnoazealcasoalduquedesauoiaportenerelelpasodefueradeitaliaparasi
+  233a: nuedelaaiaan·egadoaqueauisosqueolandesesembiabanembaxadoraaessereiialdefranciaparaqueprocure·lconti·aciondela·icasoque·sepuedaconseguirquedeslarelasasistencianquepodrandarparalaguerra·a·adiendoquenoseamuisobrada·demediosaquellasperuersaagentenuelociertosabrausnue
+        delaaiaanllegadoaquiauisosqueolandesesembiabanembaxresaesereiialdefranciaparaqueprocurenlacontinuaciondelatreguaicasoquenosepuedaconseguirquedeclarenlasasistenciasquepodrandarparalaguerraañadiendoquenoseallamuisobradademediosaquellaperuersagentelociertosabraus
+  233b: nueentiendoquesulexecucionm·biraaespañaalasolicituddelasprobaponesdedineroqueiauafalta·doiaotrosconasdentosestadon
+        entiendoquesualeembiaraaespañaalasolicituddelasprouisionesdedineroqueiauafaltandoiaotrascosasdestosestados
+  241a: estebuensucesot·omaraessereialgunasgranresolucionenfauordesuiernoperotambienparecequesepuedeesaunquearlocontrarioconsidrandol·delsuegrotimidaipazificaiqueuindoaliernoentalestadolepersuadiradeurasadexarloagenoinomemueuemucholodeiuntarelparl·deessereinoporquenodaranalreiloquesidieresinolosdesagrauia·ieldeuedeestartanlexosdeazerlocomoaotrosueziasiparecequesralomismo
+        estebuensucesocreenalgunosquepodriaserqueiziesetomaraesereialgunagranresolucionenfauordesuiernoperotambienparezequesepuedeesperarlocontrarioconsiderandolacondiciondelsuegrotimidaipazificaiqueuiendoaliernoentalestadolepersuadiradeuerasadexarloagenoinomemueuemucholodeiuntarelparlamentodeesereinoporquenodaranalreiloquepidieresinolosdesagrauiaenmuchascosasqpretendenieldeuedeestartanleiosdeazerlocomolaotraueziasiparecequeseralomismo
+  83a: enlotocanteamateriasdealemaniaquetodoesde··iusiuzgade·loquesrailoqueconuieneazespara·rlos·squeestantancescadesucederiquequi·quenolleguenantesque·spreoencioesesiloqueparecemuidenotaresladesuerguenzadelembaxadordeuenecianosqueresideaien·tandescubiertamentelassosasdelpalatinoenquementemaiormaliciaqueloseregespueslosdealemaniailosolandesesnoazenmasqueeliconserelrei·eregesisuegrodelpalatinopodemosdezirquerespestiuamenteprocedeen·conmasrecato
+       enlotocanteamateriasdealemaniaquetodoesdemuchaconsideracioniusiuzgadeelloloqueserailoqueconuieneazerpararemediarlosinconuinientesqueestantancercadesucederiquieradiosquenolleguenantesquenraspreuencionesiloqueparezemuidenotaresladesuerguenzadelembaxordeueneciaqueresideaienfomentartandescuuiertamentelascosasdelpalatinoenquemuestramaiormaliciaqueloseregespueslosdealemaniailosolandesesnoazenmasqueeliconserelreideinglaterraasimismoeregeisuegrodelpalatinopodemosdezirquerespectibamenteprocedeenelloconmasrecato

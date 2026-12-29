@@ -1,0 +1,20 @@
+calibración del alineador v3 con pares ya gastados · cada documento, con una tabla que no lo ha visto
+archivo	clave	letras	enteras	palabras	porcentaje
+pares_v1	sola	0.601	219	517	42
+pares_v1	combinada	0.722	291	517	56
+pares_v1	v3	0.781	356	517	69
+apartadas_v1	sola	0.702	241	400	60
+apartadas_v1	combinada	0.805	258	400	64
+apartadas_v1	v3	0.845	299	400	75
+pares_v2_nuevos	sola	0.711	275	486	57
+pares_v2_nuevos	combinada	0.826	325	486	67
+pares_v2_nuevos	v3	0.872	372	486	77
+apartadas_v2	sola	0.651	155	260	60
+apartadas_v2	combinada	0.755	173	260	67
+apartadas_v2	v3	0.816	198	260	76
+agosto	sola	0.703	196	342	57
+agosto	combinada	0.813	213	342	62
+agosto	v3	0.840	244	342	71
+las 20 vistas con glosa	sola	0.665	890	1663	54
+las 20 vistas con glosa	combinada	0.777	1047	1663	63
+las 20 vistas con glosa	v3	0.828	1225	1663	74
