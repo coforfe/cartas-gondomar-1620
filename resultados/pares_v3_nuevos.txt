@@ -1,0 +1,301 @@
+# Prueba 3: las once vistas apartadas (188, 83, 215, 132, 108, 225, 233, 241, 209, 230, 203), ninguna excluida.
+# Copiadas el 2026-12-29 por tres lectores independientes (modelos de Claude), después del commit da30514 que cierra las claves y la
+# predicción. No conocían ni las claves ni la predicción. Cada bloque: primero los signos, después la glosa.
+# Se juntan literalmente. Único cambio: la etiqueta «083a» pasa a «83a», para que el programa sellado agrupe bien esa vista.
+# Los lectores no usan la misma notación en todo (v, V, v+, v++, 88+, 88^x…). No se unifica: un grupo que la clave no conoce cuenta
+# como no leído para las tres claves por igual. Decidido antes de medir. Glosas que siguen en otra vista: 132 (en la 133) y 230b.
+
+# ===== lector A: vistas 188, 83, 215, 132 =====
+# Copia de las vistas 188, 083, 215 y 132, en ese orden. Primero los signos, después la glosa; los signos no se han cambiado tras leer las glosas.
+# Formas de v, iguales en las cuatro vistas: v = uve atravesada por una raya (así en el ejemplo 169); V = uve sin raya (añadida: no está en la lista);
+# v+ = triángulo con la punta abajo y un palito encima; v++ = lo mismo con el palito cruzado (los ejemplos escriben v+ para las dos); TRI = triángulo con la punta abajo, sin nada encima.
+# En 188, 083 y 132 la R es la «R con lazo» (parece «IZ»); en 215 hay K y R corrientes.
+
+# vista 188, página derecha. Dos trozos de signos (a, b) separados por castellano corriente. Glosa al margen izquierdo.
+# 188: v = la v de dos trazos atravesada por una raya (como en el ejemplo 169); R = la R con lazo (parece «IZ»).
+C 188a 14 4t ri 83 13 R xar 18 4t 72 q_ sin 28 14 13 435 28
+C 188a as 94 v fan xer sin 13 zin A 13 gen is 85 13 A 24 san
+C 188a 83 72 fen 177^
+# 188: tras «177^» sigue en castellano corriente: «y Lo que se le offrece acerca dello sobre q[ue] / creo que se dirà algo à V.S. de parte de su Alt.a y a mi / no se me offrece que añadir sino que»
+C 188b 4 16 v x 24 13 4t
+C 188b ri cor 125^ 77 es 94 R 18 4 88+ 24 83 fen R 46_ 14 89
+C 188b 85
+# 188b: el signo de encima del 88 es una x pequeña, no una tilde. Tras «85» sigue en castellano corriente: «en esto, y en todo lo demas...»
+G 188a El Conde de Argaile? escriue a VS una mensageria que ha tenido agora de ese Rey,
+G 188b tengo al Conde por muy benemerito de ser fauorecido
+# 188: la glosa es seguida; entre a y b repite las palabras en castellano corriente: «y lo que se le offreze acerca dello, sobre que creo que se dira algo a VS de parte de su Alteza, y a mi no se me offreze que añidir, sino q[ue]». El corte entre a y b es seguro por eso. La última letra de «Argaile» es un borrón (e, o).
+
+# vista 083, página derecha. Un bloque de 15 renglones. Glosa al margen izquierdo.
+# 083: v = la v de dos trazos atravesada por una raya; v+ = triángulo/uve cerrada con un palito encima; v++ = lo mismo con una segunda raya cruzando el palito; TRI = triángulo con la punta abajo, sin palito.
+C 83a 16 v 4t 24 gon 87 v gen 13 93 gen sin 71 83 go 18 13 zin
+C 83a gon 85 72 83 124^+ so 50 435 90 28 70 x 13 83 v++ 4t 24 zin
+C 83a q_ AST 50 y 24 zin pu A 13 70 16 q_ car 13 191^+ R 4t 74 76_
+C 83a q_ zin 72 gan v 3 88+ 13 v 88 q_ 87 83 fun 88 v+ R 50 zin
+C 83a zan= q_+? zin os 4t y 14 x 28 16 as v 4 72 zin 130^+ q_
+C 83a TRIUP sen 24 16 v 89 24 72 72 50 4t 24 zin car 16 88 125^ 83
+C 83a os gan sen q_ 4t 12 83 q_ 28 16 R xur 16 v 70 13 83 4t
+C 83a sul 83 446 zin sen fin 83 13 50 16 v 52_ gan v 83 q_ 92 78
+C 83a 16 q gan 123^ 4t 71 q_ 74 71 83 4t far 4t 13 gin? os 16 v zin
+C 83a 123^? 93 lon q 93 4t 18 89 13 zin 4t 74 71_ TRI fur 72 4t 74 83 go
+C 83a 18 12 50 4t 74 24 y 13 v 83 q_ 72 os A 13 70 16 v 4_ 71
+C 83a zin 14 4t 50 91 v fen sen 4t 183^ cu 71_ 50 fun 16 x
+C 83a son 83 4t far 4t 13 gin os for 83 4_ 74 83 70 18 q zin q
+C 83a 72 fer q_ gin 28 13 123^ TRIUP son 88 83 16 v v++ 91 v 4_
+C 83a 71 sen 87 3 88+ 24
+# 083a renglón 2: «so» empieza con s de gancho a la izquierda, distinta del 5 del «50» siguiente. En el renglón 4 el signo sobre el 88 es una x pequeña; en el 15, una cruz +.
+# 083a renglón 5, segundo grupo: como una q con la cabeza alargada (casi un 8) atravesada por una cruz y con raya en la cola; no está en la lista de signos.
+# 083a renglones 3 y 4: la segunda q_ de cada uno («16 q_ car», «88 q_ 87») lleva la raya al final de la cola, no cruzándola como las demás.
+# 083a renglón 8: «sen» está escrito encima, entre «zin» y «fin», sin tachar «fin»: puede ser añadido o corrección de «fin».
+# 083a renglón 9: «gin» tiene la i emborronada sobre una o (¿«gon» corregido?), con su punto encima.
+# 083a renglón 10: la última cifra de «123^» está corregida con un borrón (3 sobre 1, o al revés). «zin» está añadido encima con llamada entre «13» y «4t». Las rayas grises bajo «93 lon q 93» y «4t 74» son tinta del otro lado; la de «71» es propia.
+# 083a renglón 12: entre «4t» y «50» hay una z grande tachada con rayitas; no la cuento.
+G 83a En lo tocante a materias de Alemania, que todo es de mucha consideracion, y VS juzga de ello lo que sera, y lo que conuiene
+G 83a hazer para remediar los inconuinientes, que estan tan cerca de suceder, y quiera Dios que no lleguen, antes que nras
+G 83a preuenciones; y lo que pareze muy de notar es la desuerguença del Embax.or de Venecia, que reside ai, en fomentar tan
+G 83a descuuiertamente las cosas del Palatino, en que muestra mayor malicia que los hereges, pues los de Alemania, y los Olandeses
+G 83a no hazen mas q[ue] el, y con ser el Rey de Inglaterra assimismo herege y suegro del Palatino, podemos dezir que
+G 83a respectibamente procede en ello con mas recato
+# 083: «nras» lleva tilde (nuestras); «mas q» con abreviatura de «que».
+
+# vista 215, página derecha. Un bloque de 14 renglones que empieza a mitad de un renglón. Glosa al margen izquierdo.
+# 215: antes de los signos, en el mismo renglón, castellano corriente: «...y abiertamente.» Después del bloque sigue: «S.A. ha visto el papel que a VS escriuio el Marques de Boquingan...»
+# 215: hay cuatro formas de v. v = uve atravesada por una raya; V = uve grande sin raya (no está en la lista); v++ = uve cerrada con una cruz encima; TRI = triángulo pequeño con la punta abajo (en el ejemplo 228, de la misma mano, se copió como «v»).
+C 215a 20+ gon 82 26 18 12 402 17 t 87 K xar
+C 215a 12 435 D 12 xar 91 t gin us 12 q_ 18 t TRI gan t 89 71
+C 215a 91 t 72 fen 177^ 17 t 12 far gan q y 17 83 y 12 189^ zan
+C 215a A 12 gon 93 85 for t 83 san t 85 y 16 17 t me+ 146^
+C 215a zan+ v 93 y far 17 88 san 17 t 16 y 97 t 85 zan
+C 215a os 92 V f y 12 y 22 zan A 12 TRIUP son 94 gin
+C 215a 85 60 12 fen xur san 85 427+ TRI 77 88 q_ 60 zan
+C 215a 91 v gan y ces 82 san 12 17 t gen t 83 q H y 12
+C 215a san 123^ zan A 12 gen is? 85 car gen 17 t y 74 14 30
+C 215a 88 fon q_ 83 y far y 10 gin os 60 12 26 t fin 85 10 26
+C 215a gon R+ K 83 v++ q_ 60 y 71 83 93 TRI 194^ 72 zan
+C 215a 91 t fun 153^ y 17 fan m san 12 fur t gan K 149^
+C 215a cor y 22 94 os q_ os 17 V 76 san 88 17 y 81 17 t sil
+C 215a 83 y 22 zan fen 4 san 17 t 4 sen 93 os q_ 20+
+# 215a renglón 9: «is?» no tiene punto sobre la i y podría ser 15. Renglón 11: «R+» es una R mayúscula corriente con una cruz encima, distinta de la K siguiente. Renglón 14: debajo de «17» hay una señal pequeña como un 7 con raya, a la altura del «que» del renglón de abajo; no la cuento.
+G 215a todauia su A. encarga a VS haga continuas instancias con ese Rey en apartarle de la resolucion que ha tomado, ponderandole
+G 215a en buena ocasion quan mal parecera en el mundo que no cumpla lo que ha prometido, y asegurado tantas uezes, y que con tal
+G 215a demostracion dara a entender claramente que ha tenido parte en los excesos del Palatino, y aun sido Autor de ellos y las
+G 215a demas razones que con su prudencia le sabra apuntar, para que por lo menos no embarace el buen effecto de lo que se trae
+G 215a entre manos.
+
+# vista 132, página derecha. Un bloque de 12 renglones. Glosa al margen izquierdo.
+# 132: v = uve de dos trazos atravesada por una raya; V = uve sin raya (solo una, renglón 11; no está en la lista).
+C 132a 52 72 zin 14 4t sen fin 83 v gen 80_ zin 72 gan 13 zin=
+C 132a A 13 m 4t 24 13 24^ 83 72 4 88+ 16 13 q_ 75 13 4t gen 70
+C 132a 71 83 car gen 83 fun 177^ 84 70 18 14 v 85 zin y 12 sar 93
+C 132a 83 zin 14 4t 18_ zin fen 28 12 90 28 v gan v 85 13 zin=
+C 132a 72 car 12 18 v 28 13 84 sen 4t far y 12 gin as 3 88+ 23
+C 132a 50 da for es 14 v so 4t 24 124^ zin fen v gin sin 13
+C 132a zin fen A 18 70 19 72 fen cor fen q A 14 sen 82 p_?
+C 132a 83 fun q_ v 18 14 gon q_ 50 414 83 y 12 85 gen 83 fun
+C 132a 70_+ 50 84 24 28 v 94 96 sin 13 4t 24 4t 413 ba fir
+C 132a 84 14 v 85 188^ cor 72 q_ sin gon 13 zin fen y 16 q 72
+C 132a for v 84 24 110^ 91 V me+ q_ far y 13 m q 71 53_ 72 50
+C 132a q_ AST xo= 4t 24 127^ 14 v y 12 fen xur v 82 188^
+# 132a renglón 2: el rasgo sobre «24^» es un lazo adornado, distinto de la tilde en forma de r de 177^, 124^, etc. En los renglones 2 y 5 el signo sobre el 88 es una x pequeña.
+# 132a renglón 6: «so» empieza con s de gancho, distinta del 5 del «50» que abre el renglón. Renglón 7: el último signo está corregido con un borrón (p con raya, quizá sobre un 4 o una q). Renglón 9: la raya de debajo de «70+» sale del pie del 7.
+# 132: después del bloque sigue en castellano corriente: «y claro està que no serà necessario aduertir yo à V.S.»
+G 132a Y es que el residente Ingles que està aqui hablò a 24 deste a sus Altezas de parte de su Rey, diziendo q[ue] la fama de que
+G 132a el exercito que se va juntando aqui es para imbadir el Palatinato, y assi pone en consideracion lo mucho que sentiria, que se
+G 132a hiziese por ser heredad de sus nietos y seguridad de la dote de su hija, y dio un memorial oy? tambien
+# 132: la glosa acaba en «memorial oy? tambien», sin punto, al pie de la columna; no se ve en esta foto si sigue en otra hoja. El «24» de la glosa lleva encima el mismo lazo que el «24^» de los signos (renglón 2).
+
+# ===== lector B: vistas 108, 225, 233, 241 =====
+# Copia de las vistas 108, 225, 233 y 241 (BNE, MSS/18421). Lector B.
+# Convenciones añadidas a las de INSTRUCCIONES.md:
+#   v    = en las vistas 108, 225 y 241: V cursiva grande atravesada por una raya (igual que en el ejemplo 169).
+#   v+   = en esas mismas vistas: v pequeña cerrada arriba, como triangulito, con una cruz encima (igual que en el ejemplo 169).
+#   ^x   = una «x» pequeña escrita encima (88^x, 101^x). No es la rayita o tilde «^».
+#   ^    = en las vistas 108, 225 y 241 el rasgo de encima tiene forma de «r» o tilde: 123^, 186^, 171^.
+#   +=   = detrás de una sílaba y sin punto, dos rayas cruzadas por una vertical: fi+=.
+#   q    = q simple, incluida la que acaba en un pie horizontal al final de la cola; q_ = rasgo que corta la cola por la mitad.
+
+# vista 108, página derecha. Glosa al margen izquierdo. Hay dos párrafos de signos: renglones 1-9 (acaba en raya larga) y renglones 10-12.
+# La glosa va seguida y no marca dónde empieza el segundo párrafo: los dos van juntos en la letra a.
+# Renglón 1: «Ja» con J larga de lazo, distinta de la g de «gan»; podría ser el grupo copiado como «ga» en el ejemplo 228.
+# Renglón 6: v++ = la v pequeña con cruz de dos travesaños encima y, además, un «+» detrás.
+# Renglón 12: la «q» tiene el ojo lleno de tinta, como corregida, y acaba en pie horizontal.
+C 108a 101^x Ja 84 z ser sen v 3 88^x 14 123^ y 24 A 13 70 14 v 446
+C 108a v 74 50 fun sul 14 v fun os 4_ m R 14 50 72 83 os gan q
+C 108a y 12 18 4_ fir 14 82 p_ 50 p_ 72 28 14 q xur 14 v 70 13 83
+C 108a fo+ 186^ zin 14 v 426 83 427+ 13 z 4t 18 89 24 v 83 y
+C 108a 12 18 x 4t 72 18 13 72 gen v da q_ gin 16 v 85 13 y 74
+C 108a sal q_ 83 v++ 60 16 v 171^ 91 t ser p_ AST v 85 fen 91 v y 74 24
+C 108a y 13 v 83 q_ 72 ti y 24 A 13 v 67_ 13 A 24 san 50 14 v
+C 108a sir v fen 28 14 16 zin 83 gan 4t 72 13 q 79 y 72 os fen
+C 108a fur 14 83 72 TRIUP AST q 142^ z R 28 3 88^x 24
+C 108a 83 y 12 sol 83 23_ 13 go 18 13 fin 14 v gon y 24 127^ zin
+C 108a 435 zan 60 san v 12 A 13 80 14 q os q_ 93 q_ cis zin f son
+C 108a 77 fro 50 zin= AST q? zin os fen v x fi+= 4_ 74
+G 108a Bien diferentemente lo hazen Venecianos, y su embax.or en su nombre, y es de notar la impiedad, y desuerguença de aquella
+G 108a republica que en tiempo de tanta aflicion de la Iglesia esten assistiendo a los enemigos della, y en particular
+G 108a confederandose con los Olandeses, como lo han hecho ahora y en fin se vee que de tales arboles no se puede esperar otro fruto
+
+# vista 225, página derecha. Un bloque de signos, después de «V.S. haurà de tratar de esto con el» (hay un asterisco de llamada sobre «el»).
+# Renglón 2: «sen?» lleva la vocal corregida, con un borrón y un trazo como un 2 encima. «ge=» toca el borde de la hoja.
+# Renglón 4: en 85 el 5 está emborronado o corregido.
+# Renglón 5: 424t = 42 seguido, sin punto, de un 4 atravesado (4t).
+# Renglón 6: el 12 está escrito encima del renglón, con una llamada (^) entre 4t y 165^; se copia en el sitio de la llamada.
+# Renglón 7: la primera q_ tiene dos rayas, una a media cola y otra al pie.
+C 225a 13 v 3 88^x 24 t 18 24 85 v 13 3 88^x 24
+C 225a 14 y 175^ os q_ sen? 24 zin 13 28 san 50 85 13 24 y 13 v 82 cor zin ge=
+C 225a os 72 gan sin 13 fen x 28 R 24 cor 4t 12 105^ 50 he 83 fo q_ 195^
+C 225a q_ 91 v 446 v 74 50 128^ v 85? 94 435 co+ q 83 y 24 zin fen sur 14
+C 225a sen 424t v 85 91 es 4t 50 sen 82 v 85 95 car 14 88 q 14 v 4t 24
+C 225a zin 91 v 28 14 v x 12 cor 4t 12 165^ 50 os gin 89 13 zin gen v x
+C 225a 24 83 4t 71 q_ 74 71 zin fen 83 q_ fen 13 v fan 77 q 83 4t fon
+C 225a m sen tor 88^x
+# Glosa al margen izquierdo, desde el asterisco «* con el Antonio Donato», que corresponde al asterisco del texto. «con el» está también en claro en la carta.
+# Más arriba, en el mismo margen, hay otros dos trozos que no tienen signos en esta página: «descifrado para que con la noticia de ello se pueda
+# tomar la resolucion que mas convenga, por ser negocio de tanta importancia» y, con otra llamada, «Estando para tratar de lo de la distribucion
+# de din.o p.a los sacerdotes Catolicos que andan en Escocia vino el padre Ju.o Robeo y me vio anoche, y auiendole yo dicho algo». No se copian como G.
+# «pobre?»: la primera letra parece la p de «platica»; por el sentido podría ser «sobre dicho».
+G 225a con el Antonio Donato, el qual no creo que aura ydo a Olanda, porque alli no estaria seguro por la liga y amistad de
+G 225a aquellos rebeldes con Venecianos, y mandandome V.S. auisar de lo que se fuere tratando con el, yre dando mi parecer en lo
+G 225a que conuenga por la platica y noticia que tengo de las cosas q se desean saber del pobre? dicho
+
+# vista 233, página izquierda. Es otra mano (la de la vista 228). Convenciones de esta mano:
+#   v   = v pequeña cerrada arriba, como triangulito (igual que en el ejemplo 228).
+#   V   = V cursiva grande, sin raya; V+ = la misma atravesada por una raya; V+_ = la misma con un «7 cruzado» debajo.
+#   4t_ = 4 atravesado, con pie y un «7 cruzado» debajo.
+#   20+ = 20 con una cruz encima (como en el ejemplo 228). q = q que acaba en lazo; q_ = q con raya que corta la cola.
+#   ^   = rasgo en forma de «r» encima (177^, 149^, 125^).
+# Los finales de renglón se meten en el pliegue del cuaderno: el último grupo está cortado en varios renglones y puede faltar algo después.
+# Al principio de la página hay renglón y medio de signos SIN glosa en esta vista; no se copia (empieza por 79_ y acaba en 20+, delante de
+# «Las vltimas cartas que se tienen del Campo del Marq.s Spinola»). Será el final de un bloque de la página anterior.
+# Letra a, renglón 1: el último grupo («zan») está cortado en la n. Renglón 2: tras «sul» se ve solo el arranque de un signo, como un 7.
+# Renglón 3: el último grupo empieza por 1 y está cortado. Renglón 4: se ve una «o» (o un 0) y un punto; puede faltar algo.
+# Renglón 5: tras «sen» asoma una mota en el pliegue: puede faltar un grupo. Renglón 6: último grupo, un 2 cortado con una cruz encima (¿20+?).
+# Renglón 7: V+_ = V atravesada con «7 cruzado» debajo. Renglón 8: fo++ = «fo» con una cruz encima y además un «+» detrás; el segundo «fo+» no
+# lleva la cruz de encima; el último grupo, 22, está cortado en el pliegue.
+C 233a 20+ 83 y 10 A 10 lan A 12 t 4t_ 17 xar 85 12 zan?
+C 233a co q_ zan 22 y 10 t 83 fen q_ 17 V 78 10 76 t sul 7?
+C 233a 12 72 fen 177^ lan y 83 23_ 149^ f son 92 sen V+ y 1?
+C 233a 91 t gin us 10 89 22 t 83 y 10 420 60 xo zan o?
+C 233a fen fur 17 82 91 t fen xur 18 K zan 83 q_ y 10 sen
+C 233a y 71 de v zan for p_ san t 82 q car 10 y 12 60_ 2+?
+C 233a 12 V+_ 10 84 17 t 85 zan os fen A ge 125^ fon m san
+C 233a 82 fo++ 83 94 84 74 fo+ cer 77 K fan 54_ 20+ y 22?
+C 233a 89 16 q gon fan m san 435 20+
+G 233a De la Aya han llegado aqui auisos que Olandeses embiaban Embax.res a ese Rey y al de francia, para que procuren la
+G 233a continuacion de la tregua, y casso que no se pueda conseguir, que declaren las assistencias que podran dar para la guerra,
+G 233a añadiendo que no se alla muy sobrada de medios aquella peruersa gente, lo cierto sabra V.S.
+# Segundo bloque de la 233, después de «viene del ex.to del Palatinato,». Acaba en una virgulilla, antes de «Sus AA quedan con salud».
+# Letra b, renglón 1: 17_ = 17 con un «7 cruzado» debajo (no una raya lisa); 80+ = 80 con una cruz encima; el último grupo empieza por 1 y está cortado.
+# Renglón 2: el último grupo es una f larga seguida de algo cortado en el pliegue. Renglón 3: los signos «zan … 85» van entre paréntesis en la carta;
+# después de 142^ asoma un punto o trazo en el pliegue: puede faltar un grupo.
+C 233b 20+ 17 t gin 17 t 85 zan 402 y 17_ V 80+ 78 1?
+C 233b san 12 13_ 12 y 10 fon y 18 89 gun p_ 83 y 71 f son 76 f?
+C 233b 22 es q_ 83 tus zan lan 26 10 sar y gan V+ 85 lan 142^
+C 233b 91 v 71 83 v gon q_ 16_ v
+G 233b Entiendo que su A. le embiara a España a la solicitud de las prouisiones de dinero (que ya ua faltando) y a otras cosas destos estados.
+
+# vista 241, página izquierda. Un bloque de trece renglones de signos, después de «la principal sustancia de aquel Reyno».
+# Misma mano y mismas convenciones que las vistas 108 y 225.
+# Dentro del bloque hay castellano corriente: en el renglón 1, detrás de 407, «creen algunos que podria ser que hiziesse»; en el renglón 11,
+# delante de 88^x, «en muchas cosas que pretenden». No van en las líneas C.
+# Los finales de renglón se meten en el pliegue. Cortados: 83 (r. 2), «ce» y el arranque de otra letra (r. 3), 8 y el arranque de otra cifra (r. 4),
+# 1 y otra cifra (r. 5), 84 (r. 6), 1 y otra cifra (r. 8), 24 (r. 9). En los renglones 7 y 12, detrás de 94 y de «ti», asoma una mota: puede faltar un grupo.
+# Renglón 4: ru^12 = «ru» con un 12 escrito encima, sin llamada.
+# Renglón 9: 123^≡ = 123 con el rasgo encima y tres rayitas horizontales detrás. «cor?» tiene la vocal emborronada, como corregida.
+# Renglón 10: «fin» y 84 están pegados y el 8 está escrito sobre un borrón.
+C 241a 72 gen 81 14 v 407
+C 241a 3 88^x 24 93 san 72 fen 177^ gi+ x san v 189^ 14 v 46_ 83?
+C 241a fun len R os cer 24 431 car 14 88 zin fen fur 14 83 72 ce?
+C 241a 13 R y 24 91 v 4 san sin 24 91 v fin p_ AST v 85 4t ru^12 8?
+C 241a 4t fun 14 x son gin 95 82 50 170^ 18 sir 87 50 zin 28 18 1?
+C 241a v 85 13 4t len R os 14 v gan 4t 16_ 4t 14 cer fun 13 84?
+C 241a san 83 28 AST fan 83 40 13 R 4t 24 13 x 14 os 50 os 94
+C 241a 97 14 28 16 124^ 4t 24 83 99 26 v gan sen 4t car y 1?
+C 241a 123^≡ 83 72 fen 177^ os cor? zin os 82 san as 4t 177^ 4t 24?
+C 241a zin fin 84 14 sen fin os 4t 74 83 fan x san 28 18 13
+C 241a 88^x len 4t 83 28 14 83 72
+C 241a gan q gan v 4t 14 40 74 83 A 13 70 14 R 4t 24 ti
+C 241a 12 142^ 28 14 70 50 da car 14 88 zin q_ AST 4t 24 127^
+G 241a este buen suceso creen algunos que podria ser que hiziese tomar a ese Rey alguna gran resolucion en fauor de su hierno,
+G 241a pero tambien pareze que se puede esperar lo contrario, considerando la condicion del suegro timida, y pazifica, y que viendo al
+G 241a hierno en tal estado le persuadira de ueras a dexar lo ageno, y no me mueue mucho lo de juntar el parlamento de ese Reyno,
+G 241a porque no daran al Rey lo que pidiere sino los desagrauia en muchas cosas q pretenden, y el deue de estar tan lejos de hazerlo
+G 241a como la otra uez, y assi parece que sera lo mismo.
+
+# ===== lector C: vistas 209, 230, 203 =====
+# Notación de la v, como en el ejemplo 169: «v» = la v con lazos arriba y una raya horizontal que la cruza (así la escribe esta mano casi
+# siempre); «v+» = la v en triángulo con raya encima y además un palo vertical que la atraviesa.
+# vista 209, página derecha. Un bloque de cinco renglones. Glosa al margen izquierdo.
+# Delante del primer 14 hay un rasgo largo de adorno (como «2—»), que parece señal de comienzo de párrafo: no se copia.
+C 209a 14 v 176^ 13 4t 74 171^ 72 83 4t ri v+ 11 q xur 18 y 4t 94 sen
+C 209a 95 gon 13 y 24 zin 72 q_ v sin 28 14 13 435 fi+ 84 14 v 85 fon
+C 209a y 13 123^ zin 72 169^ zin 94 sen 88 125^ Ja? 174^ de? 50 119^
+C 209a 50 4t 24 83 y 12 p_ 73 4 sin 81 89 24 v 83 tus car 4t 74 fan
+C 209a 88 q 85 4 72 zu q_ zin 13 v 82 es v 72 91 89 13
+# Tercer renglón: «Ja» (J grande con lazo abajo a la izquierda; distinta de la z de «zin»; en el ejemplo 228a un signo parecido se copió
+# «ga»). «de» va entre punto y sin punto detrás («174^ . de 50 .»): puede ser signo o la palabra corriente «de».
+# Tras el último 13 sigue el texto corriente: «procurarè q se resuelua con toda breuedad…» (no es de los signos).
+G 209a En quanto a los particulares del Conde de Arguil me remito a lo que escriue a V.S., añadiendo solamente que es persona
+G 209a que mereze muy bien qualquiera asistencia y mrd. y lo de la distribucion de dinero para los sacerdotes catolicos que andan
+G 209a en Escocia, procurare etc.a?
+# La última palabra de la glosa es una abreviatura con rúbrica y a volada; «procurare» repite la palabra corriente que sigue a los signos.
+
+# vista 230, página derecha. Dos bloques, cada uno con su glosa al margen izquierdo.
+# Antes del primer signo, en el mismo renglón, texto corriente: «y me conformo como deuo con V.S. de que». Los signos empiezan en «101^».
+C 230a 101^ D 71 19 85 x
+C 230a san v 91 fan 15 y D 12 26 15 q 72 fen 177^ 82 85 13 435 cor 72 H?
+C 230a sin gon fun 36_ v+_ H y 13 san 89 23 v car 13 y 11 83 ser v fan
+C 230a v+ y far 4t 13 gin as gon cor 4t 71 194^ zin 435 13 fur v gan 50
+C 230a cor 142^+ q_ 124^+ q_ zin 13 50 car 12 v+ 50 156^ 4t 24 fon m sen
+C 230a tor car 14 88 zin fen for p_ sin 13 72 TRIUP AST q zin 94 84 13 v
+C 230a gen 4t 12 124^+ 153^ 83 435 sur 14 q_ 72 fen v 94 os R 72 4t 74
+C 230a sil q_ 83 72 gan 83 q_ y 12 san 89 94 v
+# Renglón 1: lo que hay encima de «101» no es la tilde de siempre sino un aspa pequeña (x). La x final está emborronada.
+# Renglón 2: el último signo, contra el margen, es más pequeño y anguloso que la H del renglón 3; podría ser A.
+# Renglón 3: «v+_» = v+ con el rasgo como un 7 cruzado, debajo y suelto. Renglón 5: el «v+» lleva dos rayas cruzando el palo, no una;
+# las cruces de 142^+ y 124^+ van detrás del número, a su altura (igual en el renglón 7).
+# Renglón 7: «153^» está añadido encima del renglón, con llamada de inserción entre «124^+» y «83».
+# El bloque acaba con una raya larga.
+G 230a ha sido gran cosa el auer ese Rey dado a V.S. por escrito su forma de declaracion para la defensa del Palatinato por
+G 230a las razones que V.S. apunta, y por otras muchas que ay para ello, y presupuesto lo sobre dicho parece que se podria
+G 230a esperar, que mediante la mucha prudencia de V.S. fuesen menores los effectos desta declaracion,
+C 230b 72 3 sen 93 82 A 73 gon sir 13 sur 14 4t 12 zin TRIUP^ da≡ 435 91
+C 230b v 72 fen sul 83 419 fon m sen 4t 71 q_ 74 71 83 y 12 28 13 4t
+C 230b 4 v+= as 4t 12 175^ os A 13 70 14 12 4t x 0? 10 y tre cor gen
+C 230b es sen 4t 14 y TRIUP da≡ 83 sur AST 83 75_ car 12 fin cor q_ 75 gin
+C 230b 14 q R 71 50 da 28 18 14 es 13 fen q fon 4t 12 y 13 87 75 13
+C 230b 83 446 v 74 zin cor 93 4t 84 gan 194^ 83 16_ zin= 14
+# «da≡» = da seguido de tres rayas horizontales; «v+=» y «zin=» = seguidos de dos rayas. «TRIUP^» = triángulo con una raya suelta encima.
+# Renglón 3: la raya que se ve bajo «12» es tinta del otro lado de la hoja, no raya del signo. «0?» = redondel suelto entre puntos
+# (cero u o). Los signos siguen seguramente en la página siguiente (el renglón 6 acaba sin raya de cierre).
+G 230b Estremada historia fue la que pasó V.S. con ese Embax.or de Sauoya sobre las cosas de la Valtolina?, la qual no haze al
+G 230b casso al Duque de Sauoya, por tener el el paso de fuera de Italia para si
+# La glosa llega en esta hoja hasta «para si». Debajo asoma, en otra hoja que queda detrás, un renglón cortado («[...] hasta agora,»):
+# no se copia porque no es de esta página. «Valtolina?»: la primera letra tiene mucho adorno, V o B.
+
+# vista 203, página derecha. Tres bloques de signos y una sola glosa seguida al margen izquierdo, que solo alcanza a los dos primeros.
+# Entre el primero (203a) y el segundo (203b) hay texto corriente en los mismos renglones: «deuemos seguir el parecer de V.S. en todo, y
+# particularmente en esto». Esas palabras están repetidas dentro de la glosa, y por ahí se ha partido.
+C 203a 14 4t TRIUP y 18 14 x 24 14 v zin 28 18 is 14 son es q_ 4?
+C 203a 71 p_ 74 ze q_ 83 435 y 24 13 m sin 24 95 416 14 v lu 50 84
+C 203a 24 10 y ri v+ 11 q xur 18 y 4t 12 zin 28 18 os car 13 14 4t cer
+C 203a 24 ton 94 4t 12 A 13 14 4_ 78 13 85 14 4t 127^ ri 50 ce
+C 203a cor 124^ q_ R 72 fer q_ 3 74
+# Renglón 1: delante, raya larga de comienzo de párrafo. El «14» que va entre «is» y «son» está bajo una mancha de tinta, pero se lee. El último signo es
+# un 4 repasado con trazo grueso sobre otro más fino: puede haber sido 4t corregido en 4, o al revés.
+# Renglón 3: el «14» que sigue a «13» está añadido encima del renglón, con llamada de inserción entre «13» y «4t».
+# Renglón 4: el «4_» lleva raya debajo y además un pie, como el q_.
+G 203a el pliego en que uinieron estas dos cartas de V.S. lo aurio mi secretario en Bruselas, y dió al Conde de Arguil la que
+G 203a uinó para el, pero despues me la ha embiado el mismo Conde, y aunque por muchos respectos
+# Sigue en la glosa lo que en la carta está en claro: «deuemos seguir el parecer de V.S. en todo, y particularmente en esto,».
+C 203b 94 A 13 car 14 89
+C 203b 85 84 4t 12 gan sen 4t 12 101_+ R 4t 24 91 es 4t ri A 71
+C 203b gan 95 81 14 4t gan 13 lu zin TRIUP y 12 70 18 14 v 85 13 O+_?
+C 203b q_ AST 83 v 3 son 83 3 R 72 24 zin+ 4 son 84 71
+# Renglón 3: «O+_» es un signo que no está en la lista: un óvalo con una cruz dentro y un palo que baja y acaba en un pie con raya.
+# El bloque acaba con una raya larga.
+G 203b me ha parecido dilatar el ajustarlo con el Conde hasta mi buelta a Bruselas, que placiendo a Dios sera dentro de tres, o,
+G 203b quatro dias
+# Tercer bloque, sin copiar: cuatro renglones al pie de la página, párrafo aparte, que empieza «50 car 12 14…» y acaba «…gi q_ fan».
+# No tiene glosa en esta vista: la del margen termina en «quatro dias» con rúbrica de cierre. Que esa glosa no le toca es una
+# deducción (el párrafo anterior acaba con raya y la longitud de la glosa casa con 203a y 203b); la suya estará en la página siguiente.
+
