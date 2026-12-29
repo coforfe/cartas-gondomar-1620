@@ -189,6 +189,53 @@ artículo de Rodríguez Gómez delante.
   como no leído para las tres claves.
 - La glosa de la 132 sigue en la 133, y la cifra de la 230 sigue en otra hoja: ahí faltan palabras para todas las claves.
 
+
+## Prueba 4 · ¿son dos los signos «A» en todo el tomo? (preparada y hecha 2026-12-29)
+
+- Scripts: `analisis/prueba_dos_a.py`, `analisis/recortes_dos_a.py`; después, `analisis/a_es_h.py`
+- Semilla: 20280004
+- Orden: `python3 -I analisis/prueba_dos_a.py . calibrar`, después `python3 -I analisis/recortes_dos_a.py . <carpeta>` y `... comprobar`
+- Resultados: `resultados/prueba4_dos_a_calibracion.txt`, `..._recortes.tsv`, `..._sitios.tsv`, `..._formas_lector1.tsv`, `..._formas_lector2.tsv`,
+  `..._resultado.txt`; `resultados/a_es_h_v1.txt`
+- Predicción sellada: commit local d9bb356, antes de ampliar ninguna «A» de las cartas con glosa
+
+**De dónde sale.** En las cartas de Spínola y de Bucquoy la «A» con un travesaño vale *h* y con dos, *de* (16 de 16). En las demás copias estaban mezcladas.
+
+**Antes de mirar.**
+- Son 84 «A» con glosa. Para cada una se mide si la glosa pide «de» en ese sitio, leyendo la vista con una tabla que no la ha visto. Solo lo pide con claridad
+  en dos: las «A» tercera y cuarta de la vista 169.
+- Control positivo: los 83 (= *de*), tratados como desconocidos, se reconocen en 213 de 238 sitios. Control negativo: un signo inventado, 13 de 576.
+- Dos lectores que solo ven recortes barajados cuentan los travesaños: las 84, tres de la vista 152 (sin glosa) y 16 de forma ya conocida.
+- Predicción: esas dos llevan dos travesaños, y como mucho 4 de las otras 82. No se evalúa si fallan más de 2 de los 16 controles o quedan más de 12 dudosas.
+
+**Resultado (comprobado).** Superada.
+- Los lectores coinciden en las 103. Controles, 16 de 16. Ninguna dudosa.
+- Las dos de la vista 169 llevan dos travesaños. De las otras 82, una: la segunda de la vista 231. Con las formas barajadas 10000 veces, p = 0,0001.
+
+**Visto después** (no estaba en la predicción).
+- **La de la vista 231 también es *de*.** Nuestra copia repartió mal la glosa: los tres últimos renglones de 231a son el principio de 231b. El renglón dice «la
+  composición del Monferrato con el Duque de Saboya». Con glosa, 3 de 3.
+- **La «A» final del primer renglón de 216b es una «H»** (= c): «la declaración». Error de copia, visto en la foto y en la glosa.
+- **La de un travesaño es *h*.** Comparando con la glosa sin quitarle la h, cae sobre una «h» en 59 de 81 sitios; una «h» puesta al azar, en 10 de 576. En los otros
+  22, uno es la «H» y los demás son palabras con h que la glosa escribe sin ella o con g (*auer*, *aora*, *agora*, *alla*, *boemia*, *Aya*) o que tenían mal repartida
+  la glosa (mirados uno a uno; inferido).
+
+**Límite.** Solo entran las vistas copiadas, 40 de las 90 con cifra. Los dos lectores son modelos de Claude y pueden compartir errores. En la vista 231 el segundo travesaño cae sobre una mancha; es el más dudoso, y lo dijeron
+los dos.
+
+## La tabla v4 (2026-12-29; edición, no prueba)
+
+- `analisis/alinear_pares_v4.py` y `analisis/tabla_gondomar_v4.py` → `resultados/tabla_gondomar_v4.tsv` y `resultados/medida_v4_cartas.txt`. Repetida, sale igual.
+- **Pares corregidos:** las dos «A» separadas, la glosa de la vista 231 bien repartida y la «H» de la 216. Las copias no se tocan; los cambios están en el programa.
+- **Tres reglas de lectura:** la cruz da la forma en *-a* (la v3 suponía un plural); la *-s* final es de «q_» cuando «q_» viene detrás; si dos valores empatan, gana el que
+  mejor casa con la glosa sitio a sitio (*es* = *ne* en 31 de 32).
+- **Signos añadidos** de las cartas sin glosa, con el origen en su columna.
+- **Valores nuevos de la glosa:** *tre* = Duque de Saboya (vistas 230 y 231) y *tri* = Duque de Mantua (231). No están en el artículo.
+- **Medida** (`analisis/medir_v3_v4.py` → `resultados/medida_v3_v4.txt`). Cada vista con glosa, leída con tablas que no la han visto: de 2129 a 2174 palabras enteras de 2843
+  (74,9 % y 76,5 %) y de 85,1 % a 86,3 % de las letras. Mejora en 22 tramos, empeora en 1 y queda igual en 25. Separar las «A» no cambia la cuenta; la cruz da 24 palabras
+  más, el plural 2 y el desempate 19. Las reglas se vieron en estos mismos pares: no es una prueba.
+- **En las tres cartas sin glosa**, sin usar los signos sacados solo de la propia carta: 352 de 364 palabras; con la v3, 327; con todos, 357.
+
 ## Estado en Cyphersolver
 
 El tomo MSS/18421 no está en su catálogo (comprobado el 2026-12-27). No hemos encontrado ninguna lectura anterior de estas cartas.
@@ -339,7 +386,7 @@ de la vista 152.
 - **Apoyos independientes:** el texto en claro repite «el dicho Duque» y «los dichos protestantes»; una frase cifrada sigue ocho hojas después; dos renglones dan
   italiano («non se[n]za mio gran dispiacere») dentro de una carta en italiano.
 - **Hallazgo sobre la clave:** «A» son dos signos, con un travesaño (*h*) y con dos (*de*); 10 de 10 en esta carta. Se vio primero por el sentido y después en la
-  foto. En las copias anteriores del tomo están mezclados: la tabla v3 los tiene juntos como «A», nulo. Pendiente de repasar.
+  foto. En las copias anteriores del tomo están mezclados: la tabla v3 los tiene juntos como «A», nulo. Repasadas después (prueba 4).
 - **Correcciones del secretario** (inferido): *f* por *p* en *Palatinato* y *protestantes*; 87 por 84 en *dice*.
 - **Rectificación del inventario.** Las vistas 159 a 161 tienen cuatro trozos sin glosa (carta de Bucquoy), sin leer.
 - **Edición anterior.** Ninguna encontrada en una búsqueda en internet. NO VERIFICADO: A. Retortillo Atienza, «El ejército de Ambrosio Spínola en el Palatinado,
@@ -358,7 +405,7 @@ de la vista 152.
   signos, 301 con valor visto en nuestros pares (270 también en el artículo), 9 solo en el artículo y 24 leídos aparte, con su motivo.
 - **Medida.** 137 de 139 palabras letra por letra y en orden (123 sin los leídos aparte); 1000 claves barajadas: mediana 32, p99 41, máximo 44. La lectura se
   propuso mirando la salida de la clave: la medida dice que la sigue, no que sea una prueba sellada.
-- **Las dos «A»:** 6 de 6, con las formas copiadas antes de leer. Con la carta de Spínola, 16 de 16. Las demás cartas del tomo siguen sin repasar.
+- **Las dos «A»:** 6 de 6, con las formas copiadas antes de leer. Con la carta de Spínola, 16 de 16. Las demás cartas del tomo, en la prueba 4.
 - **La cruz detrás de un signo-palabra** (`analisis/cruz_forma_en_a.py` → `resultados/cruz_forma_en_a_v1.txt`): da la forma en *-a* en 22 de 25 signos, 45 de 47
   veces con la palabra en la glosa de su trozo. No encajan *quir* (conformidad) ni *ti* (comen-); *da* está sin decidir. Es una observación sobre los pares ya
   vistos (inferido). Una prueba de verdad pediría vistas con glosa sin copiar.
@@ -366,4 +413,8 @@ de la vista 152.
 - **Dudas:** «otros no echan a esto su dilación»; la marca pegada a 178 (*reino*); en claro, «an dado por [·]» y «desuir».
 - **Edición anterior.** Ninguna encontrada en dos búsquedas en internet. NO VERIFICADO: A. Retortillo Atienza (véase el apartado anterior).
 - **Rectificación del inventario.** Ya no conocemos ningún trozo sin glosa por leer. No se han copiado todas las vistas.
+- **Corrección (2026-12-29, más tarde).** Lo anterior no era cierto. Al menos seis trozos no tienen glosa en su página (comprobado en la foto): vistas 46 (7 renglones,
+  Bruselas, 30 de abril de 1620), 54 (6, Bruselas, 7 de abril), 70 (3, Bruselas, abril), 125 (9, copia de una carta del conde de Oñate a Pedro de San Juan, del 10 de junio; sigue
+  en la 126), 233 (renglón y medio) y 256 (4). Las de abril parecen de Spínola por la firma (inferido). Puede que la glosa de alguno esté en la página anterior o en la siguiente, como la del final de la 203, que está en la 204. Hemos copiado
+  la cifra de 40 de las 90 vistas.
 - **Enviado a Cyphersolver** con permiso: https://github.com/dbourdeau/cyphersolver/issues/4580#issuecomment-8195595203.

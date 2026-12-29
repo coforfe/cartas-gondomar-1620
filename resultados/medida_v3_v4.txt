@@ -1,0 +1,59 @@
+Lectura de cada vista con glosa con tablas que no la han visto. Letras recuperadas y palabras enteras (mismas cuentas que en la prueba 3).
+
+v3: letras 85.1 %; palabras enteras 2129 de 2843 (74.9 %)
+v4, solo pares corregidos y A= aparte: letras 85.2 %; palabras enteras 2129 de 2843 (74.9 %)
+v4, más la regla de la cruz: letras 85.8 %; palabras enteras 2153 de 2843 (75.7 %)
+v4, más el plural: letras 85.8 %; palabras enteras 2155 de 2843 (75.8 %)
+v4 completa (más el desempate): letras 86.3 %; palabras enteras 2174 de 2843 (76.5 %)
+
+tramos en que la v4 saca más palabras que la v3: 22; menos: 1; igual: 25
+
+tramo	v3	v4	palabras
+agosto:177	242	242	342
+apartadas_v1.txt:114a	28	28	35
+apartadas_v1.txt:171a	98	101	125
+apartadas_v1.txt:171b	75	76	115
+apartadas_v1.txt:213a	26	27	35
+apartadas_v1.txt:213b	22	23	26
+apartadas_v1.txt:240a	12	12	15
+apartadas_v1.txt:240b	20	20	30
+apartadas_v1.txt:248a	15	15	19
+apartadas_v2.txt:126a	16	16	20
+apartadas_v2.txt:126b	6	6	8
+apartadas_v2.txt:126c	19	19	22
+apartadas_v2.txt:127a	20	20	44
+apartadas_v2.txt:142a	41	42	51
+apartadas_v2.txt:143a	54	55	66
+apartadas_v2.txt:85a	38	38	49
+pares_v1.txt:219a	44	43	54
+pares_v1.txt:220a	113	116	149
+pares_v1.txt:220b	39	39	46
+pares_v1.txt:221c	1	1	1
+pares_v1.txt:221d	1	1	2
+pares_v1.txt:221e	2	2	3
+pares_v1.txt:231a	30	31	63
+pares_v1.txt:231b	35	38	59
+pares_v1.txt:234a	27	29	35
+pares_v1.txt:234b	8	9	12
+pares_v1.txt:73a	64	64	93
+pares_v2_nuevos.txt:169a	182	191	235
+pares_v2_nuevos.txt:216a	57	59	78
+pares_v2_nuevos.txt:216b	31	31	39
+pares_v2_nuevos.txt:228a	35	37	42
+pares_v2_nuevos.txt:228b	26	27	41
+pares_v2_nuevos.txt:229a	35	38	51
+pares_v3_nuevos.txt:108a	56	57	65
+pares_v3_nuevos.txt:132a	64	65	71
+pares_v3_nuevos.txt:188a	13	13	16
+pares_v3_nuevos.txt:188b	8	8	9
+pares_v3_nuevos.txt:203a	38	38	41
+pares_v3_nuevos.txt:203b	19	19	25
+pares_v3_nuevos.txt:209a	36	38	48
+pares_v3_nuevos.txt:215a	78	78	93
+pares_v3_nuevos.txt:225a	51	51	65
+pares_v3_nuevos.txt:230a	46	49	59
+pares_v3_nuevos.txt:230b	28	28	40
+pares_v3_nuevos.txt:233a	46	47	60
+pares_v3_nuevos.txt:233b	18	18	26
+pares_v3_nuevos.txt:241a	74	74	104
+pares_v3_nuevos.txt:83a	92	95	116

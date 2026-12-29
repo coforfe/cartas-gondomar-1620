@@ -44,16 +44,18 @@ la misma carta en claro. Foto: Biblioteca Nacional de España, MSS/18421, vista 
   apartadas. Las barajadas se quedan en el 24 %.
 - **Prueba 3** (sellada): con los pares alineados de nuevo, y la clave impresa como guía, salen enteras el 80 % de las palabras en once
   vistas apartadas. Con la clave anterior salían el 71 %.
+- **Prueba 4** (sellada): la «A» son dos signos. Con un travesaño vale *h*; con dos, *de*. Dos lectores a ciegas coinciden en las 103, y la glosa lo confirma.
 - **Cotejo con una traducción de la época.** Una carta de Bedmar al Rey va entera en cifra y sin glosa, y su traducción está dos
   páginas después. La tabla recupera el 70 % de sus letras sin haber visto ese texto; las barajadas, el 19 %.
 
 ### Lo que no sabemos
 
 - **Si hay más de una tabla en el tomo.** Las cartas de Bedmar se leen peor que la del Rey.
-- **Los valores de los grupos raros.** De los 378 signos distintos de la tabla v3, 172 son firmes: vistos tres veces o más y con el mismo
-  valor en la mitad de los casos al menos.
+- **Los valores de los grupos raros.** De los 389 signos de la tabla v4, 165 son firmes: vistos tres veces o más en los pares y con el
+  mismo valor en la mitad de los casos al menos.
 - **Dos signos de la carta del 21 de julio:** el 22 subrayado y *sel*. Tenemos una conjetura para cada uno, no una lectura.
-- **Si queda más cifra sin glosa en el tomo.** De la que conocemos no queda ningún trozo por leer, pero no hemos copiado todas las vistas.
+- **Qué dice el resto de la cifra.** Hemos copiado la de 40 de las 90 vistas. Entre las demás hay al menos seis trozos sin glosa en su página (vistas 46, 54,
+  70, 125, 233 y 256).
 - **Cuánto falla la transcripción.** Casi toda la hizo un solo lector, un modelo de Claude. La carta del 21 de julio tiene dos lectores, los
   dos modelos de Claude: coinciden en 205 de 207 signos. También la del 22 de julio, 330 de 339, y la del 8 de julio, 332 de
   336.
@@ -201,8 +203,9 @@ palabras que la nuestra solo tenía a trozos. No reproducimos su tabla; la citam
   419 = Saboya, 175 = qual, 171 = particularmente, 420 = tregua, 105 = liga, 170 = paz, 435 = V.S., 401 = Su Majestad.
 - **Números subrayados**, también para palabras: 13 = España, 16 = estado, 17 = execución, 18 = exército, 23 = Francia, 36 = forma,
   71 = hereges.
-- **Grupos de letras que valen una palabra:** tra = duque, mu = Baviera, sul = embaxador, sil = effecto, sal = enemigos, zu = católico.
-- **Una raya o cruz** cambia a veces el valor: 4 con raya = l; q con raya debajo = s; «A» con un travesaño = h, con dos = de; y con un 7 debajo = ll.
+- **Grupos de letras que valen una palabra:** tra = duque, mu = Baviera, sul = embaxador, sil = effecto, sal = enemigo, zu = católico,
+  tre = Duque de Saboya, tri = Duque de Mantua.
+- **Una raya o cruz** cambia a veces el valor: 4 con raya = l; q con raya debajo = s; «A» con un travesaño = h, con dos = de (prueba 4); y con un 7 debajo = ll.
 - **Una cruz detrás de un signo-palabra** le pone el final en *-a*: *otro* y *otra*, *camino* y *camina*, *imperio* e *imperia-l* (inferido; encaja en 22 de los
   25 signos-palabra con cruz, [lista](resultados/cruz_forma_en_a_v1.txt)).
 - **Números con una «x» o varias cruces encima** (76, 77, 79, 96): no valen nada; marcan el principio o el fin de un trozo en cifra.
@@ -217,11 +220,29 @@ palabras que la nuestra solo tenía a trozos. No reproducimos su tabla; la citam
 | 24 | o | 91 | co | san | ra |
 
 La tabla completa, con las veces que sale cada signo en nuestros pares y cuántas tiene ese valor, está en
-[`resultados/tabla_gondomar_v3.tsv`](resultados/tabla_gondomar_v3.tsv). Donde el valor solo lo da el artículo, se dice «(artículo)» y no
-se copia. Las versiones anteriores ([v1](resultados/tabla_gondomar_v1.tsv), [v2](resultados/tabla_gondomar_v2.tsv)) se conservan.
+[`resultados/tabla_gondomar_v4.tsv`](resultados/tabla_gondomar_v4.tsv), con los signos vistos solo en las cartas sin glosa. Donde el valor solo lo da el artículo, se dice «(artículo)» y no
+se copia. Las versiones anteriores ([v1](resultados/tabla_gondomar_v1.tsv), [v2](resultados/tabla_gondomar_v2.tsv), [v3](resultados/tabla_gondomar_v3.tsv)) se conservan.
 <!-- /clave -->
 
 ## Cambios recientes y conclusiones
+
+### Las dos «A», repasadas en las demás cartas, y una tabla nueva · 29 de diciembre de 2026, noche
+
+![Tres renglones en cifra con una «A» rodeada en rojo y su lectura: «promesas del Palatino, o de algún», «pliegos de cartas del» y «la composición del Monferrato»; debajo, cinco «A» ampliadas con un solo travesaño](docs/img/dos_signos_a_1620.jpg)
+
+*Las tres «A» de dos travesaños que tienen descifrado de la época, y cinco de un travesaño. Foto: Biblioteca Nacional de España, MSS/18421, vistas 73, 169,
+171, 213, 219 y 231, CC BY 4.0; recortada y anotada.*
+
+- **La «A» son dos signos en todas las cartas que hemos copiado** (prueba 4, sellada y superada). Dos lectores contaron los travesaños de 103 «A» sin saber para qué era, y
+  coincidieron en todas. Con dos vale *de*; con uno, *h*.
+- **La que parecía fallar era un error nuestro.** Habíamos cortado mal la glosa de la vista 231. El renglón dice «la composición del Monferrato»: con
+  glosa, las «A» de dos travesaños son *de* las tres veces.
+- **Las lecturas anteriores casi no cambian.** En las cartas con glosa solo hay esas tres.
+- **Tabla v4** ([`tabla_gondomar_v4.tsv`](resultados/tabla_gondomar_v4.tsv)). Saca enteras el 76,5 % de las palabras de las vistas con glosa, leyendo cada una con
+  una tabla que no la ha visto; la v3, el 74,9 %. Lo que más ayuda es la regla de la cruz. No es una prueba sellada.
+- **Dos valores nuevos, de la glosa:** *tre* es «Duque de Saboya» y *tri*, «Duque de Mantua».
+- **Rectificación.** Dijimos que no quedaba ningún trozo conocido sin glosa por leer. No es así: hay al menos seis (vistas 46, 54, 70, 125, 233 y 256).
+  Uno es de una carta del conde de Oñate.
 
 ### La carta del conde de Bucquoy, entera, y lo que hace la cruz · 29 de diciembre de 2026, noche
 
@@ -335,6 +356,7 @@ España, MSS/18421, vista 152, CC BY 4.0; recortada.*
 | 1 | ¿Lee la tabla de las glosas cinco vistas apartadas? | Superada | 51 % de la glosa; barajadas p99 20 % | > p99 de las barajadas y ≥ 39 % |
 | 2 | ¿Lee mejor la tabla ampliada, sin nulos, otras cinco vistas apartadas? | Superada | 65 % frente a 48 % de la tabla de la prueba 1; barajadas p99 24 % | > p99 y al menos 5 puntos más |
 | 3 | ¿Lee mejor la tabla con los signos-palabra alineados de nuevo, en once vistas apartadas? | Superada | 80,4 % de las palabras enteras frente a 70,5 % con la clave anterior; letras, 0,872 frente a 0,826; signos-palabra, 76 % (azar p99 17 %) | ≥ 5 puntos más; ≥ 0,02 más; ≥ 50 % y > p99 |
+| 4 | ¿Son dos los signos «A» en todas las cartas copiadas: con un travesaño, *h*; con dos, *de*? | Superada | los 2 sitios donde la glosa pide *de* llevan dos travesaños, y solo 1 de los otros 82; controles, 16 de 16; formas barajadas, p = 0,0001 | 2 de 2; 4 como mucho de 82; ≥ 14 de 16 controles |
 | — | Cotejo de la carta de 177-178 con su traducción, tabla sin la vista 171 (sin sellar) | Coincide | 70,2 % de la traducción; barajadas p99 18,7 % | — |
 | — | La misma carta con la clave impresa de Rodríguez Gómez (2022) donde da valor, la nuestra donde no (sin sellar) | Casa | 81,3 %; 213 de 342 palabras enteras; barajadas p99 25,3 % | — |
 
@@ -343,8 +365,8 @@ Detalle, predicciones selladas y límites en [`informe_gondomar.md`](informe_gon
 
 ## Límites
 
-- **Lectores que son el mismo modelo.** Toda la transcripción la hizo Claude: casi siempre un solo lector, y en la prueba 3, tres lectores que
-  no conocían la clave ni la predicción. Pueden compartir errores. En dos vistas se vieron de refilón palabras sueltas de la
+- **Lectores que son el mismo modelo.** Toda la transcripción la hizo Claude: casi siempre un solo lector; en la prueba 3, tres lectores que
+  no conocían la clave ni la predicción, y en la 4, dos que solo veían recortes sueltos. Pueden compartir errores. En dos vistas se vieron de refilón palabras sueltas de la
   glosa antes de acabar de copiar la cifra; está anotado.
 - **La medida es parcial.** Cuenta las letras de la glosa que salen en orden en la lectura; no dice que la lectura sea limpia.
 - **Las lecturas de las cartas del 8, el 21 y el 22 de julio son edición:** no tienen glosa ni traducción con que cotejarse.
@@ -377,6 +399,10 @@ python3 -I analisis/tabla_gondomar_v3.py .
 python3 -I analisis/leer_carta_spinola_1620.py .
 python3 -I analisis/leer_carta_bucquoy_1620.py .
 python3 -I analisis/cruz_forma_en_a.py .
+python3 -I analisis/prueba_dos_a.py . comprobar
+python3 -I analisis/a_es_h.py .
+python3 -I analisis/tabla_gondomar_v4.py .
+python3 -I analisis/medir_v3_v4.py .
 ```
 
 ## Licencia y créditos

@@ -1,0 +1,9 @@
+Palabras que salen letra por letra, en orden, en las tres cartas sin glosa. No es una prueba: las lecturas se hicieron mirando la clave.
+
+carta	palabras	v3 sola	v4 sin lo suyo	v4 entera
+Bedmar, 21 de julio	98	91	95	96
+Spínola, 22 de julio	127	112	121	124
+Bucquoy, 8 de julio	139	124	136	137
+las tres	364	327	352	357
+
+signos de la tabla v4: 389: pares 305, artículo 27, pares, regla de la cruz 21, sin valor 17, pares y cartas sin glosa 12, cartas sin glosa 7

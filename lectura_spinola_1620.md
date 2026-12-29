@@ -89,7 +89,8 @@ escribe bien las dos. En *dice* puso 87 (*ca*) por 84 (*di*): es la única corre
 | 76, 79 y 96 con una «x» o varias cruces encima | nada | Al principio, y una vez al final, de los trozos en cifra |
 
 **Un error nuestro.** Las dos «A» las copiábamos como un solo signo en todo el tomo. En esta carta salen diez veces, y la forma coincide siempre con el
-valor: cinco con un travesaño, cinco con dos (comprobado en la foto). Falta repasar las demás cartas.
+valor: cinco con un travesaño, cinco con dos (comprobado en la foto). Después hemos repasado las demás cartas copiadas
+y también es así ([prueba 4](informe_gondomar.md)).
 
 ## Límites
 
@@ -187,7 +188,8 @@ both correctly. In *dice* (says) he wrote 87 (*ca*) for 84 (*di*): the only corr
 | 76, 79 and 96 with an “x” or several crosses above | nothing | At the beginning, and once at the end, of the ciphered stretches |
 
 **A mistake of ours.** We had been copying the two “A”s as one sign throughout the volume. In this letter they occur ten times, and the shape always matches
-the value: five with one crossbar, five with two (checked in the photo). The other letters still have to be gone over.
+the value: five with one crossbar, five with two (checked in the photo). We have since gone over the other letters
+we have copied, and it holds there too ([test 4](informe_gondomar.md), in Spanish).
 
 ## Limits
 

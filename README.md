@@ -45,16 +45,18 @@ in clear. Photo: Biblioteca Nacional de España, MSS/18421, view 178, CC BY 4.0;
   views. Shuffled keys stay at 24%.
 - **Test 3** (sealed): with the pairs aligned again, and the printed key as a guide, 80% of the words come out whole on eleven set-aside
   views. With the previous key, 71% did.
+- **Test 4** (sealed): the “A” is two signs. With one crossbar it is *h*; with two, *de*. Two blind readers agree on all 103, and the gloss confirms it.
 - **Check against a translation of the time.** A letter from Bedmar to the King is entirely in cipher with no gloss, and its
   translation is two pages later. The key recovers 70% of its letters without having seen that text; shuffled keys, 19%.
 
 ### What we do not know
 
 - **Whether there is more than one key in the volume.** Bedmar's letters read worse than the King's.
-- **The values of rare groups.** Of the 378 different signs in table v3, 172 are firm: seen three times or more, with the same value in at
+- **The values of rare groups.** Of the 389 signs in table v4, 165 are firm: seen three times or more in our pairs, with the same value in at
   least half of the cases.
 - **Two signs in the letter of 21 July:** underlined 22 and *sel*. We have a conjecture for each, not a reading.
-- **Whether there is more unglossed cipher in the volume.** Of what we know of, no stretch is left unread, but we have not copied every view.
+- **What the rest of the cipher says.** We have copied the cipher of 40 of the 90 views. The others include at least six stretches with no gloss on their page
+  (views 46, 54, 70, 125, 233 and 256).
 - **How much the transcription errs.** Nearly all of it was made by a single reader, a Claude model. The letter of 21 July has two readers,
   both Claude models: they agree on 205 of 207 signs. So do the one of 22 July, 330 of 339, and the
   one of 8 July, 332 of 336.
@@ -205,8 +207,8 @@ fragments. We do not reproduce his table; we cite it. Details in [`informe_gondo
 - **Underlined numbers**, also for words: 13 = España (Spain), 16 = estado (state), 17 = execución (execution), 18 = exército (army),
   23 = Francia (France), 36 = forma (form), 71 = hereges (heretics).
 - **Groups of letters that stand for a word:** tra = duque (duke), mu = Baviera (Bavaria), sul = embaxador (ambassador), sil = effecto (effect),
-  sal = enemigos (enemies), zu = católico (Catholic).
-- **A stroke or cross** sometimes changes the value: 4 with a stroke = l; q with a stroke below = s; “A” with one crossbar = h, with two = de; y with a 7
+  sal = enemigo (enemy), zu = católico (Catholic), tre = Duque de Saboya (Duke of Savoy), tri = Duque de Mantua (Duke of Mantua).
+- **A stroke or cross** sometimes changes the value: 4 with a stroke = l; q with a stroke below = s; “A” with one crossbar = h, with two = de (test 4); y with a 7
   below = ll.
 - **A cross after a word sign** gives it the ending *-a*: *otro* and *otra* (other), *camino* (road) and *camina* (walks), *imperio* (empire) and *imperia-l*
   (inferred; it fits 22 of the 25 word signs with a cross, [list](resultados/cruz_forma_en_a_v1.txt)).
@@ -222,11 +224,29 @@ fragments. We do not reproduce his table; we cite it. Details in [`informe_gondo
 | 24 | o | 91 | co | san | ra |
 
 The full key, with how often each sign occurs in our pairs and how many times with that value, is in
-[`resultados/tabla_gondomar_v3.tsv`](resultados/tabla_gondomar_v3.tsv). Where only the article gives the value, the table says “(artículo)” and
-does not copy it. The earlier versions ([v1](resultados/tabla_gondomar_v1.tsv), [v2](resultados/tabla_gondomar_v2.tsv)) are kept.
+[`resultados/tabla_gondomar_v4.tsv`](resultados/tabla_gondomar_v4.tsv), including the signs seen only in the unglossed letters. Where only the article gives the value, the table says “(artículo)” and
+does not copy it. The earlier versions ([v1](resultados/tabla_gondomar_v1.tsv), [v2](resultados/tabla_gondomar_v2.tsv), [v3](resultados/tabla_gondomar_v3.tsv)) are kept.
 <!-- /clave -->
 
 ## Recent changes and conclusions
+
+### The two “A”s, checked in the other letters, and a new table · 29 December 2026, night
+
+![Three lines in cipher with one “A” circled in red and their reading: “promesas del Palatino, o de algún”, “pliegos de cartas del” and “la composición del Monferrato”; below, five enlarged “A”s with a single crossbar](docs/img/dos_signos_a_1620.jpg)
+
+*The three “A”s with two crossbars that have a decipherment of the time, and five with one crossbar. Photo: Biblioteca Nacional de España, MSS/18421, views
+73, 169, 171, 213, 219 and 231, CC BY 4.0; cropped and annotated.*
+
+- **The “A” is two signs in every letter we have copied** (test 4, sealed and passed). Two readers counted the crossbars of 103 “A”s without knowing what for, and
+  agreed on every one. With two it stands for *de* (of); with one, for *h*.
+- **The one that seemed to fail was our own mistake.** We had split the gloss of view 231 in the wrong place. The line says “la composición del Monferrato”
+  (the settlement over Montferrat): where there is a gloss, the “A” with two crossbars is *de* all three times.
+- **The earlier readings hardly change.** The glossed letters have only those three.
+- **Table v4** ([`tabla_gondomar_v4.tsv`](resultados/tabla_gondomar_v4.tsv)). It gets 76.5% of the words whole in the glossed views, each read with a table that has
+  not seen it; v3 gets 74.9%. The rule of the cross helps most. This is not a sealed test.
+- **Two new values, from the gloss:** *tre* is “Duque de Saboya” (Duke of Savoy) and *tri*, “Duque de Mantua” (Duke of Mantua).
+- **Correction.** We said that no known stretch without a gloss was left unread. That was wrong: there are at least six (views 46, 54, 70, 125, 233 and 256).
+  One is from a letter of the Count of Oñate.
 
 ### The Count of Bucquoy's letter, whole, and what the cross does · 29 December 2026, night
 
@@ -342,6 +362,7 @@ España, MSS/18421, view 152, CC BY 4.0; cropped.*
 | 1 | Does the key from the glosses read five set-aside views? | Passed | 51% of the gloss; shuffled p99 20% | > shuffled p99 and ≥ 39% |
 | 2 | Does the enlarged key, read without nulls, read five other set-aside views better? | Passed | 65% against 48% for the test-1 key; shuffled p99 24% | > p99 and at least 5 points more |
 | 3 | Does the key with the word signs aligned again read eleven set-aside views better? | Passed | 80.4% of the words whole against 70.5% with the previous key; letters, 0.872 against 0.826; word signs, 76% (random p99 17%) | ≥ 5 points more; ≥ 0.02 more; ≥ 50% and > p99 |
+| 4 | Is the “A” two signs in every letter copied: with one crossbar, *h*; with two, *de*? | Passed | the 2 places where the gloss asks for *de* have two crossbars, and only 1 of the other 82 has; controls, 16 of 16; shuffled shapes, p = 0.0001 | 2 of 2; at most 4 of 82; ≥ 14 of 16 controls |
 | — | Check of the 177-178 letter against its translation, key without view 171 (not sealed) | Matches | 70.2% of the translation; shuffled p99 18.7% | — |
 | — | The same letter with the printed key of Rodríguez Gómez (2022) where it gives a value, ours elsewhere (not sealed) | Matches | 81.3%; 213 of 342 words whole; shuffled p99 25.3% | — |
 
@@ -350,8 +371,8 @@ Details, sealed predictions and limits in [`informe_gondomar.md`](informe_gondom
 
 ## Limits
 
-- **Readers that are the same model.** All the transcription was made by Claude: nearly always a single reader and, in test 3, three readers who
-  knew neither the key nor the prediction. They may share errors. On two views a few words of the gloss were glimpsed before
+- **Readers that are the same model.** All the transcription was made by Claude: nearly always a single reader; in test 3, three readers who
+  knew neither the key nor the prediction, and in test 4, two who saw only separate cut-outs. They may share errors. On two views a few words of the gloss were glimpsed before
   the cipher was fully copied; this is recorded.
 - **The measure is partial.** It counts the gloss letters that appear in order in the reading; it does not say the reading is clean.
 - **The readings of the letters of 8, 21 and 22 July are editorial:** they have no gloss or translation to check them against.
@@ -384,6 +405,10 @@ python3 -I analisis/tabla_gondomar_v3.py .
 python3 -I analisis/leer_carta_spinola_1620.py .
 python3 -I analisis/leer_carta_bucquoy_1620.py .
 python3 -I analisis/cruz_forma_en_a.py .
+python3 -I analisis/prueba_dos_a.py . comprobar
+python3 -I analisis/a_es_h.py .
+python3 -I analisis/tabla_gondomar_v4.py .
+python3 -I analisis/medir_v3_v4.py .
 ```
 
 ## Licence and credits
