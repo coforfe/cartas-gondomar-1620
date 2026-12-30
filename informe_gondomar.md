@@ -435,6 +435,7 @@ de la vista 152.
   ciudad, *ho* batalla, 134 necesidad, 56_ gasto, 10_ esfuerço, 436 V.S.I., 21 = i. Confirmados: *sel* empresa y el signo de *Dios*. Con traducción de la época y ya no solo por el artículo: 407, 410,
   33_, *cos*, *po*, *me*, 79_ y D = h.
 - **Un 7 pequeño debajo dobla la letra** (inferido, cinco signos): y_ y 4t_ = ll; 26_ y 28_ = uu; 12_7 = aa, dos veces («la Austria», «ordena al»). Se pasaba por alto en las copias antiguas.
-- **La marca de dos rayas detrás de un signo-palabra** cambia el final (inferido): ge allá y ge= allí; 410 socorro y 410= socorre(r); 137 nueua y 137≡ nueuo.
+- **La marca de dos rayas detrás de un signo-palabra** cambia el final (inferido): ge allá y ge= allí; 410 socorro y 410= socorre(r); 137 nueua (solo en el artículo) y 137≡ nueuo.
 - **Vista 256** (`resultados/sin_glosa_256_consenso.txt`): 21 de 22 palabras. «si está [as so] todauía en el mismo propósito»: *as* vale na y *so* consideración, y no hace sentido. Sin leer.
 - **Cartas sin traducción, con la v5** (`resultados/medida_v5_cartas.txt`): 378 de 388 palabras letra por letra (376 con la v4). En la del 21 de julio queda un signo sin leer, el 22_.
+- **Enviado a Cyphersolver** el 2026-12-30: https://github.com/dbourdeau/cyphersolver/issues/4580#issuecomment-8205841792.
