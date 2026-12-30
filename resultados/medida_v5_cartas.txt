@@ -1,0 +1,15 @@
+Palabras que salen letra por letra, en orden, en las cartas sin traducción de la época. No es una prueba: las lecturas se hicieron mirando la clave.
+Usa también los valores que solo da el artículo de Rodríguez Gómez. [22_] y [as so]: sin leer; cuentan como palabra que no sale. En «sazón» y «tardança», 80 es ç o z.
+
+carta	palabras	v4	v5	no salen con la v5
+Bedmar, 21 de julio	100	96	97	[22_], su, su
+Spínola, 22 de julio	127	123	123	palatinato, protestantes, dice, boemia
+Bucquoy, 8 de julio	139	136	137	acaua, damos
+Bedmar, 22 de diciembre (vista 256)	22	21	21	[as_so]
+todas	388	376	378
+
+vista 256, signo a signo: 88^x=∅ len=ie q_=s 4=t 99^x=∅ 13=a R=r gan=ta v=n 88=ce q=r 87=ca 14=e 4t=l 426=tiempo 83=de 4t=l 74=os sil=effecto q_=s 83=de TRI==ello 72=es 125^=mui 135^=necesario fan=sa 77=ue q=r fin=si 72=es gan=ta as=na so=consideracion gon=to 82=da 28=u 18=i 13=a 14=e es=ne 4t=l 127^=mismo 154^=proposito
+
+signos de la tabla v5: 403: pares 301, pares, hojas de la v5 26, pares, regla de la cruz 21, artículo 20, sin valor 17, pares y cartas sin traducción 12, cartas sin traducción 6
+
+signos corrientes cuyo valor cambia de la v4 a la v5 al entrenar con los trozos nuevos: ninguno

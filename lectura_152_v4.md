@@ -1,8 +1,8 @@
 # Bedmar a Gondomar, Bruselas, 21 de julio de 1620: la cifra, entera (vistas 152 y 153)
 
-*[English below](#in-english).* Versión 4 (2026-12-29); es edición, no prueba. Sustituye a [`lectura_152_v3.md`](lectura_152_v3.md), que se conserva.
+*[English below](#in-english).* Versión 4 (2026-12-29; una palabra confirmada el 2026-12-30); es edición, no prueba. Sustituye a [`lectura_152_v3.md`](lectura_152_v3.md), que se conserva.
 
-**En dos frases.** La carta ya se lee entera, salvo dos signos: 98 de sus 100 palabras cifradas. Bedmar avisa a Gondomar de que el
+**En dos frases.** La carta ya se lee entera, salvo un signo: 99 de sus 100 palabras cifradas. Bedmar avisa a Gondomar de que el
 duque de Baviera ha pactado con los protestantes alemanes, y de que ahora esos protestantes podrán ir contra el ejército español.
 
 ## Lectura
@@ -10,7 +10,7 @@ duque de Baviera ha pactado con los protestantes alemanes, y de que ahora esos p
 > V.S. aurá entendido cómo el duque de Bauiera ha hecho una forma de tregua o paz con los hereges de Alemania que llaman de la Unión,
 > que será de harto [¿estorbo?] para la entrada que auía de hazer el nueuo exército de Su Magestad; porque, quedando desembarazados de
 > las fuerzas del de Bauiera, que son todas las de la Liga Católica, acudirán a resistir a las de Su Magestad, con que se difficultará
-> la [¿empresa?] mucho más de lo que se pensaua; y así se ua mirando en ello desde luego con mucha atención para resoluer lo que más
+> la empresa mucho más de lo que se pensaua; y así se ua mirando en ello desde luego con mucha atención para resoluer lo que más
 > conuenga.
 
 La cifra acaba ahí. Al pie de la carta, en claro: «De Brusselas 21 de Julio 1620. El Marqués de Bedmar».
@@ -52,14 +52,15 @@ España, MSS/18421, vista 153, CC BY 4.0; recortada y anotada.*
 | mu | Baviera | Tres glosas de cuatro |
 | tra | duque | Dos glosas de tres |
 
-## Los dos signos sin leer (conjeturas)
+## El signo sin leer, y uno que ya está leído
 
 - **22 subrayado**, «será de harto [·] para la entrada». En la tabla está entre 18 = exército y 23 = Francia, así que debería empezar por
   *e* o por *f*. «Estorbo» encaja por el sentido y por el sitio. No es «inconueniente», que tiene otro signo (76 subrayado).
-- **sel**, «se difficultará la [·]». Va en una serie de palabras con *e*: sal = enemigos, sil = effecto, sul = embaxador. «Empresa» encaja
-  aquí y en la frase del artículo de Rodríguez Gómez donde tampoco se resuelve («venga a la sel de la Austria superior»).
+- **sel = empresa**, «se difficultará la empresa». Era una conjetura hasta el 30 de diciembre de 2026. Lo confirma una traducción de la época: la carta del conde
+  de Oñate dice «esta empresa» donde su cifra pone *sel* (vistas 125 y 127, [página](lectura_onate_1620.md)). Encaja también en la frase del artículo de Rodríguez
+  Gómez donde no se resolvía («venga a la sel de la Austria superior»).
 
-Ninguno de los dos sale en las glosas que hemos copiado. No se dan por leídos.
+El 22 subrayado no sale en las glosas que hemos copiado. No se da por leído.
 
 ## Lo que cuenta, comprobado con otros papeles
 
@@ -80,15 +81,15 @@ Ninguno de los dos sale en las glosas que hemos copiado. No se dan por leídos.
 
 ## In English
 
-Version 4 (29 December 2026); an edition, not a test. It replaces [`lectura_152_v3.md`](lectura_152_v3.md), which is kept.
+Version 4 (29 December 2026; one word confirmed on 30 December); an edition, not a test. It replaces [`lectura_152_v3.md`](lectura_152_v3.md), which is kept.
 
-**In two sentences.** The letter can now be read whole, but for two signs: 98 of its 100 ciphered words. Bedmar warns Gondomar that the Duke
+**In two sentences.** The letter can now be read whole, but for one sign: 99 of its 100 ciphered words. Bedmar warns Gondomar that the Duke
 of Bavaria has come to terms with the German Protestants, who will now be free to turn against the Spanish army.
 
 > “Your Lordship will have understood how the Duke of Bavaria has made a kind of truce or peace with the heretics of Germany whom they call
 > ‘of the Union’, which will be a great [hindrance?] to the entry that His Majesty's new army was to make; because, being rid of the forces
 > of the Duke of Bavaria, which are all those of the Catholic League, they will hasten to resist those of His Majesty, whereby the
-> [undertaking?] will become much harder than was thought; and so it is already being looked into with great attention, to decide what is
+> undertaking will become much harder than was thought; and so it is already being looked into with great attention, to decide what is
 > most fitting.”
 
 At the foot of the letter, in clear: “From Brussels, 21 July 1620. The Marquis of Bedmar”.
@@ -110,9 +111,10 @@ only in the article, 12 were read separately with the reason written down, and 2
 **New words:** 420 = *tregua*, truce (gloss on view 233); 105 = *liga*, league; zu = *católico(s)*, Catholic; 170 = *paz*, peace; mu =
 *Baviera*, Bavaria; tra = *duque*, duke.
 
-**The two unread signs (conjectures).** Underlined 22 stands between 18 = *exército* and 23 = *Francia*, so it should begin with *e* or *f*:
-“estorbo” (hindrance) fits. *Sel* belongs to a series of words in *e* (sal = *enemigos*, sil = *effecto*, sul = *embaxador*): “empresa”
-(undertaking) fits. Neither occurs in the glosses we have copied, and we do not count them as read.
+**The unread sign, and one now read.** Underlined 22 stands between 18 = *exército* and 23 = *Francia*, so it should begin with *e* or *f*:
+“estorbo” (hindrance) fits. It does not occur in the glosses we have copied, and we do not count it as read. *Sel* was a conjecture until 30 December
+2026, “empresa” (undertaking). A translation of the time confirms it: the Count of Oñate's letter says “esta empresa” where its cipher has *sel* (views 125 and
+127, [page](lectura_onate_1620.md#in-english)).
 
 **What it tells, checked against other papers.** The same volume confirms it: on view 155 another letter says in clear that the Duke has come to
 terms with the Protestants “leaving aside the matter of Bohemia”, and an Italian letter beside it speaks of the “unexpected agreement, and

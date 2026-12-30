@@ -8,7 +8,7 @@
 > - **The key of the time has been rebuilt and passed three tests**, with the prediction sealed before looking.
 > - **Most of the ciphers in the volume were already read by Gondomar's secretariat**: their decipherment is written in the margin.
 > - **We have read four letters that have no gloss.** For Bedmar's to the King, of 5 August, the volume holds the translation of the time, which
->   confirms the reading. Of Bedmar's to Gondomar, of 21 July, we read 98 of its 100 ciphered words. Ambrogio Spínola's to Gondomar, of 22
+>   confirms the reading. Of Bedmar's to Gondomar, of 21 July, we read 99 of its 100 ciphered words. Ambrogio Spínola's to Gondomar, of 22
 >   July, and the Count of Bucquoy's to Spínola, of 8 July, can be read whole. These three have no translation.
 > - **The key was already in print** (Rodríguez Gómez, *Avisos* 98, 2022), rebuilt from another letter; we found it after our own. We have found no earlier reading of these letters. Reported to Cyphersolver: [notice 4580](https://github.com/dbourdeau/cyphersolver/issues/4580); it has an entry there, [`bedmar1620`](https://github.com/dbourdeau/cyphersolver/tree/main/targets/bedmar1620).
 >   **Still to come:** review by an expert.
@@ -19,7 +19,7 @@
 
 ## Executive summary
 
-*Last updated: 29 December 2026.*
+*Last updated: 30 December 2026.*
 
 Diego Sarmiento de Acuña, **Count of Gondomar**, was Philip III's ambassador in London. In 1620 he received many letters from
 Brussels, nearly all from the **Marquis of Bedmar**, the king's ambassador to the Archdukes Albert and Isabella. The Biblioteca
@@ -48,15 +48,17 @@ in clear. Photo: Biblioteca Nacional de España, MSS/18421, view 178, CC BY 4.0;
 - **Test 4** (sealed): the “A” is two signs. With one crossbar it is *h*; with two, *de*. Two blind readers agree on all 103, and the gloss confirms it.
 - **Check against a translation of the time.** A letter from Bedmar to the King is entirely in cipher with no gloss, and its
   translation is two pages later. The key recovers 70% of its letters without having seen that text; shuffled keys, 19%.
+- **Another check, on five new stretches.** Their translation of the time was on another page of the volume. Table v4, published one day before we found it, reads 277
+  of their 326 words whole (85%); with values dealt out at random, 32 at most ([`lectura_onate_1620.md`](lectura_onate_1620.md#in-english)).
 
 ### What we do not know
 
 - **Whether there is more than one key in the volume.** Bedmar's letters read worse than the King's.
-- **The values of rare groups.** Of the 389 signs in table v4, 165 are firm: seen three times or more in our pairs, with the same value in at
+- **The values of rare groups.** Of the 403 signs in table v5, 176 are firm: seen three times or more in our pairs, with the same value in at
   least half of the cases.
-- **Two signs in the letter of 21 July:** underlined 22 and *sel*. We have a conjecture for each, not a reading.
-- **What the rest of the cipher says.** We have copied the cipher of 40 of the 90 views. The others include at least six stretches with no gloss on their page
-  (views 46, 54, 70, 125, 233 and 256).
+- **One sign in the letter of 21 July:** underlined 22. We have a conjecture, not a reading.
+- **Who “is still of the same mind”** in Bedmar's letter of 22 December (view 256): two signs unread.
+- **What the rest of the cipher says.** We have copied the cipher of 45 of the 90 views. On nearly all the others the translation of the time can be seen.
 - **How much the transcription errs.** Nearly all of it was made by a single reader, a Claude model. The letter of 21 July has two readers,
   both Claude models: they agree on 205 of 207 signs. So do the one of 22 July, 330 of 339, and the
   one of 8 July, 332 of 336.
@@ -115,12 +117,12 @@ los ingleses llamaban a Federico «el yerno del Rey», un término medio para no
 
 ### Bedmar to Gondomar, Brussels, 21 July 1620 (views 152 and 153)
 
-The ciphered part, whole (inferred; brackets hold conjectures; the reasons are in [`lectura_152_v4.md`](lectura_152_v4.md#in-english)):
+The ciphered part, whole (inferred; brackets hold a conjecture; the reasons are in [`lectura_152_v4.md`](lectura_152_v4.md#in-english)):
 
 > “Your Lordship will have understood how the Duke of Bavaria has made a kind of truce or peace with the heretics of Germany whom they call
 > ‘of the Union’, which will be a great [hindrance?] to the entry that His Majesty's new army was to make; because, being rid of the forces
 > of the Duke of Bavaria, which are all those of the Catholic League, they will hasten to resist those of His Majesty, whereby the
-> [undertaking?] will become much harder than was thought; and so it is already being looked into with great attention, to decide what is
+> undertaking will become much harder than was thought; and so it is already being looked into with great attention, to decide what is
 > most fitting.”
 
 - It is the news of the Treaty of Ulm, of 3 July 1620. No longer threatened by Bavaria, the German Protestants will be free to go against the
@@ -175,6 +177,28 @@ Spínola sent Gondomar a copy with his own letter. The whole of it, clear and ci
 *En español.* Bucquoy, que manda el ejército del Emperador en Austria, se queja a Spínola de que Baviera nunca acaba de fijar sus planes. Teme un ataque
 desde Hungría, dice que hay traidores sin castigo y le preocupa Krems, su paso del Danubio, mientras el Emperador quiere que vigile Viena.
 
+### The Count of Oñate's letter, 10 June 1620 (views 125 to 127)
+
+The copy is in cipher, and its translation of the time is on a loose leaf in the volume. The whole of it is in
+[`lectura_onate_1620.md`](lectura_onate_1620.md#in-english). In short:
+
+- Bavaria wants to occupy Ulm, subdue Upper Austria and enter Bohemia. Saxony advises against it: it would take long and anger the free cities.
+- Saxony asks for the Lusatias in pledge for its expenses, and the Emperor grants them.
+- Bucquoy is ordered to risk nothing until the others arrive. The Bohemians want a battle before that.
+
+*En español.* Baviera quiere ocupar Ulma, someter la Alta Austria y entrar en Bohemia. Sajonia lo desaconseja y recibe las Lusacias en prenda de sus gastos. Bucquoy tiene
+orden de no arriesgarse hasta que lleguen los demás; los bohemios quieren dar antes la batalla.
+
+### Bedmar to Gondomar, Brussels, 22 December 1620 (view 256)
+
+Three ciphered lines, the only ones copied so far for which we have found no translation (inferred; the ciphered part in bold):
+
+> “…and since what they contain is of such weight, **and the time of its effects is so near, it is very necessary to know whether [· ·] is still of the same mind**; and
+> so I beg Your Lordship to let me know as soon as possible.”
+
+*En español.* «…y por ser de tanta consideración lo que contienen, y estar tan cerca el tiempo de los efectos de ello, es mui necesario sauer si está [· ·] todauía en
+el mismo propósito; y assí suppl.co a V.S. se sirua de auisarme dello con la mayor breuedad que sea possible».
+
 <!-- clave -->
 ## The key and the cipher system
 
@@ -203,16 +227,19 @@ fragments. We do not reproduce his table; we cite it. Details in [`informe_gondo
   24 = o; 83 = de, 85 = do, 91 = co, 87 = ca, 72 = es, 71 = as, 74 = os.
 - **Three-digit numbers**, nearly always with a mark above, for words: 446 = venecianos (Venetians), 177 = rey (king), 188 = respuesta
   (answer), 419 = Saboya (Savoy), 175 = qual (which), 171 = particularmente (particularly), 420 = tregua (truce), 105 = liga (league),
-  170 = paz (peace), 435 = V.S. (Your Lordship), 401 = Su Majestad (His Majesty).
+  170 = paz (peace), 435 = V.S. (Your Lordship), 436 = V.S.I. (Your Most Illustrious Lordship), 401 = Su Majestad (His Majesty),
+  134 = necesidad (need), 407 = suceso (outcome), 410 = socorro (help).
 - **Underlined numbers**, also for words: 13 = España (Spain), 16 = estado (state), 17 = execución (execution), 18 = exército (army),
-  23 = Francia (France), 36 = forma (form), 71 = hereges (heretics).
+  23 = Francia (France), 36 = forma (form), 71 = hereges (heretics), 10 = esfuerço (effort), 33 = fuerça (force), 56 = gasto (expense),
+  79 = Inglaterra (England).
 - **Groups of letters that stand for a word:** tra = duque (duke), mu = Baviera (Bavaria), sul = embaxador (ambassador), sil = effecto (effect),
-  sal = enemigo (enemy), zu = católico (Catholic), tre = Duque de Saboya (Duke of Savoy), tri = Duque de Mantua (Duke of Mantua).
-- **A stroke or cross** sometimes changes the value: 4 with a stroke = l; q with a stroke below = s; “A” with one crossbar = h, with two = de (test 4); y with a 7
-  below = ll.
+  sal = enemigo (enemy), zu = católico (Catholic), tre = Duque de Saboya (Duke of Savoy), tri = Duque de Mantua (Duke of Mantua), sel = empresa (undertaking), ho = batalla (battle), Va = ciudad (city), cos = dilación (delay),
+  po = conuiniente (fitting), me = bueno (good). A circle with a cross inside and a stem below = Dios (God).
+- **A stroke or cross** sometimes changes the value: 4 with a stroke = l; q with a stroke below = s; “A” with one crossbar = h, with two = de (test 4).
+- **A small 7 below doubles the letter:** y (= l) with a 7 = ll; 26 and 28 (= u), uu; 12 (= a), aa.
 - **A cross after a word sign** gives it the ending *-a*: *otro* and *otra* (other), *camino* (road) and *camina* (walks), *imperio* (empire) and *imperia-l*
   (inferred; it fits 22 of the 25 word signs with a cross, [list](resultados/cruz_forma_en_a_v1.txt)).
-- **Numbers with an “x” or several crosses above** (76, 77, 79, 96) stand for nothing; they mark the beginning or the end of a ciphered stretch.
+- **Numbers with an “x” or several crosses above** (76, 77, 78, 79, 96) stand for nothing; they mark the beginning or the end of a ciphered stretch.
 
 **The most frequent groups**:
 
@@ -224,11 +251,28 @@ fragments. We do not reproduce his table; we cite it. Details in [`informe_gondo
 | 24 | o | 91 | co | san | ra |
 
 The full key, with how often each sign occurs in our pairs and how many times with that value, is in
-[`resultados/tabla_gondomar_v4.tsv`](resultados/tabla_gondomar_v4.tsv), including the signs seen only in the unglossed letters. Where only the article gives the value, the table says “(artículo)” and
-does not copy it. The earlier versions ([v1](resultados/tabla_gondomar_v1.tsv), [v2](resultados/tabla_gondomar_v2.tsv), [v3](resultados/tabla_gondomar_v3.tsv)) are kept.
+[`resultados/tabla_gondomar_v5.tsv`](resultados/tabla_gondomar_v5.tsv), including the signs seen only in the letters with no translation. Where only the article gives the value, the table says “(artículo)” and
+does not copy it. The earlier versions ([v1](resultados/tabla_gondomar_v1.tsv), [v2](resultados/tabla_gondomar_v2.tsv), [v3](resultados/tabla_gondomar_v3.tsv), [v4](resultados/tabla_gondomar_v4.tsv)) are kept.
 <!-- /clave -->
 
 ## Recent changes and conclusions
+
+### Five stretches had their translation on another page, and the key reads them well · 30 December 2026
+
+![A line in cipher with its reading, “por la dilación que podría tener esta empresa”; below, the same sentence on the loose leaf, in ordinary handwriting; another line, “se esperan de Dios buenos sucesos”; and the three lines of view 256](docs/img/carta_onate_1620.jpg)
+
+*The same sentence in cipher and on the loose leaf with the translation of the time; one more line of the letter; and the stretch still without a translation. Photo: Biblioteca
+Nacional de España, MSS/18421, views 125, 126, 127 and 256, CC BY 4.0; cropped and annotated.*
+
+- **We correct the inventory again.** Of the six stretches we took for untranslated, five are translated, but on another page
+  ([`lectura_onate_1620.md`](lectura_onate_1620.md#in-english)). The longest is the letter of the Count of Oñate, ambassador in Vienna, with its translation on a loose leaf.
+- **Table v4 reads 277 of their 326 words whole (85%).** It was published one day before those translations were found. With values dealt out at random, 32 at most. This is
+  not a sealed test.
+- **“Empresa” (undertaking) is no longer a conjecture.** The letter of 21 July now stands at 99 of 100 words. “Dios” (God), in Bucquoy's, is confirmed too.
+- **New values, with a translation of the time:** city, battle, need, expense, effort and V.S.I. (Your Most Illustrious Lordship). They are in
+  [table v5](resultados/tabla_gondomar_v5.tsv).
+- **A small 7 below doubles the letter.** We had seen it in *ll*; it also holds for *aa* and *uu*.
+- **View 256 still has no translation.** We read 21 of its 22 words; what is missing is who it speaks of.
 
 ### The two “A”s, checked in the other letters, and a new table · 29 December 2026, night
 
@@ -364,6 +408,7 @@ España, MSS/18421, view 152, CC BY 4.0; cropped.*
 | 3 | Does the key with the word signs aligned again read eleven set-aside views better? | Passed | 80.4% of the words whole against 70.5% with the previous key; letters, 0.872 against 0.826; word signs, 76% (random p99 17%) | ≥ 5 points more; ≥ 0.02 more; ≥ 50% and > p99 |
 | 4 | Is the “A” two signs in every letter copied: with one crossbar, *h*; with two, *de*? | Passed | the 2 places where the gloss asks for *de* have two crossbars, and only 1 of the other 82 has; controls, 16 of 16; shuffled shapes, p = 0.0001 | 2 of 2; at most 4 of 82; ≥ 14 of 16 controls |
 | — | Check of the 177-178 letter against its translation, key without view 171 (not sealed) | Matches | 70.2% of the translation; shuffled p99 18.7% | — |
+| — | Five stretches whose translation turned up later on another page, table v4 already published (not sealed) | Matches | 277 of 326 words whole (85.0%); letters, 88.9%; values at random, 32 words at most | — |
 | — | The same letter with the printed key of Rodríguez Gómez (2022) where it gives a value, ours elsewhere (not sealed) | Matches | 81.3%; 213 of 342 words whole; shuffled p99 25.3% | — |
 
 Details, sealed predictions and limits in [`informe_gondomar.md`](informe_gondomar.md) (in Spanish). Fingerprints of the predictions in
@@ -409,6 +454,8 @@ python3 -I analisis/prueba_dos_a.py . comprobar
 python3 -I analisis/a_es_h.py .
 python3 -I analisis/tabla_gondomar_v4.py .
 python3 -I analisis/medir_v3_v4.py .
+python3 -I analisis/leer_sueltos_v5.py .
+python3 -I analisis/tabla_gondomar_v5.py .
 ```
 
 ## Licence and credits

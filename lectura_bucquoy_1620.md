@@ -105,7 +105,7 @@ segunda. Los números están claros en la foto; la corrección es nuestra, por e
 | no | castigo | con cruz es *castiga*: «castigar», con glosa (vista 231) |
 | 130 | nuestro | con cruz es *nuestra*: vista 83, con glosa |
 | 142 | otro | en el artículo y en tres glosas |
-| círculo con una cruz dentro y un palo abajo | Dios | «plegue a Dios»; una sola vez (inferido) |
+| círculo con una cruz dentro y un palo abajo | Dios | «plegue a Dios»; confirmado por la traducción de la época de la [carta de Oñate](lectura_onate_1620.md): «se esperan de Dios buenos sucesos» |
 | 77, 79 y 96 con una «x»; 76 con un rasgo | nada | principio o fin de un trozo en cifra |
 | 9, «fan» y triángulo con una «x»; 91 con tres cruces | nada | en medio del texto (inferido) |
 
@@ -237,7 +237,7 @@ the first, and 87 for 82 in the second. The numbers are clear in the photo; the 
 | no | castigo | with a cross it is *castiga*: “castigar”, with a gloss (view 231) |
 | 130 | nuestro | with a cross it is *nuestra*: view 83, with a gloss |
 | 142 | otro | in the article and in three glosses |
-| circle with a cross inside and a stem below | Dios | “plegue a Dios”; only once (inferred) |
+| circle with a cross inside and a stem below | Dios | “plegue a Dios”; confirmed by the translation of the time of [Oñate's letter](lectura_onate_1620.md#in-english): “se esperan de Dios buenos sucesos” |
 | 77, 79 and 96 with an “x”; 76 with a stroke | nothing | beginning or end of a ciphered stretch |
 | 9, “fan” and triangle with an “x”; 91 with three crosses | nothing | in mid-text (inferred) |
 

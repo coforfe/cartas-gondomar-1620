@@ -1,0 +1,24 @@
+Trozos con traducción en otra página. Tabla v4, publicada antes de copiarlos. Letras recuperadas y palabras enteras (cuentas de la prueba 3).
+
+tramo	signos	palabras	letras, v4 publicada	enteras	letras, con el artículo	enteras
+46a	65	28	92.9 %	24 (85.7 %)	92.9 %	24 (85.7 %)
+54a	63	26	92.8 %	21 (80.8 %)	92.8 %	21 (80.8 %)
+70a	30	19	100.0 %	19 (100.0 %)	100.0 %	19 (100.0 %)
+125a	200	88	86.2 %	73 (83.0 %)	91.2 %	75 (85.2 %)
+126d	351	155	90.1 %	132 (85.2 %)	93.9 %	137 (88.4 %)
+233s	21	10	60.9 %	8 (80.0 %)	82.6 %	9 (90.0 %)
+todos	730	326	88.9 %	277 (85.0 %)	92.9 %	285 (87.4 %)
+
+200 tablas con los valores barajados: palabras enteras, mediana 18, máximo 32; letras, mediana 17.5 %, máximo 23.4 %
+
+lectura corrida con la tabla publicada (· = signo sin valor nuestro):
+  46a: iasinoquisoquedarsepesamequeseaiaidoporloque·essriueoqueimportauaentretenerleporacadondeenfinseecoquantosepudo
+  54a: seallaiofrecerledeasistirlea·condineroentretantoqueu·eneresoluciondelreinuestroseñordeloqueseabradeacerconel
+  70a: eldineroportodoelmesdemaioqueniconuienequeseaganisepodraesteaño·
+  125a: duquedebauieraenbiabaunembaxadorasaxoniaparaconcertarseconaquelelectorsobrelaformade·ralemperadorapropuestoeldebauieraquequiereocuparla·deulmaidespuessoiuzgarl·ustriasuperioritrasestoentrarenboemiaeldesaxoniadisuadeestopornoesasperarlas·esli·resqueaunnoanperdidodeltodoelrespetoamagestadporla·quepodriateneresta·iporqueleparece·queanbosexercitosestentancercaquese
+  126d: puedandarlamanoelunoalotroauiendo·iasiaconseiaquetodosentrenenbomiaiaenbiadoapediralemperadorpatentesparaellolasqualesseleanembiadoiseguridaddelos·sso·relaslusaciasparalastengaporprendaastaserpagadodeellosnosesaueloqueresoluerabauieramascreesequeauiendopasadosugentecomosepresuponepacificamenporalsaciauendraasoiuzgarelaustriasuperioriqueporllientraenboemiaieldesaxoniaporsuparteconloqualiconelexercitodemagestadseesperandedios·s·siastaqueseiuntenestasdosdiuersionesseorden·lcondedebucoinoauenturenadaporqueaiauisosquelosboemiosiuntantodasugentecondisiniodeauenturarelnegocioal·deuna·deseandodarlantesqueseiuntentodasestas·s
+  233s: ·consus·scomoseauistoastaagora
+
+signos que la tabla publicada no tiene: 10_, 12_7, 134^, 21, 33_, 407, 410=, 436, 56_, 78^x, 79_, Va, cos, ho, me, n, po, sel, zen=
+
+acuerdo entre las dos copias (con la 256): 765 iguales de 771; distintos (lector 1 / lector 2): 46a: lan / san; 70a: lon / son; 70a: fi 78^x / fin 28^x; 126d: m / n; 126d: ho / lo

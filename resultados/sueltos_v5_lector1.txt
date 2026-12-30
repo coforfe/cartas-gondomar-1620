@@ -1,0 +1,51 @@
+# Vistas 46, 54, 70, 125, 126 (bloque de arriba), 233 (arriba) y 256. Primer lector (Claude), 2026-12-30.
+# Copiado de las fotos ampliadas sin haber visto todavía las traducciones de la época (están en otras páginas del tomo: vistas 45, 53, 66, 127 y 232).
+# El lector conoce la tabla v4; el segundo lector, no. No se corrige; las decisiones van en sueltos_v5_nuevos.txt.
+# Notación de pares_v3_nuevos.txt y sin_glosa_v3.txt. Dos puntos tras un signo se escriben «=» (zin: = zin=), como hasta ahora.
+# TRI = triángulo con la punta abajo; TRI' = con una rayita encima; TRI= = con dos rayas (una cruz) encima. D = letra grande como la de «Dios».
+C 46a 60 da os zin= fon zen 82 q fen
+C 46a fer fan 94 zan fen A 10 lan 60 85
+C 46a cor y 24 zen 436 72 q_ sin 29 17 24
+C 46a zin 99 V cor gan 28 10 15 t [tachado] 4 sen
+C 46a gen es q y 16 cor 10 87 85 t 83 16 t
+C 46a sir t fen A 17 80 24 176^ fen
+C 46a fur 85 ,
+C 54a fen A 10 y_ 10 ) 60 24 z sen 88 q y 16
+C 54a 83 12 fin q_ gin K y 14 10 zen= 91 t
+C 54a tus 16 t 4 sen gan v gon zin 29 21 16
+C 54a es 189^ 83 y 177^ 130^ 413 , 83 4t 24 zen
+C 54a fen A 10 m san A= D 12 80 15 q 91 t
+C 54a 15 y ,
+C 70a 16 y tus cor gon 85 16 y 94 q_ A=
+C 70a 93 lon zen is pu zen fen D 10 xar
+C 70a is fen for θ san 72 gen fi , 78^x ,
+C 125a tra TRI' mu 14 v 78 12 76 26 t sul 12 fan 40 24
+C 125a is 12 far san 91 t 88 q gan q fen 91 t 12 zen y gas fon m sen y 12 36_ 83 410=
+C 125a q 12 y gos A 12 TRIUP son fur 72 gon 14 y TRI' mu zen zin= 14 sen 24 92 car y
+C 125a 12 Va 83 26 y 93 60 ton fon 90 26 70 xar q y 12_7 75 4 sin 12 fun fer
+C 125a sin 24 R 60 4 san TRI 72 gon 14 t 4 san q 14 t 79 A 14 95 12 14 y TRI'
+C 125a fan 40 24 is 12 84 fun 12 83 72 gon cor os 72 71 fer san q y 71 Va
+C 125a 72 y 18 n sen TRI zen 12 26 t os A 12 t cer 84 85 83 y gon 85 14 y sen
+C 125a TRI fer gon 12 401 cor y 12 cos zen for θ sin 12 gen es q 72 gan sel 60 cor
+C 125a zen y 14 far sen 88 po zin 12 v 79 TRI 18_ TRI 72 gen t gan t 88 q 87 zan fen
+C 126d fur 14 82 t 82 q y 12 93 os 14 y 26 os 12 y 142^ ca 134^ 60 da 12 91 t fen 90 12
+C 126d zen gon 85 TRI 14 t 4 sen t 14 t 79 A 95 12 60 A 12 14 v 78 12 85 12 fer 84 q
+C 126d 12 y gos far gen t gen TRI far san TRI= y 71 175^ 72 fen y 14 A 12 t 14 V 78 12
+C 126d 85 60 414 83 y 74 56_ TRI fon m sen y 71 y 26 fan 89 71 149^ y 71 gen t xar
+C 126d cor TRIUP sen t 82 A 71 gan fen q far xar 85 83 TRI= q_ os fen fan 77 y 24 zen
+C 126d sen fon y 77 san mu 93 TRI H sen 14 fen zen ca far fan 85 fun 54_ ti fen
+C 126d TRIUP sen fun for es far 89 sir 87 123^ cor 12 y fan 89 12 77 t θ san 12 fon
+C 126d 90 26 70 xar q 14 y 12 75 4 sin 12 fun fer sin 24 R 60 zen cor ge= 14
+C 126d t 4 san 14 t 79 A 14 95 12 60 14 y TRI' fan 40 24 is 12 cor fun car gen 91
+C 126d t y 24 175^ 60 91 t 14 y 18_ TRI' 401 fen 72 fer san t TRI' PHI me TRI 407 TRI 60 A 71
+C 126d gan zen fen 90 26 t gen t 72 gan TRI 85 TRI 84 77 q fin 24 es TRI fen 143^ 12_7
+C 126d y ri TRI' 81 91 60 os 12 77 t gun sen as 82 cor zan 12 60 co TRI zen y 74 79 A
+C 126d 14 95 74 90 26 t gan t gon 82 fun 54_ 91 t 84 fin is 24 TRI' 12 77 t gun
+C 126d san q 14 y 136^ 12 y 407 TRI' 26 as ho TRI' fen 12 t 85 82 q y 12 t gen TRI zen
+C 126d fen 90 26 t gen t gon 82 TRI 72 gan TRI 33_ TRI
+C 233s 79_ 91 t fun q_ 10_ q_ ti fen A 10 26 73 gon A 71
+C 233s gan 12 xor san 20+
+C 256a 88^x len q_ 4
+C 256a 99^x 13 R gan v 88 q 87 14 4t 426 83 4t 74 sil q_ 83 TRI= 72
+C 256a 125^ 135^ fan 77 q fin 72 gan as so gon 82 28 18 13 14 es 4t
+C 256a 127^ 154^

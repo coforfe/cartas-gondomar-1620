@@ -1,0 +1,8 @@
+# Vista 256, página derecha (f. 254): tres renglones y medio de cifra en una carta del marqués de Bedmar al conde de Gondomar, Bruselas, 22 de diciembre de 1620.
+# No hemos encontrado su traducción de la época: ni al margen, ni en las páginas vecinas. Consenso de las dos copias de sueltos_v5_lector1.txt y
+# sueltos_v5_lector2.txt, iguales salvo «len?» (dudoso solo para el lector 2; la letra es la l alta de esta mano) y el último renglón, que solo copió el 1.
+# Delante, en claro: «Y por ser de tanta consideración lo que contienen»; detrás: «y assí supplico a V.S. se sirva de avisarme dello».
+C 256a 88^x len q_ 4
+C 256a 99^x 13 R gan v 88 q 87 14 4t 426 83 4t 74 sil q_ 83 TRI= 72
+C 256a 125^ 135^ fan 77 q fin 72 gan as so gon 82 28 18 13 14 es 4t
+C 256a 127^ 154^

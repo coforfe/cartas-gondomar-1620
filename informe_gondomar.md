@@ -418,3 +418,23 @@ de la vista 152.
   en la 126), 233 (renglón y medio) y 256 (4). Las de abril parecen de Spínola por la firma (inferido). Puede que la glosa de alguno esté en la página anterior o en la siguiente, como la del final de la 203, que está en la 204. Hemos copiado
   la cifra de 40 de las 90 vistas.
 - **Enviado a Cyphersolver** con permiso: https://github.com/dbourdeau/cyphersolver/issues/4580#issuecomment-8195595203.
+
+## Trozos con la traducción en otra página, y la tabla v5 (2026-12-30; comprobación y edición, no prueba sellada)
+
+**De dónde sale.** De los seis trozos que el inventario daba por no traducidos (46, 54, 70, 125, 233 y 256). Página para el lector: [`lectura_onate_1620.md`](lectura_onate_1620.md).
+
+- **Rectificación** (comprobado en la foto): cinco sí tienen traducción de la época. La de la 46 está al margen de la 45; la de la 54, en la 53; la de la 70 (hoja suelta, «Corresponde al
+  n.º 32»), en la 66; la de la 233, en la 232; y la de 125-126, en la vista 127, una hoja aparte (f. 125, «Pertenece a la pág. 61») unida por un asterisco. Solo la 256 queda sin traducción
+  conocida: no está ni al margen ni en las vistas 255 y 257.
+- **Orden.** Las dos copias de la cifra se hicieron antes de ver las traducciones. El lector 1 (Claude) conoce la tabla v4; el lector 2 (otro modelo de Claude) solo vio recortes. Iguales 765 de 771
+  signos. Decisiones y motivos, en la cabecera de `resultados/sueltos_v5_nuevos.txt`; ninguna se tomó mirando la traducción.
+- **Medida** (`analisis/leer_sueltos_v5.py`, semilla 20320125 → `resultados/lectura_sueltos_v5.txt`; repetida, sale igual). Tabla v4 tal como se publicó (commit 3fe902f, 2026-12-29): 277 de 326
+  palabras enteras (85,0 %) y 88,9 % de las letras; con los valores que solo da el artículo, 285 (87,4 %) y 92,9 %. 200 tablas con los valores barajados: mediana 18 palabras, máximo 32.
+- **Límite de la medida.** No se escribió un umbral antes: no es una prueba sellada.
+- **Tabla v5** (`analisis/tabla_gondomar_v5.py` → `resultados/tabla_gondomar_v5.tsv`): la v4 con estos seis tramos y 26 valores puestos a mano, con su sitio. 403 signos, 176 firmes. Nuevos: *Va*
+  ciudad, *ho* batalla, 134 necesidad, 56_ gasto, 10_ esfuerço, 436 V.S.I., 21 = i. Confirmados: *sel* empresa y el signo de *Dios*. Con traducción de la época y ya no solo por el artículo: 407, 410,
+  33_, *cos*, *po*, *me*, 79_ y D = h.
+- **Un 7 pequeño debajo dobla la letra** (inferido, cinco signos): y_ y 4t_ = ll; 26_ y 28_ = uu; 12_7 = aa, dos veces («la Austria», «ordena al»). Se pasaba por alto en las copias antiguas.
+- **La marca de dos rayas detrás de un signo-palabra** cambia el final (inferido): ge allá y ge= allí; 410 socorro y 410= socorre(r); 137 nueua y 137≡ nueuo.
+- **Vista 256** (`resultados/sin_glosa_256_consenso.txt`): 21 de 22 palabras. «si está [as so] todauía en el mismo propósito»: *as* vale na y *so* consideración, y no hace sentido. Sin leer.
+- **Cartas sin traducción, con la v5** (`resultados/medida_v5_cartas.txt`): 378 de 388 palabras letra por letra (376 con la v4). En la del 21 de julio queda un signo sin leer, el 22_.

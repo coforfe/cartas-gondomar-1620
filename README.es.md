@@ -8,7 +8,7 @@
 > - **La tabla de la época está reconstruida y probada tres veces**, con la predicción sellada antes de mirar.
 > - **La mayoría de las cifras del tomo ya las leyó la secretaría de Gondomar**: su descifrado va escrito al margen.
 > - **Hemos leído cuatro cartas que no tienen glosa.** De la de Bedmar al Rey, del 5 de agosto, está en el tomo la traducción de la época, que
->   confirma la lectura. De la de Bedmar a Gondomar, del 21 de julio, leemos 98 de sus 100 palabras cifradas. La de Ambrosio Spínola a
+>   confirma la lectura. De la de Bedmar a Gondomar, del 21 de julio, leemos 99 de sus 100 palabras cifradas. La de Ambrosio Spínola a
 >   Gondomar, del 22 de julio, y la del conde de Bucquoy a Spínola, del 8 de julio, se leen enteras. Estas tres no tienen traducción.
 > - **La clave ya estaba impresa** (Rodríguez Gómez, *Avisos* 98, 2022), sacada de otra carta; la conocimos después de sacar la nuestra. No hemos encontrado ninguna lectura anterior de estas cartas. Avisado en Cyphersolver: [aviso 4580](https://github.com/dbourdeau/cyphersolver/issues/4580); allí tiene ficha, [`bedmar1620`](https://github.com/dbourdeau/cyphersolver/tree/main/targets/bedmar1620).
 >   **Falta** que lo revise una persona experta.
@@ -19,7 +19,7 @@
 
 ## Resumen ejecutivo
 
-*Última actualización: 29 de diciembre de 2026.*
+*Última actualización: 30 de diciembre de 2026.*
 
 Diego Sarmiento de Acuña, **conde de Gondomar**, era el embajador de Felipe III en Londres. En 1620 recibió muchas cartas de Bruselas,
 casi todas del **marqués de Bedmar**, embajador del rey ante los archiduques Alberto e Isabel. La Biblioteca Nacional de España las
@@ -47,15 +47,17 @@ la misma carta en claro. Foto: Biblioteca Nacional de España, MSS/18421, vista 
 - **Prueba 4** (sellada): la «A» son dos signos. Con un travesaño vale *h*; con dos, *de*. Dos lectores a ciegas coinciden en las 103, y la glosa lo confirma.
 - **Cotejo con una traducción de la época.** Una carta de Bedmar al Rey va entera en cifra y sin glosa, y su traducción está dos
   páginas después. La tabla recupera el 70 % de sus letras sin haber visto ese texto; las barajadas, el 19 %.
+- **Otra comprobación, con cinco trozos nuevos.** Su traducción de la época estaba en otra página del tomo. La tabla v4, publicada un día antes de encontrarla, lee
+  enteras 277 de sus 326 palabras (85 %); con los valores al azar, 32 como mucho ([`lectura_onate_1620.md`](lectura_onate_1620.md)).
 
 ### Lo que no sabemos
 
 - **Si hay más de una tabla en el tomo.** Las cartas de Bedmar se leen peor que la del Rey.
-- **Los valores de los grupos raros.** De los 389 signos de la tabla v4, 165 son firmes: vistos tres veces o más en los pares y con el
+- **Los valores de los grupos raros.** De los 403 signos de la tabla v5, 176 son firmes: vistos tres veces o más en los pares y con el
   mismo valor en la mitad de los casos al menos.
-- **Dos signos de la carta del 21 de julio:** el 22 subrayado y *sel*. Tenemos una conjetura para cada uno, no una lectura.
-- **Qué dice el resto de la cifra.** Hemos copiado la de 40 de las 90 vistas. Entre las demás hay al menos seis trozos sin glosa en su página (vistas 46, 54,
-  70, 125, 233 y 256).
+- **Un signo de la carta del 21 de julio:** el 22 subrayado. Tenemos una conjetura, no una lectura.
+- **Quién «está todavía en el mismo propósito»,** en la carta de Bedmar del 22 de diciembre (vista 256): dos signos sin leer.
+- **Qué dice el resto de la cifra.** Hemos copiado la de 45 de las 90 vistas. En las demás, la traducción de la época está a la vista en casi todas.
 - **Cuánto falla la transcripción.** Casi toda la hizo un solo lector, un modelo de Claude. La carta del 21 de julio tiene dos lectores, los
   dos modelos de Claude: coinciden en 205 de 207 signos. También la del 22 de julio, 330 de 339, y la del 8 de julio, 332 de
   336.
@@ -115,12 +117,12 @@ English called Frederick “the King's son-in-law”, a middle term so as not to
 
 ### Bedmar a Gondomar, Bruselas, 21 de julio de 1620 (vistas 152 y 153)
 
-Lo cifrado, entero (inferido; entre corchetes, conjeturas; los motivos, en [`lectura_152_v4.md`](lectura_152_v4.md)):
+Lo cifrado, entero (inferido; entre corchetes, una conjetura; los motivos, en [`lectura_152_v4.md`](lectura_152_v4.md)):
 
 > V.S. aurá entendido cómo el duque de Bauiera ha hecho una forma de tregua o paz con los hereges de Alemania que llaman de la Unión,
 > que será de harto [¿estorbo?] para la entrada que auía de hazer el nueuo exército de Su Magestad; porque, quedando desembarazados de
 > las fuerzas del de Bauiera, que son todas las de la Liga Católica, acudirán a resistir a las de Su Magestad, con que se difficultará
-> la [¿empresa?] mucho más de lo que se pensaua; y así se ua mirando en ello desde luego con mucha atención para resoluer lo que más
+> la empresa mucho más de lo que se pensaua; y así se ua mirando en ello desde luego con mucha atención para resoluer lo que más
 > conuenga.
 
 - Es la noticia del tratado de Ulm, del 3 de julio de 1620. Sin la amenaza de Baviera, los protestantes alemanes podrán ir contra el
@@ -173,6 +175,28 @@ Spínola mandó a Gondomar una copia con su carta. Entera, con lo claro y lo cif
 *In English.* Bucquoy, who commands the Emperor's army in Austria, complains to Spínola that Bavaria never settles his plans. He fears an attack from
 Hungary, says there are traitors who go unpunished, and is anxious about Krems, his crossing of the Danube, while the Emperor wants him to watch Vienna.
 
+### La carta del conde de Oñate, 10 de junio de 1620 (vistas 125 a 127)
+
+La copia va en cifra, y su traducción de la época, en una hoja suelta del tomo. Está copiada entera en [`lectura_onate_1620.md`](lectura_onate_1620.md). Dice, en
+resumen:
+
+- Baviera quiere ocupar Ulma, someter la Alta Austria y entrar en Bohemia. Sajonia lo desaconseja: tardaría mucho y enfadaría a las ciudades libres.
+- Sajonia pide las Lusacias en prenda de sus gastos, y el Emperador se las da.
+- Bucquoy tiene orden de no arriesgarse hasta que lleguen los demás. Los bohemios quieren dar antes la batalla.
+
+*In English.* Bavaria wants to occupy Ulm, subdue Upper Austria and enter Bohemia. Saxony advises against it and holds the Lusatias in pledge for its expenses. Bucquoy
+is ordered to risk nothing until the others arrive; the Bohemians want a battle before that.
+
+### Bedmar a Gondomar, Bruselas, 22 de diciembre de 1620 (vista 256)
+
+Tres renglones en cifra, los únicos copiados hasta ahora para los que no hemos encontrado traducción (inferido; en negrita, lo cifrado):
+
+> …y por ser de tanta consideración lo que contienen, **y estar tan cerca el tiempo de los efectos de ello, es mui necesario sauer si está [· ·] todauía en el
+> mismo propósito**; y assí suppl.co a V.S. se sirua de auisarme dello con la mayor breuedad que sea possible.
+
+*In English.* “…and since what they contain is of such weight, and the time of its effects is so near, it is very necessary to know whether [· ·] is still of the same
+mind; and so I beg Your Lordship to let me know as soon as possible.”
+
 <!-- clave -->
 ## La clave y el sistema de cifrado
 
@@ -200,15 +224,18 @@ palabras que la nuestra solo tenía a trozos. No reproducimos su tabla; la citam
 - **Números de una o dos cifras** para letras y sílabas, con varios para la misma: 10, 12 y 13 = a; 14, 16 y 17 = e; 22 y 24 = o;
   83 = de, 85 = do, 91 = co, 87 = ca, 72 = es, 71 = as, 74 = os.
 - **Números de tres cifras**, casi siempre con una marca encima, para palabras: 446 = venecianos, 177 = rey, 188 = respuesta,
-  419 = Saboya, 175 = qual, 171 = particularmente, 420 = tregua, 105 = liga, 170 = paz, 435 = V.S., 401 = Su Majestad.
+  419 = Saboya, 175 = qual, 171 = particularmente, 420 = tregua, 105 = liga, 170 = paz, 435 = V.S., 436 = V.S.I., 401 = Su Majestad,
+  134 = necesidad, 407 = suceso, 410 = socorro.
 - **Números subrayados**, también para palabras: 13 = España, 16 = estado, 17 = execución, 18 = exército, 23 = Francia, 36 = forma,
-  71 = hereges.
+  71 = hereges, 10 = esfuerço, 33 = fuerça, 56 = gasto, 79 = Inglaterra.
 - **Grupos de letras que valen una palabra:** tra = duque, mu = Baviera, sul = embaxador, sil = effecto, sal = enemigo, zu = católico,
-  tre = Duque de Saboya, tri = Duque de Mantua.
-- **Una raya o cruz** cambia a veces el valor: 4 con raya = l; q con raya debajo = s; «A» con un travesaño = h, con dos = de (prueba 4); y con un 7 debajo = ll.
+  tre = Duque de Saboya, tri = Duque de Mantua, sel = empresa, ho = batalla, Va = ciudad, cos = dilación, po = conuiniente, me = bueno. Un círculo con una cruz
+  dentro y un palo abajo = Dios.
+- **Una raya o cruz** cambia a veces el valor: 4 con raya = l; q con raya debajo = s; «A» con un travesaño = h, con dos = de (prueba 4).
+- **Un 7 pequeño debajo dobla la letra:** y (= l) con un 7 = ll; 26 y 28 (= u), uu; 12 (= a), aa.
 - **Una cruz detrás de un signo-palabra** le pone el final en *-a*: *otro* y *otra*, *camino* y *camina*, *imperio* e *imperia-l* (inferido; encaja en 22 de los
   25 signos-palabra con cruz, [lista](resultados/cruz_forma_en_a_v1.txt)).
-- **Números con una «x» o varias cruces encima** (76, 77, 79, 96): no valen nada; marcan el principio o el fin de un trozo en cifra.
+- **Números con una «x» o varias cruces encima** (76, 77, 78, 79, 96): no valen nada; marcan el principio o el fin de un trozo en cifra.
 
 **Los grupos más frecuentes**:
 
@@ -220,11 +247,27 @@ palabras que la nuestra solo tenía a trozos. No reproducimos su tabla; la citam
 | 24 | o | 91 | co | san | ra |
 
 La tabla completa, con las veces que sale cada signo en nuestros pares y cuántas tiene ese valor, está en
-[`resultados/tabla_gondomar_v4.tsv`](resultados/tabla_gondomar_v4.tsv), con los signos vistos solo en las cartas sin glosa. Donde el valor solo lo da el artículo, se dice «(artículo)» y no
-se copia. Las versiones anteriores ([v1](resultados/tabla_gondomar_v1.tsv), [v2](resultados/tabla_gondomar_v2.tsv), [v3](resultados/tabla_gondomar_v3.tsv)) se conservan.
+[`resultados/tabla_gondomar_v5.tsv`](resultados/tabla_gondomar_v5.tsv), con los signos vistos solo en las cartas sin traducción. Donde el valor solo lo da el artículo, se dice «(artículo)» y no
+se copia. Las versiones anteriores ([v1](resultados/tabla_gondomar_v1.tsv), [v2](resultados/tabla_gondomar_v2.tsv), [v3](resultados/tabla_gondomar_v3.tsv), [v4](resultados/tabla_gondomar_v4.tsv)) se conservan.
 <!-- /clave -->
 
 ## Cambios recientes y conclusiones
+
+### Cinco trozos tenían su traducción en otra página, y la tabla los lee bien · 30 de diciembre de 2026
+
+![Un renglón en cifra con su lectura, «por la dilación que podría tener esta empresa»; debajo, la misma frase en la hoja suelta, en letra corriente; otro renglón, «se esperan de Dios buenos sucesos»; y los tres renglones de la vista 256](docs/img/carta_onate_1620.jpg)
+
+*La misma frase en cifra y en la hoja suelta con la traducción de la época; un renglón más de la carta; y el trozo que sigue sin traducción. Foto: Biblioteca Nacional de
+España, MSS/18421, vistas 125, 126, 127 y 256, CC BY 4.0; recortada y anotada.*
+
+- **Corregimos otra vez el inventario.** De los seis trozos que dábamos por no traducidos, cinco lo están, pero en otra página ([`lectura_onate_1620.md`](lectura_onate_1620.md)).
+  El más largo es la carta del conde de Oñate, embajador en Viena, con su traducción en una hoja suelta.
+- **La tabla v4 lee enteras 277 de sus 326 palabras (85 %).** Se publicó un día antes de encontrar esas traducciones. Con los valores al azar, 32 como mucho. No es una
+  prueba sellada.
+- **«Empresa» deja de ser una conjetura.** La carta del 21 de julio queda en 99 de 100 palabras. También se confirma «Dios», en la de Bucquoy.
+- **Valores nuevos, con traducción de la época:** ciudad, batalla, necesidad, gasto, esfuerço y V.S.I. Están en la [tabla v5](resultados/tabla_gondomar_v5.tsv).
+- **Un 7 pequeño debajo dobla la letra.** Lo habíamos visto en *ll*; vale también para *aa* y *uu*.
+- **La vista 256 sigue sin traducción.** Leemos 21 de sus 22 palabras; falta saber de quién habla.
 
 ### Las dos «A», repasadas en las demás cartas, y una tabla nueva · 29 de diciembre de 2026, noche
 
@@ -358,6 +401,7 @@ España, MSS/18421, vista 152, CC BY 4.0; recortada.*
 | 3 | ¿Lee mejor la tabla con los signos-palabra alineados de nuevo, en once vistas apartadas? | Superada | 80,4 % de las palabras enteras frente a 70,5 % con la clave anterior; letras, 0,872 frente a 0,826; signos-palabra, 76 % (azar p99 17 %) | ≥ 5 puntos más; ≥ 0,02 más; ≥ 50 % y > p99 |
 | 4 | ¿Son dos los signos «A» en todas las cartas copiadas: con un travesaño, *h*; con dos, *de*? | Superada | los 2 sitios donde la glosa pide *de* llevan dos travesaños, y solo 1 de los otros 82; controles, 16 de 16; formas barajadas, p = 0,0001 | 2 de 2; 4 como mucho de 82; ≥ 14 de 16 controles |
 | — | Cotejo de la carta de 177-178 con su traducción, tabla sin la vista 171 (sin sellar) | Coincide | 70,2 % de la traducción; barajadas p99 18,7 % | — |
+| — | Cinco trozos cuya traducción apareció después en otra página, tabla v4 ya publicada (sin sellar) | Coincide | 277 de 326 palabras enteras (85,0 %); letras, 88,9 %; valores al azar, 32 palabras como mucho | — |
 | — | La misma carta con la clave impresa de Rodríguez Gómez (2022) donde da valor, la nuestra donde no (sin sellar) | Casa | 81,3 %; 213 de 342 palabras enteras; barajadas p99 25,3 % | — |
 
 Detalle, predicciones selladas y límites en [`informe_gondomar.md`](informe_gondomar.md). Huellas de las predicciones, en
@@ -403,6 +447,8 @@ python3 -I analisis/prueba_dos_a.py . comprobar
 python3 -I analisis/a_es_h.py .
 python3 -I analisis/tabla_gondomar_v4.py .
 python3 -I analisis/medir_v3_v4.py .
+python3 -I analisis/leer_sueltos_v5.py .
+python3 -I analisis/tabla_gondomar_v5.py .
 ```
 
 ## Licencia y créditos
